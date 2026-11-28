@@ -789,7 +789,9 @@
     "yon": "yatay",
     "kaynak": "analiz",
     "fiyat": 5972.79,
-    "sonuc": null
+    "sonuc": "dogru",
+    "gerceklesen_yuzde": 0.44,
+    "degerlendirme": "2026-11-28T18:49:04+00:00"
   },
   {
     "zaman": "2026-11-27T18:49:07+00:00",
@@ -861,6 +863,14 @@
     "yon": "yatay",
     "kaynak": "analiz",
     "fiyat": 5999.0,
+    "sonuc": null
+  },
+  {
+    "zaman": "2026-11-28T18:49:04+00:00",
+    "vade": "kisa",
+    "yon": "yatay",
+    "kaynak": "analiz",
+    "fiyat": 5998.84,
     "sonuc": null
   }
 ]
