@@ -1,11 +1,11 @@
 {
- "olusturma": "2026-11-28T15:48:02+00:00",
- "ozet": "Piyasalar hafta sonu kapalı; gram altın yaklaşık 5.999 TL'de (ons yaklaşık 3.675 dolar, USD/TRY yaklaşık 50,78) haftayı yükselişle kapattı. Şahin Fed beklentisi ve yüksek ABD tahvil faizi (yaklaşık yüzde 4,94) yükselişleri sınırlıyor. Son analizden bu yana doğrulanabilir yeni veri yok; pazartesi açılışında 6.035 TL direnci ve 5.884-5.943 TL destek bandı izlenecek.",
+ "olusturma": "2026-11-28T18:48:24+00:00",
+ "ozet": "Piyasalar hafta sonu kapalı; gram altın Cuma kapanışında yaklaşık 5.999 TL (ons yaklaşık 3.675 dolar, USD/TRY yaklaşık 50,78) ve haftayı yükselişle bitirdi. Şahin Fed beklentisi ve ABD 10 yıllık faizinin yaklaşık yüzde 4,94 olması yükselişi sınırlıyor. Son analizden bu yana hafta sonu olduğu için doğrulanabilir yeni veri yok; pazartesi açılışında 6.035 TL direnci ve 5.884-5.943 TL destek bandı izlenecek.",
  "vadeler": {
   "kisa": {
    "yon": "yatay",
    "guven": 40,
-   "yorum": "Teknik tablo kısa vadede olumlu (EMA20/EMA50 üstü, MACD pozitif) ama RSI 68 ile ısınmış ve fiyat 6.035 TL direncine yakın. Kısa vade karnemiz zayıf (son 20 tahminde 5 doğru) ve hafta sonu boşluk riski var; güveni düşük tutuyorum.",
+   "yorum": "Teknik tablo kısa vadede olumlu (EMA20/EMA50 üstü, MACD pozitif) ancak RSI 68 ile ısınmış ve fiyat 6.035 TL direncine yakın. Kısa vade karnemiz zayıf (son 20 tahminde 5 doğru) ve hafta sonu boşluk riski var; bu yüzden yatay ve düşük güven.",
    "hedef": "5.943-6.035 TL bandı; 6.035 TL üstünde kalıcılık olursa 6.099 TL",
    "iptal": "5.884 TL altında kapanış (aşağı) veya 6.099 TL üstünde kapanış (yukarı)"
   },
@@ -72,9 +72,21 @@
   }
  ],
  "takvim": [
-  {"zaman": "Cum 4 Ara 16:30 (İstanbul)", "olay": "ABD istihdam raporu (Kasım verisi)", "onem": "yuksek"},
-  {"zaman": "Sal-Çar 8-9 Ara; açıklama Çar 22:00 (İstanbul)", "olay": "Fed faiz kararı (basın toplantısı 22:30)", "onem": "yuksek"},
-  {"zaman": "Per 10 Ara 16:30 (İstanbul)", "olay": "ABD TÜFE (Kasım verisi)", "onem": "yuksek"}
+  {
+   "zaman": "Cum 4 Ara 16:30 (İstanbul)",
+   "olay": "ABD istihdam raporu (Kasım verisi)",
+   "onem": "yuksek"
+  },
+  {
+   "zaman": "Sal-Çar 8-9 Ara; açıklama Çar 22:00 (İstanbul)",
+   "olay": "Fed faiz kararı (basın toplantısı 22:30)",
+   "onem": "yuksek"
+  },
+  {
+   "zaman": "Per 10 Ara 16:30 (İstanbul)",
+   "olay": "ABD TÜFE (Kasım verisi)",
+   "onem": "yuksek"
+  }
  ],
  "riskler": [
   "Hafta sonu sonrası açılışta fiyat boşluğu oluşabilir",
