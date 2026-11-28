@@ -1,15 +1,15 @@
 {
-  "zaman": "2026-11-28T12:49:36+00:00",
-  "gram": 5998.84,
-  "ons": 3674.6,
+  "zaman": "2026-11-28T15:48:29+00:00",
+  "gram": 5999.0,
+  "ons": 3674.7,
   "kur": 50.7769,
   "son_veri_zamani": "2026-11-27T17:30:00+00:00",
   "piyasa_kapali": true,
   "degisim": {
     "3s": 0.27,
-    "24s": 1.7,
+    "24s": 1.71,
     "7g": 5.11,
-    "30g": -7.12,
+    "30g": -7.11,
     "1y": 3.22
   },
   "yil_ici_zirve": 7795.97,
@@ -63,10 +63,10 @@
         "kısa ortalama yükseliyor",
         "MACD pozitif"
       ],
-      "rsi": 68.2,
+      "rsi": 68.3,
       "macd_hist": 19.443,
-      "ema20": 5878.45,
-      "ema50": 5850.15,
+      "ema20": 5878.49,
+      "ema50": 5850.17,
       "seviyeler": {
         "destek": [
           5943.0,
@@ -92,8 +92,8 @@
         "MACD negatif"
       ],
       "rsi": 41.7,
-      "macd_hist": -37.849,
-      "ema50": 6385.31,
+      "macd_hist": -37.839,
+      "ema50": 6385.32,
       "ema200": 6389.52,
       "seviyeler": {
         "destek": [
@@ -119,8 +119,8 @@
         "MACD negatif"
       ],
       "rsi": 41.5,
-      "macd_hist": -105.136,
-      "ema20": 6448.3,
+      "macd_hist": -105.126,
+      "ema20": 6448.31,
       "ema50": 6277.25,
       "seviyeler": {
         "destek": [
@@ -137,7 +137,7 @@
   },
   "karne": {
     "kisa": {
-      "toplam": 67,
+      "toplam": 68,
       "dogru": 22,
       "son_20_dogru": 5,
       "son_20_toplam": 20
