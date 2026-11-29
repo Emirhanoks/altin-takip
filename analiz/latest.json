@@ -1,6 +1,6 @@
 {
- "olusturma": "2026-11-29T03:47:51+00:00",
- "ozet": "Piyasalar hafta sonu kapalı; gram altın Cuma kapanışında yaklaşık 5.999 TL (ons ~3.675 dolar, USD/TRY ~50,78) ve son 7 günde yaklaşık yüzde 5 yükseldi, ancak 30 günde hâlâ yüzde 4 civarı geride. Şahin Fed beklentisi ve ABD 10 yıllık faizinin ~%4,94 olması yükselişi sınırlıyor. Pazartesi açılışında 6.035 TL direnci ve 5.884-5.943 TL destek bandı izlenecek.",
+ "olusturma": "2026-11-29T06:48:57+00:00",
+ "ozet": "Piyasalar hafta sonu kapalı; gram altın Cuma kapanışında yaklaşık 5.999 TL (ons ~3.675 dolar, USD/TRY ~50,78), haftalık bazda yaklaşık %5 artıda ama 30 günde hâlâ yaklaşık %4 geride. Fed'in faiz artırım riski ve yüksek ABD 10 yıllık faizi yükselişi sınırlıyor. Pazartesi açılışında 6.035 TL direnci ve 5.884-5.943 TL destek bandı izlenecek.",
  "vadeler": {
   "kisa": {
    "yon": "yatay",
@@ -42,11 +42,25 @@
    "yorum": "13 Kasım tarihli başlığa göre faiz beklentileri şahinleşti; yükselişlerin kalıcılığı için engel. İçeriği doğrulayamadım."
   },
   {
+   "baslik": "Altın, enflasyon Fed faiz artırımlarını gündemde tutarken baskı altında kalmaya devam ediyor",
+   "etki": "negatif",
+   "kaynak": "FXStreet",
+   "url": "https://www.fxstreet.com/analysis/gold-remains-under-pressure-as-inflation-keeps-fed-rate-hikes-in-focus-202611160633",
+   "yorum": "16 Kasım tarihli başlığa göre enflasyon kaynaklı artırım beklentisi altına baskı yapıyor; içeriği doğrulayamadım."
+  },
+  {
    "baslik": "Merkez bankası alımı ve ETF girişleri 3. çeyrek altın talebini destekledi",
    "etki": "pozitif",
    "kaynak": "Kitco (WGC)",
    "url": "https://www.kitco.com/news/article/2026-11-03/gold-demand-remains-near-record-highs-central-bank-buying-surges-42-wgc",
    "yorum": "Başlığa göre merkez bankası alımları yüzde 42 arttı; orta-uzun vadede fiyata taban oluşturan unsur."
+  },
+  {
+   "baslik": "Merkez Bankası toplam rezervleri 13 Kasım haftasında 158,9 milyar dolara geriledi",
+   "etki": "notr",
+   "kaynak": "Forbes Türkiye",
+   "url": "https://www.forbes.com.tr/ekonomi/merkez-bankasi-toplam-rezervleri-13-kasim-haftasinda-158-9-milyar-dolara-geriledi",
+   "yorum": "Başlığa göre rezervler geriledi; kur tarafında TL baskısı gram altını onstan bağımsız destekleyebilir. İçeriği doğrulayamadım."
   }
  ],
  "trader_gorusleri": [
