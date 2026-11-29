@@ -1,18 +1,18 @@
 {
- "olusturma": "2026-11-29T00:48:34+00:00",
- "ozet": "Piyasalar hafta sonu kapalı; gram altın Cuma kapanışında yaklaşık 5.999 TL (ons ~3.675 dolar, USD/TRY ~50,78) ve haftayı yükselişle bitirdi. Şahin Fed beklentisi ve ABD 10 yıllık faizinin ~%4,94 olması yükselişi sınırlıyor. Son analizden bu yana yeni doğrulanabilir gelişme yok; pazartesi açılışında 6.035 TL direnci ve 5.884-5.943 TL destek bandı izlenecek.",
+ "olusturma": "2026-11-29T03:47:51+00:00",
+ "ozet": "Piyasalar hafta sonu kapalı; gram altın Cuma kapanışında yaklaşık 5.999 TL (ons ~3.675 dolar, USD/TRY ~50,78) ve son 7 günde yaklaşık yüzde 5 yükseldi, ancak 30 günde hâlâ yüzde 4 civarı geride. Şahin Fed beklentisi ve ABD 10 yıllık faizinin ~%4,94 olması yükselişi sınırlıyor. Pazartesi açılışında 6.035 TL direnci ve 5.884-5.943 TL destek bandı izlenecek.",
  "vadeler": {
   "kisa": {
    "yon": "yatay",
    "guven": 40,
-   "yorum": "Teknik tablo kısa vadede olumlu (EMA20/EMA50 üstü, MACD pozitif) ancak RSI 68 ile ısınmış ve fiyat 6.035 TL direncine yakın. Kısa vade karnemiz zayıf (son 20 tahminde 5 doğru) ve hafta sonu boşluk riski var; bu yüzden yatay ve düşük güven.",
+   "yorum": "Teknik tablo kısa vadede olumlu (EMA20/EMA50 üstü, MACD pozitif) ancak RSI 68 ile ısınmış ve fiyat 6.035 TL direncine yakın. Kısa vade karnemiz zayıf (son 20 tahminin 9'u doğru) ve hafta sonu boşluk riski var; bu yüzden yatay ve düşük güven.",
    "hedef": "5.943-6.035 TL bandı; 6.035 TL üstünde kalıcılık olursa 6.099 TL",
    "iptal": "5.884 TL altında kapanış (aşağı) veya 6.099 TL üstünde kapanış (yukarı)"
   },
   "orta": {
    "yon": "asagi",
    "guven": 55,
-   "yorum": "Fiyat EMA50 ve EMA200'ün (yaklaşık 6.385 TL) altında, MACD negatif, 30 günde yaklaşık yüzde 7 düşüş var. Fed artırım riski sürdükçe baskı devam edebilir; tepki yükselişlerinin 6.270 TL'ye uzanması olağan.",
+   "yorum": "Fiyat EMA50 ve EMA200'ün (yaklaşık 6.385 TL) altında, MACD negatif, 30 günde yaklaşık yüzde 4 düşüş var. Fed artırım riski sürdükçe baskı devam edebilir; tepki yükselişlerinin 6.270 TL'ye uzanması olağan.",
    "hedef": "5.941 TL desteği, kırılırsa daha aşağısı; tepki tavanı 6.269 TL",
    "iptal": "6.269 TL üzerinde kalıcı kapanış veya Fed artırım beklentisinin belirgin sönmesi"
   },
