@@ -1,6 +1,6 @@
 {
- "olusturma": "2026-11-30T09:48:41+00:00",
- "ozet": "Gram altın yaklaşık 6.015 TL (ons ~3.680-3.700 dolar, USD/TRY ~50,8) ile haftaya yükselişle başladı; son 3 saatte hafif geri çekildi. Ons Kasım'da yaklaşık %6 kayıpla 15 aylık dipten toparlanıyor; 8-9 Aralık Fed toplantısında artırım ağırlıklı olarak fiyatlanmış durumda. Kısa vadede teknik olumlu ama direnç yakın, orta vadede ortalamaların altındaki zayıf tablo sürüyor.",
+ "olusturma": "2026-11-30T12:50:08+00:00",
+ "ozet": "Gram altın yaklaşık 6.016 TL (ons ~3.683 dolar, USD/TRY ~50,8) ile haftaya yatay-hafif pozitif başladı; ons Kasım'da yaklaşık %5-6 kayıpla üçüncü aylık düşüşüne gidiyor. 8-9 Aralık'ta Fed artırımı neredeyse tam fiyatlanmış durumda ve dolar zirveye yakın. Kısa vadede teknik olumlu ama direnç yakın, orta vadede ortalamaların altındaki zayıf tablo sürüyor.",
  "vadeler": {
   "kisa": {
    "yon": "yatay",
@@ -56,18 +56,18 @@
    "yorum": "Başlığa göre merkez bankası alımları yüzde 42 arttı; orta-uzun vadede fiyata taban oluşturan unsur."
   },
   {
-   "baslik": "Altın yeni haftaya yükselişle başladı: gözler ABD'den gelecek iki veride",
-   "etki": "pozitif",
-   "kaynak": "Gazete Oksijen",
-   "url": "https://gazeteoksijen.com/ekonomi/altin-yeni-haftaya-yukselisle-basladi-piyasalarin-gozu-abdden-gelecek-iki-veride-297731",
-   "yorum": "Başlığa göre haftaya yükselişle başlandı; ABD verileri belirleyici (içeriği doğrulayamadım)."
-  },
-  {
    "baslik": "Altın 3.700 dolara yaklaştı, yeniden alım ilgisi",
    "etki": "pozitif",
    "kaynak": "FXStreet",
    "url": "https://www.fxstreet.com/news/gold-rises-to-near-3-700-on-renewed-buying-interest-202611300128",
    "yorum": "Başlığa göre ons 3.700 dolar yakınına yükseldi; gram altını destekler (içeriği doğrulayamadım)."
+  },
+  {
+   "baslik": "Altın 3.700 dolar civarında duraksadı: Fed artırım beklentisi ve jeopolitik risk doları destekliyor",
+   "etki": "notr",
+   "kaynak": "FinScans",
+   "url": "https://finscans.com/news/2026/11/30/gold-stalls-near-3700-as-fed-hike-bets-and-geopolitical",
+   "yorum": "Başlığa göre ons 3.700 dolar yakınında tıkandı; güçlü dolar ons ve dolayısıyla gram altın üzerinde tavan oluşturabilir (içeriği doğrulayamadım)."
   }
  ],
  "trader_gorusleri": [
@@ -82,9 +82,14 @@
    "kaynak": "https://www.kitco.com/news/article/2026-11-27/gold-rallies-above-3600-silver-surges-dollar-weakness-supports-metals-kitco"
   },
   {
-   "kim": "Goldman Sachs Research",
-   "gorus": "2026 sonu hedef 4.150, 2027 sonu 4.800 dolar; şahin Fed nedeniyle düşürüldü (başlığa göre).",
-   "kaynak": "https://investinglive.com/commodities/icymi-goldman-cuts-gold-forecasts-to-4-150-for-2026-4-800-for-2027-as-hawkish-fed-bites/"
+   "kim": "Goldman Sachs Research (Kitco, 17 Kasım)",
+   "gorus": "Başlığa göre faiz indirimleriyle Batılı yatırımcıların dönmesiyle altının 2028'de 5.600 dolara çıkacağı öngörülüyor; içeriği doğrulayamadım.",
+   "kaynak": "https://kitco.com/news/article/2026-11-17/gold-will-reclaim-5600oz-2028-rate-cuts-bring-western-investors-back"
+  },
+  {
+   "kim": "UBS (Kitco, 13 Ağustos)",
+   "gorus": "Başlığa göre 2027'nin ilk yarısında 5.000 dolar test edebilir; güncel Kasım fiyatının çok üzerinde, eski bir görüş olduğu için ağırlığı düşük.",
+   "kaynak": "https://www.kitco.com/news/article/2026-08-13/ubs-sees-gold-price-challenging-5000oz-h1-2027-lower-real-rates-softer-usd"
   }
  ],
  "takvim": [
