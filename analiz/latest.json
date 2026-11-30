@@ -1,11 +1,11 @@
 {
- "olusturma": "2026-11-29T21:47:39+00:00",
- "ozet": "Piyasalar hafta sonu kapalı; gram altın Cuma kapanışında yaklaşık 5.999 TL (ons ~3.675 dolar, USD/TRY ~50,78), haftalıkta yaklaşık %5 artıda, 30 günde yaklaşık %4 geride. Son 3 saatte yeni doğrulanabilir bir gelişme yok; Fed artırım riski ve yüksek ABD 10 yıllık faizi yükselişi sınırlıyor. Pazartesi açılışında 6.035 TL direnci ve 5.884-5.943 TL destek bandı izlenecek.",
+ "olusturma": "2026-11-30T00:48:57+00:00",
+ "ozet": "Gram altın Cuma kapanışında yaklaşık 5.999 TL (ons ~3.675 dolar, USD/TRY ~50,78); haftalıkta yaklaşık %5 artıda, 30 günde yaklaşık %4 geride. Yeni haftanın açılışında fiyat verisi henüz güncellenmedi, son 3 saatte doğrulanabilir yeni bir gelişme yok; Fed artırım riski ve yüksek ABD 10 yıllık faizi yükselişi sınırlıyor. Takip edilecek seviyeler: 6.035 TL direnç, 5.884-5.943 TL destek.",
  "vadeler": {
   "kisa": {
    "yon": "yatay",
    "guven": 40,
-   "yorum": "Teknik tablo kısa vadede olumlu (EMA20/EMA50 üstü, MACD pozitif) ancak RSI 68 ile ısınmış ve fiyat 6.035 TL direncine yakın. Kısa vade karnemiz zayıf (son 20 tahminin 12'si doğru) ve hafta sonu boşluk riski var; bu yüzden yatay ve düşük güven.",
+   "yorum": "Kısa vadeli teknik tablo olumlu (EMA20/EMA50 üstü, MACD pozitif) ama RSI 68 ile ısınmış ve fiyat 6.035 TL direncine yakın. Kısa vade karnemiz zayıf (son 20 tahminin 12'si doğru) ve hafta açılışında boşluk riski var; bu yüzden yatay, düşük güven.",
    "hedef": "5.943-6.035 TL bandı; 6.035 TL üstünde kalıcılık olursa 6.099 TL",
    "iptal": "5.884 TL altında kapanış (aşağı) veya 6.099 TL üstünde kapanış (yukarı)"
   },
@@ -92,7 +92,7 @@
    "onem": "yuksek"
   },
   {
-   "zaman": "Sal-Çar 8-9 Ara; açıklama Çar 22:00 (İstanbul)",
+   "zaman": "Çar 9 Ara 22:00 (İstanbul)",
    "olay": "Fed faiz kararı (basın toplantısı 22:30)",
    "onem": "yuksek"
   },
