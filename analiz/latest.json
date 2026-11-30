@@ -1,20 +1,20 @@
 {
- "olusturma": "2026-11-30T03:49:21+00:00",
- "ozet": "Yeni haftanın açılışında gram altın yaklaşık 6.050 TL (ons ~3.704 dolar, USD/TRY ~50,80) ile Cuma kapanışının üzerinde; ons Cuma günü %2,4 yükselip 3.650 dolar civarında kapanmıştı. Kasım ayını yaklaşık %6 düşüşle kapatıyoruz ve Fed'in 8-9 Aralık'ta faiz artırması neredeyse fiyatlanmış durumda (%96-99). Kısa vadede RSI 70 ile ısınmış fiyat 6.099 TL direncine yaklaşırken, orta vadede ortalamaların altındaki tablo sürüyor.",
+ "olusturma": "2026-11-30T06:49:48+00:00",
+ "ozet": "Gram altın yaklaşık 6.030 TL (ons ~3.690 dolar, USD/TRY ~50,80) ile haftaya yükselişle başladı; ons Cuma günü sert toparlanmıştı ve Kasım'ı yaklaşık %6 düşüşle kapatıyor. 8-9 Aralık Fed toplantısında artırım neredeyse fiyatlanmış durumda; ABD 10 yıllık faizi %4,9 civarında. Kısa vadede RSI 65 ile direnç bölgesine yaklaşan fiyatta yön net değil, orta vadede ortalamaların altındaki zayıf tablo sürüyor.",
  "vadeler": {
   "kisa": {
    "yon": "yatay",
    "guven": 45,
-   "yorum": "Teknik tablo kısa vadede olumlu (EMA20/EMA50 üstü, MACD pozitif) ama RSI 70 ile aşırı alım sınırında ve fiyat 6.099 TL direncine yakın. Kısa vade karnemiz zayıf (son 20 tahminin 11'i doğru); Salı ISM ve Cuma istihdam verisi öncesi sert yön beklemiyorum.",
-   "hedef": "6.035-6.099 TL bandı; 6.099 TL üstünde kalıcılıkta 6.150 TL",
+   "yorum": "Teknik tablo kısa vadede olumlu (EMA20/EMA50 üstü, MACD pozitif, RSI 65,6) ama fiyat 6.099 TL direncine yakın ve kısa vade karnemiz zayıf (son 20 tahminin 12'si doğru). Salı ISM ve Cuma istihdam verisi öncesi sert yön beklemiyorum.",
+   "hedef": "5.994-6.099 TL bandı; 6.099 TL üstünde kalıcılıkta 6.150 TL",
    "iptal": "5.994 TL altında kapanış (aşağı) veya 6.150 TL üstünde kapanış (yukarı)"
   },
   "orta": {
    "yon": "asagi",
    "guven": 55,
-   "yorum": "Fiyat EMA50 (~6.370) ve EMA200 (~6.386) altında, MACD negatif; Fed artırım ihtimali yüksek kalırken ABD 10 yıllık faiz yaklaşık %4,85-4,94 bölgesinde. Artırım fiyatlandığı için sürpriz yoksa düşüş sınırlı olabilir; yükselişler 6.270 TL civarında satıcı bulabilir.",
+   "yorum": "Fiyat EMA50 (~6.369) ve EMA200 (~6.385) altında, MACD negatif; Fed artırımı fiyatlandığı için sürpriz yoksa düşüş sınırlı kalabilir, yükselişler 6.269 TL civarında satıcı bulabilir.",
    "hedef": "5.941 TL desteği; kırılırsa 5.900 TL. Tepki tavanı 6.269 TL",
-   "iptal": "6.269 TL üzerinde kalıcı kapanış veya Fed'in artırım beklentisini belirgin biçimde yumuşatması"
+   "iptal": "6.269 TL üzerinde kalıcı kapanış veya Fed'in şahin beklentisinin belirgin yumuşaması"
   },
   "uzun": {
    "yon": "yatay",
@@ -33,6 +33,13 @@
    "kaynak": "Kitco",
    "url": "https://www.kitco.com/news/article/2026-11-27/gold-rallies-above-3600-silver-surges-dollar-weakness-supports-metals-kitco",
    "yorum": "27 Kasım'da ons günü yaklaşık %2,4 artıda tamamladı; Kitco'ya göre 8-9 Aralık'ta 25 baz puan artış ihtimali yaklaşık %96, 10 yıllık faiz ~%4,85. Teknik direnç 3.651 ve 3.697, destek 3.595 ve 3.503 dolar."
+  },
+  {
+   "baslik": "Altın ve gümüş 15 aylık dipten sıçradı, ancak Fed riskleri büyük",
+   "etki": "notr",
+   "kaynak": "Kitco",
+   "url": "https://www.kitco.com/news/article/2026-11-27/gold-and-silver-bounce-15-month-lows-fed-risks-loom-large",
+   "yorum": "Başlığa göre toparlanma 15 aylık dipten geldi; Fed riski sürdüğü için dönüşün kalıcılığı henüz kanıtlanmadı (içeriği doğrulayamadım)."
   },
   {
    "baslik": "Altın 3.653 dolar: Kasım'da yüzde 6 kayıp, cuma günü istihdam verisi",
@@ -67,14 +74,26 @@
   }
  ],
  "takvim": [
-  {"zaman": "Sal 1 Ara 18:00 (İstanbul)", "olay": "ABD ISM imalat", "onem": "orta"},
-  {"zaman": "Cum 4 Ara 16:30 (İstanbul)", "olay": "ABD istihdam raporu (Kasım)", "onem": "yuksek"},
-  {"zaman": "Çar 9 Ara 22:00 (İstanbul)", "olay": "Fed faiz kararı (8-9 Aralık toplantısı)", "onem": "yuksek"}
+  {
+   "zaman": "Sal 1 Ara 18:00 (İstanbul)",
+   "olay": "ABD ISM imalat",
+   "onem": "orta"
+  },
+  {
+   "zaman": "Cum 4 Ara 16:30 (İstanbul)",
+   "olay": "ABD istihdam raporu (Kasım)",
+   "onem": "yuksek"
+  },
+  {
+   "zaman": "Çar 9 Ara 22:00 (İstanbul)",
+   "olay": "Fed faiz kararı (8-9 Aralık toplantısı)",
+   "onem": "yuksek"
+  }
  ],
  "riskler": [
   "Artırım fiyatlanmış olsa da Fed'in daha şahin bir mesajı altını baskılayabilir",
-  "RSI 70 ile kısa vadede geri çekilme riski var",
-  "Hisse piyasasındaki oynaklık altında likidite satışı yaratabilir",
+  "RSI 65 ile direnç yakınında kısa vadeli geri çekilme riski var",
+  "Hisse piyasasındaki oynaklık (VIX 23,8) likidite satışı yaratabilir",
   "USD/TRY hareketi gram altını onstan bağımsız etkileyebilir"
  ]
 }
