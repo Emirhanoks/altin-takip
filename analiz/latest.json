@@ -1,30 +1,30 @@
 {
- "olusturma": "2026-11-30T12:50:08+00:00",
- "ozet": "Gram altın yaklaşık 6.016 TL (ons ~3.683 dolar, USD/TRY ~50,8) ile haftaya yatay-hafif pozitif başladı; ons Kasım'da yaklaşık %5-6 kayıpla üçüncü aylık düşüşüne gidiyor. 8-9 Aralık'ta Fed artırımı neredeyse tam fiyatlanmış durumda ve dolar zirveye yakın. Kısa vadede teknik olumlu ama direnç yakın, orta vadede ortalamaların altındaki zayıf tablo sürüyor.",
+ "olusturma": "2026-11-30T15:48:27+00:00",
+ "ozet": "Gram altın yaklaşık 6.009 TL (ons ~3.679 dolar, USD/TRY ~50,8) ile yatay seyrediyor; ons Kasım'da yaklaşık %6 kayıpla ay sonuna gidiyor. 8-9 Aralık Fed artırımı neredeyse tam fiyatlanmış, dolar endeksi güçlü ve 10 yıllık faiz %4,9 civarında. Brent petrolün bir günde yaklaşık %6,8 düşmesi ve hisselerin toparlanması risk algısını yumuşatıyor; kısa vadede yön net değil, orta vadede zayıf teknik tablo sürüyor.",
  "vadeler": {
   "kisa": {
    "yon": "yatay",
    "guven": 45,
-   "yorum": "Teknik tablo kısa vadede olumlu (EMA20/EMA50 üstü, MACD pozitif, RSI 63) ancak fiyat 6.035-6.099 TL direncine yakın ve kısa vade karnemiz zayıf (son 20 tahminin 13'ü doğru). Salı ISM ve Cuma istihdam verisi öncesi sert yön beklemiyorum.",
-   "hedef": "5.994-6.099 TL bandı; 6.099 TL üstünde kalıcılıkta 6.150 TL",
-   "iptal": "5.994 TL altında kapanış (aşağı) veya 6.150 TL üstünde kapanış (yukarı)"
+   "yorum": "Fiyat EMA20 (5.987) ve EMA50 (5.926) üzerinde ama kısa vade MACD negatif ve RSI 59; direnç 6.035-6.096 TL yakında. Kısa vade karnemiz orta (son 20 tahminin 14'ü doğru), Salı ISM ve Cuma istihdam öncesi sert hareket beklemiyorum.",
+   "hedef": "5.995-6.035 TL bandı; 6.096 TL üstünde kalıcılıkta 6.150 TL",
+   "iptal": "5.943 TL altında kapanış (aşağı) veya 6.096 TL üstünde kapanış (yukarı)"
   },
   "orta": {
    "yon": "asagi",
    "guven": 55,
-   "yorum": "Fiyat EMA50 (~6.369) ve EMA200 (~6.385) altında, MACD negatif; Fed artırımı fiyatlandığı için sürpriz yoksa düşüş sınırlı kalabilir, yükselişler 6.269 TL civarında satıcı bulabilir.",
+   "yorum": "Fiyat EMA50 (~6.368) ve EMA200 (~6.385) altında, MACD negatif, RSI 42; teknik tablo aşağı yönlü. Fed artırımı fiyatlandığı için sürpriz yoksa düşüş sınırlı kalabilir, yükselişler 6.269 TL civarında satıcı bulabilir.",
    "hedef": "5.941 TL desteği; kırılırsa 5.900 TL. Tepki tavanı 6.269 TL",
    "iptal": "6.269 TL üzerinde kalıcı kapanış veya Fed'in şahin beklentisinin belirgin yumuşaması"
   },
   "uzun": {
    "yon": "yatay",
    "guven": 40,
-   "yorum": "Yıl içi zirveden (7.796 TL) belirgin düşüş ve aşağı eğilimli teknik görünüm var; buna karşılık merkez bankası alımları ve TL'nin değer kaybı gramı destekliyor. Teknik ve temel çeliştiği için yatay.",
+   "yorum": "Yıl içi zirveden (7.796 TL) belirgin düşüş ve aşağı eğilimli teknik görünüm var; merkez bankası alımları ve TL'nin değer kaybı gramı destekliyor. Teknik ve temel çeliştiği için yatay, güven düşük.",
    "hedef": "Yaklaşık 5.900-7.355 TL geniş bant",
    "iptal": "5.900 TL altı kalıcı kırılma (aşağı) veya 7.355 TL üzeri (yukarı)"
   }
  },
- "ana_senaryo": "Gram 6.035-6.099 TL arasında dalgalanır; 6.099 TL direncinde tıkanırsa 5.994-5.941 TL desteklerine geri çekilir. Tetikleyici: Cuma istihdam verisi ve 8-9 Aralık Fed toplantısı.",
+ "ana_senaryo": "Gram 5.995-6.096 TL arasında dalgalanır; 6.096 TL direncinde tıkanırsa 5.995-5.941 TL desteklerine geri çekilir. Tetikleyici: Cuma istihdam verisi ve 8-9 Aralık Fed toplantısı.",
  "alternatif_senaryo": "Dolar ve tahvil faizi gevşer, ons 3.700 doların üzerinde tutunur; gram 6.099 TL'yi geçip 6.150 TL'ye yönelir.",
  "haberler": [
   {
@@ -111,8 +111,8 @@
  ],
  "riskler": [
   "Artırım fiyatlanmış olsa da Fed'in daha şahin bir mesajı altını baskılayabilir",
-  "RSI 65 ile direnç yakınında kısa vadeli geri çekilme riski var",
-  "Hisse piyasasındaki oynaklık (VIX 23,8) likidite satışı yaratabilir",
+  "Dolar endeksi aylık yaklaşık %2 yükselişte; güçlenmeye devam ederse ons baskı görür",
+  "VIX 23,5 ile oynaklık yüksek; likidite satışı altını da vurabilir",
   "USD/TRY hareketi gram altını onstan bağımsız etkileyebilir"
  ]
 }
