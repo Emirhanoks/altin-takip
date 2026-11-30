@@ -1,0 +1,26 @@
+{
+ "olusturma": "2026-11-30T21:48:42+00:00",
+ "ozet": "Gram altın yaklaşık 5.980 TL ile dar bantta (24 saatte -%0,3, 30 günde -%4,5); ons yaklaşık 3.660 dolar, USD/TRY 50,8. Güçlü dolar (DXY 104,4) ve %4,95 civarı ABD 10 yıllık faizi altını baskılıyor; Brent petrolün günlük %7 düşüşü risk iştahını değiştiriyor. Cuma ABD istihdam verisi ve 9 Aralık Fed kararına kadar yatay seyir bekliyorum.",
+ "vadeler": {
+  "kisa": {"yon": "yatay", "guven": 45, "yorum": "RSI 51, fiyat EMA20 (5.986) çevresinde, MACD hafif negatif; teknik nötr. Kısa vade karnemiz son 20 tahminde 15 doğru. Veri öncesi sert hareket beklemiyorum.", "hedef": "5.943-5.995 TL bandı; üstte 6.035 TL direnç", "iptal": "5.910 TL altı kapanış (aşağı) veya 6.035 TL üstü kapanış (yukarı)"},
+  "orta": {"yon": "asagi", "guven": 55, "yorum": "Fiyat EMA50 (6.367) ve EMA200 (6.385) altında, RSI 41, MACD negatif; teknik aşağı. Orta vade tahmin karnesi henüz boş olduğundan güveni sınırlı tutuyorum. Yükselişler 6.269 TL civarında satıcı bulabilir.", "hedef": "5.705 TL desteği; tepki tavanı 6.269 TL", "iptal": "6.269 TL üzerinde kalıcı kapanış veya Fed'den belirgin yumuşama"},
+  "uzun": {"yon": "yatay", "guven": 40, "yorum": "Teknik aşağı, fakat TL'nin değer kaybı gramı destekliyor; iki yönlü baskı nedeniyle yatay, güven düşük.", "hedef": "Yaklaşık 5.450-7.355 TL geniş bant", "iptal": "5.447 TL altı kalıcı kırılma (aşağı) veya 7.355 TL üzeri (yukarı)"}
+ },
+ "ana_senaryo": "Gram 5.943-6.035 TL arasında dalgalanır; Cuma istihdam verisi ve Fed toplantısına kadar dar bant ihtimali yüksek.",
+ "alternatif_senaryo": "Dolar ve tahvil faizi gevşer, ons 3.700 doların üzerine çıkar; gram 6.035 TL direncini aşıp 6.100 TL'ye yönelir.",
+ "haberler": [
+  {"baslik": "Altın faiz artırımı beklentileri ve güçlü dolar nedeniyle parlaklığını yitiriyor", "etki": "negatif", "kaynak": "Khaleej Times", "url": "https://www.khaleejtimes.com/business/gold-loses-shine-as-rate-hike-bets-foster-a-stronger-dollar", "yorum": "Yalnızca başlığı doğrulayabildim (tarihi belirsiz); güçlü dolar ve faiz beklentisi temasını destekliyor, gram altın için baskı unsuru."}
+ ],
+ "trader_gorusleri": [],
+ "takvim": [
+  {"zaman": "Sal 1 Ara 18:00 (İstanbul)", "olay": "ABD ISM imalat", "onem": "orta"},
+  {"zaman": "Cum 4 Ara 16:30 (İstanbul)", "olay": "ABD istihdam raporu (Kasım)", "onem": "yuksek"},
+  {"zaman": "Çar 9 Ara 22:00 (İstanbul)", "olay": "Fed faiz kararı (8-9 Aralık toplantısı)", "onem": "yuksek"}
+ ],
+ "riskler": [
+  "Fed'in beklenenden şahin mesajı altını baskılayabilir",
+  "Dolar endeksi aylık yaklaşık %2,4 yükselişte; güçlenirse ons zayıflar",
+  "VIX 22 civarında; likidite satışı altını da vurabilir",
+  "USD/TRY hareketi gram altını onstan bağımsız etkileyebilir"
+ ]
+}
