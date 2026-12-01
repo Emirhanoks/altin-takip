@@ -1,25 +1,29 @@
 {
- "olusturma": "2026-11-30T21:48:42+00:00",
- "ozet": "Gram altın yaklaşık 5.980 TL ile dar bantta (24 saatte -%0,3, 30 günde -%4,5); ons yaklaşık 3.660 dolar, USD/TRY 50,8. Güçlü dolar (DXY 104,4) ve %4,95 civarı ABD 10 yıllık faizi altını baskılıyor; Brent petrolün günlük %7 düşüşü risk iştahını değiştiriyor. Cuma ABD istihdam verisi ve 9 Aralık Fed kararına kadar yatay seyir bekliyorum.",
+ "olusturma": "2026-12-01T00:49:16+00:00",
+ "ozet": "Gram altın yaklaşık 5.960 TL; ons 3.650-3.675 dolar bandında, kasımda yaklaşık %5,4 düşüşle üçüncü aylık kaybına gidiyor. Piyasa 9 Aralık'ta Fed faiz artırımını neredeyse tam fiyatlıyor, dolar 20 aylık zirveye yakın; bu altını baskılıyor. Cuma günkü ABD istihdam verisi ve Fed kararına kadar dar bant bekliyorum.",
  "vadeler": {
-  "kisa": {"yon": "yatay", "guven": 45, "yorum": "RSI 51, fiyat EMA20 (5.986) çevresinde, MACD hafif negatif; teknik nötr. Kısa vade karnemiz son 20 tahminde 15 doğru. Veri öncesi sert hareket beklemiyorum.", "hedef": "5.943-5.995 TL bandı; üstte 6.035 TL direnç", "iptal": "5.910 TL altı kapanış (aşağı) veya 6.035 TL üstü kapanış (yukarı)"},
-  "orta": {"yon": "asagi", "guven": 55, "yorum": "Fiyat EMA50 (6.367) ve EMA200 (6.385) altında, RSI 41, MACD negatif; teknik aşağı. Orta vade tahmin karnesi henüz boş olduğundan güveni sınırlı tutuyorum. Yükselişler 6.269 TL civarında satıcı bulabilir.", "hedef": "5.705 TL desteği; tepki tavanı 6.269 TL", "iptal": "6.269 TL üzerinde kalıcı kapanış veya Fed'den belirgin yumuşama"},
-  "uzun": {"yon": "yatay", "guven": 40, "yorum": "Teknik aşağı, fakat TL'nin değer kaybı gramı destekliyor; iki yönlü baskı nedeniyle yatay, güven düşük.", "hedef": "Yaklaşık 5.450-7.355 TL geniş bant", "iptal": "5.447 TL altı kalıcı kırılma (aşağı) veya 7.355 TL üzeri (yukarı)"}
+  "kisa": {"yon": "yatay", "guven": 45, "yorum": "RSI 48, fiyat EMA20 (5.980) altında ama EMA50 (5.941) üstünde; teknik nötr. Haber akışı baskılı ama artırım büyük ölçüde fiyatlanmış durumda. Veri öncesi sert hareket beklemiyorum.", "hedef": "5.940-5.995 TL bandı; üstte 6.035 TL direnç", "iptal": "5.910 TL altı kapanış (aşağı) veya 6.035 TL üstü kapanış (yukarı)"},
+  "orta": {"yon": "asagi", "guven": 55, "yorum": "Fiyat EMA50 (6.367) ve EMA200 (6.385) altında, RSI 40, MACD negatif; teknik aşağı. Fed artırım döngüsü ve güçlü dolar temel görünümü de baskılıyor. Yükselişler 6.269 TL civarında satıcı bulabilir.", "hedef": "5.686 TL desteği; tepki tavanı 6.269 TL", "iptal": "6.269 TL üzerinde kalıcı kapanış veya Fed'den beklenenden yumuşak mesaj"},
+  "uzun": {"yon": "yatay", "guven": 40, "yorum": "Teknik aşağı, ancak TL'deki değer kaybı gramı destekliyor; iki yönlü baskı nedeniyle yatay, güven düşük.", "hedef": "Yaklaşık 5.430-7.355 TL geniş bant", "iptal": "5.429 TL altı kalıcı kırılma (aşağı) veya 7.355 TL üzeri (yukarı)"}
  },
- "ana_senaryo": "Gram 5.943-6.035 TL arasında dalgalanır; Cuma istihdam verisi ve Fed toplantısına kadar dar bant ihtimali yüksek.",
- "alternatif_senaryo": "Dolar ve tahvil faizi gevşer, ons 3.700 doların üzerine çıkar; gram 6.035 TL direncini aşıp 6.100 TL'ye yönelir.",
+ "ana_senaryo": "Gram 5.940-6.035 TL arasında dalgalanır; Cuma istihdam verisi ve 9 Aralık Fed kararına kadar dar bant ihtimali yüksek. Veri beklentiye uygun veya biraz zayıf gelirse altın sınırlı tepki verebilir.",
+ "alternatif_senaryo": "İstihdam güçlü gelir ya da Fed şahin tonda kalırsa dolar ve faiz yükselir, ons 3.567 dolar desteğine yönelir; gram 5.900 TL altına sarkabilir.",
  "haberler": [
-  {"baslik": "Altın faiz artırımı beklentileri ve güçlü dolar nedeniyle parlaklığını yitiriyor", "etki": "negatif", "kaynak": "Khaleej Times", "url": "https://www.khaleejtimes.com/business/gold-loses-shine-as-rate-hike-bets-foster-a-stronger-dollar", "yorum": "Yalnızca başlığı doğrulayabildim (tarihi belirsiz); güçlü dolar ve faiz beklentisi temasını destekliyor, gram altın için baskı unsuru."}
+  {"baslik": "Altın kasımda üçüncü aylık düşüşe gidiyor; gözler ABD istihdam verisinde", "etki": "negatif", "kaynak": "Business Recorder (Reuters)", "url": "https://brecorder.com/news/40451271/gold-poised-for-third-monthly-decline-as-focus-shifts-to-us-jobs-data", "yorum": "Spot altın 3.674 dolar, ay içinde yaklaşık %5,4 düşüş; piyasa Fed'in 9 Aralık'ta faiz artırmasını neredeyse tam fiyatlıyor, dolar 20 aylık zirveye yakın. Gram altın için baskı sürüyor."},
+  {"baslik": "Altın fiyatı 3.674 dolar: üçüncü aylık kayıp yolunda, istihdam raporu Cuma", "etki": "negatif", "kaynak": "FinanceFeeds", "url": "https://financefeeds.com/gold-price-today-3674-monday-third-monthly-loss-payrolls-4-december-bull-3742-bear-3567/", "yorum": "Robinhood tahmin piyasası 25 baz puan artırım olasılığını %92 gösteriyor; ABD 10 yıllık faiz %4,94. Ons için referans seviyeler 3.567 (aşağı) ve 3.742 dolar (yukarı)."}
  ],
- "trader_gorusleri": [],
+ "trader_gorusleri": [
+  {"kim": "Kyle Rodda (Reuters'a aktarılan analist yorumu)", "gorus": "Altın için en iyi senaryo, işgücü verisinin beklentiye uygun ya da biraz zayıf gelmesi.", "kaynak": "https://brecorder.com/news/40451271/gold-poised-for-third-monthly-decline-as-focus-shifts-to-us-jobs-data"},
+  {"kim": "ICICI Direct (Goodreturns üzerinden aktarılan)", "gorus": "Yakın destek 3.600 dolar; 3.720 yönünde hareket alanı görüyor.", "kaynak": "https://financefeeds.com/gold-price-today-3674-monday-third-monthly-loss-payrolls-4-december-bull-3742-bear-3567/"}
+ ],
  "takvim": [
   {"zaman": "Sal 1 Ara 18:00 (İstanbul)", "olay": "ABD ISM imalat", "onem": "orta"},
-  {"zaman": "Cum 4 Ara 16:30 (İstanbul)", "olay": "ABD istihdam raporu (Kasım)", "onem": "yuksek"},
+  {"zaman": "Cum 4 Ara 16:30 (İstanbul)", "olay": "ABD tarım dışı istihdam (beklenti 90 bin, önceki 165 bin)", "onem": "yuksek"},
   {"zaman": "Çar 9 Ara 22:00 (İstanbul)", "olay": "Fed faiz kararı (8-9 Aralık toplantısı)", "onem": "yuksek"}
  ],
  "riskler": [
-  "Fed'in beklenenden şahin mesajı altını baskılayabilir",
-  "Dolar endeksi aylık yaklaşık %2,4 yükselişte; güçlenirse ons zayıflar",
+  "Fed'in beklenenden şahin mesajı veya hızlı artırım patikası altını baskılayabilir",
+  "Dolar 20 aylık zirveye yakın; daha da güçlenirse ons zayıflar",
   "VIX 22 civarında; likidite satışı altını da vurabilir",
   "USD/TRY hareketi gram altını onstan bağımsız etkileyebilir"
  ]
