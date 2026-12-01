@@ -1,6 +1,6 @@
 {
- "olusturma": "2026-12-01T18:48:28+00:00",
- "ozet": "Gram altın son verilere göre yaklaşık 5.946 TL'de (ons ~3.638 dolar, USD/TRY ~50,83); son 3 saatte yaklaşık %1,4 geriledi ve fiyat kısa vadeli ortalamaların altına döndü. Dolar endeksi ve ABD 10 yıllık faizi yüksek seyrediyor, Fed'in 8-9 Aralık'ta artırım yapması bekleniyor. Cuma günkü ABD istihdam verisi ve Fed mesajı yön belirleyici olacak.",
+ "olusturma": "2026-12-01T21:53:10+00:00",
+ "ozet": "Gram altın son veriyle yaklaşık 5.930 TL'de (ons ~3.628 dolar, USD/TRY ~50,83); 30 günde yaklaşık %5 geride ve fiyat kısa ve orta vadeli ortalamaların altında. Güçlü dolar, yüksek ABD faizi ve 9 Aralık'ta beklenen Fed artırımı baskı yaratırken TL'deki değer kaybı düşüşü kısmen frenliyor. Cuma günkü ABD istihdam verisi ve Fed mesajı yön belirleyici.",
  "vadeler": {
   "kisa": {
    "yon": "asagi",
@@ -19,7 +19,7 @@
   "uzun": {
    "yon": "yatay",
    "guven": 40,
-   "yorum": "Teknik aşağı eğilimli, ancak gram altın TL zayıflığıyla ons düşüşünü kısmen telafi ediyor; iki yönlü etki nedeniyle yön net değil, güven düşük.",
+   "yorum": "Teknik görünüm zayıf; Goldman Sachs 2027 sonu için ons 4.650 dolar hedefliyor (bugünkü ~3.630 dolara göre yukarı), Fed indirim döngüsüne dönerse altın toparlanabilir. Ancak Fed artırım döngüsü sürerken yön net değil, güven düşük.",
    "hedef": "Yaklaşık 5.580-7.355 TL geniş bant",
    "iptal": "5.580 TL altı kalıcı kırılma (aşağı) veya 7.355 TL üzeri (yukarı)"
   }
@@ -57,6 +57,11 @@
   }
  ],
  "trader_gorusleri": [
+  {
+   "kim": "Goldman Sachs",
+   "gorus": "Kısa vadede Fed artırımları nedeniyle aşağı yönlü risk ve yüksek oynaklık; 2027 sonu ons hedefi 4.650 dolar, Fed indirimleri Kasım 2027'den sonra başlarsa 2028'de 5.600 doların üzeri. Merkez bankası alımlarının ayda ortalama 60 ton olması varsayılıyor.",
+   "kaynak": "https://kitco.com/news/article/2026-11-17/gold-will-reclaim-5600oz-2028-rate-cuts-bring-western-investors-back"
+  },
   {
    "kim": "Kitco teknik seviyeleri",
    "gorus": "Ons altında direnç 3.680, 3.690, 3.710 ve 3.792 dolar; destek 3.584, 3.550 ve 3.427 dolar.",
@@ -100,6 +105,6 @@
   "Dolar yeniden güçlenirse ons 3.584 dolar desteğine döner",
   "Orta Doğu gerginliği hızla yatışırsa güvenli liman talebi azalır",
   "USD/TRY hareketi gram altını onstan bağımsız etkileyebilir",
-  "Bu çalıştırmada haber taraması yeni kaynak getirmedi; haber listesi önceki doğrulanmış kaynaklara dayanıyor"
+  "Bu çalıştırmada fiyat verisi yaklaşık 3 saat eski (18:49 UTC); sonraki saatlerdeki hareket yansımamış olabilir"
  ]
 }

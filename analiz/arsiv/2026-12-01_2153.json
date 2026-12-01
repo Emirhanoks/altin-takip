@@ -1,0 +1,110 @@
+{
+ "olusturma": "2026-12-01T21:53:10+00:00",
+ "ozet": "Gram altın son veriyle yaklaşık 5.930 TL'de (ons ~3.628 dolar, USD/TRY ~50,83); 30 günde yaklaşık %5 geride ve fiyat kısa ve orta vadeli ortalamaların altında. Güçlü dolar, yüksek ABD faizi ve 9 Aralık'ta beklenen Fed artırımı baskı yaratırken TL'deki değer kaybı düşüşü kısmen frenliyor. Cuma günkü ABD istihdam verisi ve Fed mesajı yön belirleyici.",
+ "vadeler": {
+  "kisa": {
+   "yon": "asagi",
+   "guven": 50,
+   "yorum": "Fiyat EMA20 (5.990) ve EMA50 (5.965) altına indi, RSI 42 ve MACD negatif; teknik tablo kısa vadede zayıf. Kritik veriler öncesi sert bir hareket beklenmiyor, 5.908 TL desteği izlenmeli.",
+   "hedef": "5.908 TL, kırılırsa 5.877 TL; tepki direnci 5.995 TL",
+   "iptal": "5.995 TL üzerinde kalıcı kapanış"
+  },
+  "orta": {
+   "yon": "asagi",
+   "guven": 60,
+   "yorum": "Fiyat EMA50 (6.351) ve EMA200 (6.381) altında, MACD negatif, 30 günlük değişim yaklaşık -%5. Fed artırım döngüsü ve güçlü dolar baskı yaratıyor; TL'deki değer kaybı düşüşü kısmen frenliyor.",
+   "hedef": "5.674 TL desteği; kırılırsa 5.402 TL. Tepki tavanı 6.269 TL",
+   "iptal": "6.269 TL üzerinde kalıcı kapanış veya Fed'den beklenenden yumuşak mesaj"
+  },
+  "uzun": {
+   "yon": "yatay",
+   "guven": 40,
+   "yorum": "Teknik görünüm zayıf; Goldman Sachs 2027 sonu için ons 4.650 dolar hedefliyor (bugünkü ~3.630 dolara göre yukarı), Fed indirim döngüsüne dönerse altın toparlanabilir. Ancak Fed artırım döngüsü sürerken yön net değil, güven düşük.",
+   "hedef": "Yaklaşık 5.580-7.355 TL geniş bant",
+   "iptal": "5.580 TL altı kalıcı kırılma (aşağı) veya 7.355 TL üzeri (yukarı)"
+  }
+ },
+ "ana_senaryo": "Fed artırımı büyük ölçüde fiyatlandığı için gram 5.880-6.000 TL aralığında zayıf seyreder; Cuma ABD istihdamı ve 9 Aralık Fed mesajı yön verir. Şahin mesajda 5.877 TL altı test edilebilir.",
+ "alternatif_senaryo": "İstihdam zayıf gelir ya da Fed yumuşak ton verirse dolar ve faiz geriler, ons toparlanır ve gram 6.035-6.100 TL direncini test eder.",
+ "haberler": [
+  {
+   "baslik": "Altın, zayıflayan dolar ve Orta Doğu gerginliğiyle toparlandı; spot ~3.654 dolar",
+   "etki": "pozitif",
+   "kaynak": "Kitco",
+   "url": "https://www.kitco.com/news/article/2026-12-01/gold-rises-silver-rallies-dollar-eases-ahead-key-us-jobs-data-kitco-am",
+   "yorum": "Dolar 20 aylık zirveden döndü; ancak Kitco'ya göre vadeli piyasalar 9 Aralık'ta 25 baz puan artırıma yaklaşık %100 ihtimal veriyor, bu yükselişi sınırlıyor."
+  },
+  {
+   "baslik": "Altın yüksek dolar ve faiz artırımı beklentileriyle üçüncü aylık düşüşe gidiyor",
+   "etki": "negatif",
+   "kaynak": "Kitco (Reuters)",
+   "url": "https://www.kitco.com/news/off-the-wire/2026-11-30/gold-price-heads-third-monthly-drop-higher-dollar-and-rate-hike-bets",
+   "yorum": "Aylık düşüş serisi altındaki zayıf momentumu gösteriyor; gram altın bu baskıyı TL zayıflığıyla kısmen dengeliyor."
+  },
+  {
+   "baslik": "Altın fiyatları güçlü dolar ve Fed artırım beklentisiyle geriledi",
+   "etki": "negatif",
+   "kaynak": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/01/gold-prices-metal-federal-reserve-dollar.html",
+   "yorum": "Başlığa göre güçlü dolar ve faiz artırımı beklentisi ons altın üzerinde baskı unsuru olmaya devam ediyor."
+  },
+  {
+   "baslik": "HSBC'ye göre TCMB aralıkta faiz indirimine ara verebilir",
+   "etki": "notr",
+   "kaynak": "Ekoturk",
+   "url": "https://www.ekoturk.com/ekonomi-verileri/hsbcye-gore-tcmb-aralikta-faiz-indirimine-ara-verebilir",
+   "yorum": "Başlığa göre TCMB indirim yapmayabilir; bu TL'yi destekleyebilir ve gramdaki kur kaynaklı yükseliş desteğini azaltabilir. TCMB kararı 10 Aralık'ta."
+  }
+ ],
+ "trader_gorusleri": [
+  {
+   "kim": "Goldman Sachs",
+   "gorus": "Kısa vadede Fed artırımları nedeniyle aşağı yönlü risk ve yüksek oynaklık; 2027 sonu ons hedefi 4.650 dolar, Fed indirimleri Kasım 2027'den sonra başlarsa 2028'de 5.600 doların üzeri. Merkez bankası alımlarının ayda ortalama 60 ton olması varsayılıyor.",
+   "kaynak": "https://kitco.com/news/article/2026-11-17/gold-will-reclaim-5600oz-2028-rate-cuts-bring-western-investors-back"
+  },
+  {
+   "kim": "Kitco teknik seviyeleri",
+   "gorus": "Ons altında direnç 3.680, 3.690, 3.710 ve 3.792 dolar; destek 3.584, 3.550 ve 3.427 dolar.",
+   "kaynak": "https://www.kitco.com/news/article/2026-12-01/gold-rises-silver-rallies-dollar-eases-ahead-key-us-jobs-data-kitco-am"
+  },
+  {
+   "kim": "Mynet Finans (kısa vadeli referans)",
+   "gorus": "Gram altında destek 5.836 TL, direnç 6.018 TL; ons için destek 3.579, direnç 3.680 dolar.",
+   "kaynak": "https://finans.mynet.com/haber/detay/altin/bugun-ceyrek-altin-kac-tl-1-aralik-sali-2026-gram-tam-cumhuriyet-kapalicarsi-anlik-fiyatlar/585610/"
+  }
+ ],
+ "takvim": [
+  {
+   "zaman": "Sal 1 Ara 18:00",
+   "olay": "ABD ISM imalat, JOLTS",
+   "onem": "orta"
+  },
+  {
+   "zaman": "Çar 2 Ara 16:15",
+   "olay": "ABD ADP özel sektör istihdamı",
+   "onem": "orta"
+  },
+  {
+   "zaman": "Cum 4 Ara 16:30",
+   "olay": "ABD tarım dışı istihdam (Kasım)",
+   "onem": "yuksek"
+  },
+  {
+   "zaman": "Çar 9 Ara akşam",
+   "olay": "Fed faiz kararı (8-9 Aralık toplantısı)",
+   "onem": "yuksek"
+  },
+  {
+   "zaman": "Per 10 Ara",
+   "olay": "TCMB faiz kararı",
+   "onem": "yuksek"
+  }
+ ],
+ "riskler": [
+  "Fed'in beklenenden şahin mesajı veya Ocak'ta ikinci artırım sinyali altını baskılayabilir",
+  "Dolar yeniden güçlenirse ons 3.584 dolar desteğine döner",
+  "Orta Doğu gerginliği hızla yatışırsa güvenli liman talebi azalır",
+  "USD/TRY hareketi gram altını onstan bağımsız etkileyebilir",
+  "Bu çalıştırmada fiyat verisi yaklaşık 3 saat eski (18:49 UTC); sonraki saatlerdeki hareket yansımamış olabilir"
+ ]
+}
