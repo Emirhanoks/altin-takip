@@ -1,24 +1,26 @@
 {
- "olusturma": "2026-12-01T09:48:35+00:00",
- "ozet": "Gram altın yaklaşık 5.994 TL, ons yaklaşık 3.668 dolar; son 24 saatte %0,4 geriledi, 30 günde %4,3 düştü ve altın üçüncü aylık kayba gidiyor. Güçlü dolar ve Fed'in faiz artırımı beklentileri ons altını baskılıyor, USD/TRY (50,83) gramı kısmen destekliyor. Cuma günkü ABD istihdam verisi ve Fed kararına kadar dar ve kararsız bir seyir bekleniyor.",
+ "olusturma": "2026-12-01T12:48:49+00:00",
+ "ozet": "Gram altın 6.015 TL civarında (ons yaklaşık 3.681 dolar, USD/TRY 50,83); son 7 günde %2 yükselse de 30 günde %3,9 geride ve altın üçüncü aylık düşüşe gidiyor. Güçlü dolar ve Fed'in Aralık'ta faiz artırabileceği beklentisi ons altını baskılıyor, TL'deki değer kaybı gramı kısmen koruyor. Cuma günkü ABD istihdam verisi ve 9 Aralık Fed kararına kadar dar ve kararsız bir seyir bekleniyor.",
  "vadeler": {
-  "kisa": {"yon": "yatay", "guven": 45, "yorum": "Fiyat EMA20 (5.974) ve EMA50'nin (5.948) üzerinde, RSI 55; kısa vadeli teknik hafif olumlu. Ancak dolar ve faiz baskısı sürüyor, önemli veri öncesi dar bantta kalma olasılığı yüksek.",
-          "hedef": "5.940-6.035 TL bandı; kırılırsa 5.910 TL veya 6.096 TL", "iptal": "5.940 TL altı kapanış (aşağı) veya 6.035 TL üzeri kapanış (yukarı)"},
-  "orta": {"yon": "asagi", "guven": 55, "yorum": "Fiyat EMA50 (6.353) ve EMA200 (6.381) altında, RSI 42, MACD negatif; teknik aşağı. Fed artırım beklentisi ve güçlü dolar temel görünümü de baskılıyor.",
+  "kisa": {"yon": "yatay", "guven": 45, "yorum": "Fiyat EMA20 (5.984) ve EMA50'nin (5.956) üzerinde, RSI 58; kısa vadeli teknik olumlu, ancak 6.035 TL direnci aşılamadı. Dolar ve faiz baskısı sürerken önemli veri öncesi dar bantta kalma olasılığı yüksek.",
+          "hedef": "5.995-6.035 TL bandı; kırılırsa 5.940 TL veya 6.096 TL", "iptal": "5.940 TL altı kapanış (aşağı) veya 6.035 TL üzeri kalıcı kapanış (yukarı)"},
+  "orta": {"yon": "asagi", "guven": 55, "yorum": "Fiyat EMA50 (6.354) ve EMA200 (6.381) altında, RSI 43, MACD negatif; teknik aşağı. Fed artırım beklentisi ve güçlü dolar temel görünümü de baskılıyor.",
           "hedef": "5.900-5.940 TL desteği, kırılırsa yıl içi dip 5.580 TL; tepki tavanı 6.206 TL", "iptal": "6.206 TL üzerinde kalıcı kapanış veya Fed'den beklenenden yumuşak mesaj"},
   "uzun": {"yon": "yatay", "guven": 40, "yorum": "Teknik aşağı, ancak TL'deki değer kaybı gramı destekliyor; iki yönlü baskı nedeniyle yatay, güven düşük.",
           "hedef": "Yaklaşık 5.580-7.355 TL geniş bant", "iptal": "5.580 TL altı kalıcı kırılma (aşağı) veya 7.355 TL üzeri (yukarı)"}
  },
- "ana_senaryo": "Cuma istihdam verisi ve Fed kararına kadar gram 5.910-6.035 TL aralığında dalgalanır; 5.910 TL altı kapanışlar 5.900 TL desteğine yeni test getirebilir.",
- "alternatif_senaryo": "İstihdam beklentiden zayıf gelir veya Fed artırım beklentisi gevşerse dolar geriler, gram 6.035-6.096 TL direncine toparlanır.",
+ "ana_senaryo": "Cuma istihdam verisi ve 9 Aralık Fed kararına kadar gram 5.940-6.035 TL aralığında dalgalanır; 5.940 TL altı kapanışlar 5.900 TL desteğine yeni test getirebilir.",
+ "alternatif_senaryo": "İstihdam beklentiden zayıf gelir veya Fed artırım beklentisi gevşerse dolar geriler, gram 6.035-6.096 TL direncini test eder.",
  "haberler": [
-  {"baslik": "Altın yüksek dolar ve faiz artırımı beklentileriyle üçüncü aylık düşüşe gidiyor", "etki": "negatif", "kaynak": "Korea Times (Reuters)", "url": "https://www.koreatimes.co.kr/world/20261201/gold-heads-for-third-monthly-drop-on-higher-dollar-and-rate-hike-bets", "yorum": "Güçlü dolar ve Fed artırım beklentileri ons altını baskılıyor; gram altın bu baskıyı kısmen yansıtıyor."},
-  {"baslik": "Altın üçüncü aylık düşüşe gidiyor: dolar yükseliyor, faiz artırımı beklentileri artıyor", "etki": "negatif", "kaynak": "CNBC", "url": "https://www.cnbc.com/2026/11/30/gold-silver-metals-us-federal-reserve-jobs.html", "yorum": "Aynı tema: aylık kayıp serisi sürüyor, odak ABD istihdam verisi ve Fed'de."},
-  {"baslik": "Altın üçüncü aylık düşüş yolunda, odak ABD istihdam verisinde", "etki": "negatif", "kaynak": "Business Recorder (Reuters)", "url": "https://www.brecorder.com/news/40451271/gold-poised-for-third-monthly-decline-as-focus-shifts-to-us-jobs-data", "yorum": "Piyasa verilere kilitlenmiş durumda; beklentiden zayıf istihdam altın için en iyi senaryo."},
-  {"baslik": "Ons altın 3.700 doların altında zorlanıyor, şahin Fed beklentisi alıcıları temkinli tutuyor", "etki": "negatif", "kaynak": "FXStreet", "url": "https://www.fxstreet.com/news/gold-struggles-below-3-700-as-hawkish-fed-bets-keep-buyers-cautious-202611301109", "yorum": "3.700 dolar ons için psikolojik direnç; gram altında yaklaşık 6.035 TL bölgesine denk geliyor."}
+  {"baslik": "Altın yüksek dolar ve faiz artırımı beklentileriyle üçüncü aylık düşüşe gidiyor", "etki": "negatif", "kaynak": "Korea Times (Reuters)", "url": "https://www.koreatimes.co.kr/world/20261201/gold-heads-for-third-monthly-drop-on-higher-dollar-and-rate-hike-bets", "yorum": "Güçlü dolar ve Fed artırım beklentileri ons altını baskılıyor; gram altın bu baskıyı TL zayıflığıyla kısmen dengeliyor."},
+  {"baslik": "Altın üçüncü aylık düşüşe gidiyor: dolar yükseliyor, faiz artırımı beklentileri artıyor", "etki": "negatif", "kaynak": "CNBC", "url": "https://www.cnbc.com/2026/11/30/gold-silver-metals-us-federal-reserve-jobs.html", "yorum": "Aylık kayıp serisi sürüyor, odak ABD istihdam verisi ve Fed'de."},
+  {"baslik": "Altın üçüncü aylık düşüş yolunda, odak ABD istihdam verisinde", "etki": "negatif", "kaynak": "Business Recorder (Reuters)", "url": "https://www.brecorder.com/news/40451271/gold-poised-for-third-monthly-decline-as-focus-shifts-to-us-jobs-data", "yorum": "Piyasa verilere kilitli; beklentiden zayıf istihdam altın için en iyi senaryo."},
+  {"baslik": "Ons altın 3.700 doların altında zorlanıyor, şahin Fed beklentisi alıcıları temkinli tutuyor", "etki": "negatif", "kaynak": "FXStreet", "url": "https://www.fxstreet.com/news/gold-struggles-below-3-700-as-hawkish-fed-bets-keep-buyers-cautious-202611301109", "yorum": "3.700 dolar ons için psikolojik direnç; gram altında yaklaşık 6.045 TL bölgesine denk geliyor."},
+  {"baslik": "ABD istihdamı 165 bin arttı, Aralık'ta Fed artırımı ihtimali güçlendi (Kasım başı)", "etki": "negatif", "kaynak": "Kitco", "url": "https://www.kitco.com/news/article/2026-11-06/gold-falls-us-payrolls-surge-165000-strengthening-december-fed-hike-case", "yorum": "Güçlü veri artırım beklentisini besledi; Cuma'daki yeni istihdam verisi aynı temanın devamı niteliğinde."}
  ],
  "trader_gorusleri": [
-  {"kim": "Kyle Rodda (Reuters'a aktarılan analist yorumu)", "gorus": "Altın için en iyi senaryo, işgücü verisinin beklentiye uygun ya da biraz zayıf gelmesi.", "kaynak": "https://www.brecorder.com/news/40451271/gold-poised-for-third-monthly-decline-as-focus-shifts-to-us-jobs-data"}
+  {"kim": "Kyle Rodda (Reuters'a aktarılan analist yorumu)", "gorus": "Altın için en iyi senaryo, işgücü verisinin beklentiye uygun ya da biraz zayıf gelmesi.", "kaynak": "https://www.brecorder.com/news/40451271/gold-poised-for-third-monthly-decline-as-focus-shifts-to-us-jobs-data"},
+  {"kim": "Goldman Sachs (17 Kasım, Kitco başlığı)", "gorus": "Faiz indirimleri Batılı yatırımcıyı geri getirdiğinde altının 2028'de ons başına 5.600 doları yeniden göreceği öngörülüyor; bu uzun vadeli bir görüş, yakın vadeli fiyat için sinyal değil.", "kaynak": "https://kitco.com/news/article/2026-11-17/gold-will-reclaim-5600oz-2028-rate-cuts-bring-western-investors-back"}
  ],
  "takvim": [
   {"zaman": "Sal 1 Ara 18:00 (İstanbul)", "olay": "ABD ISM imalat", "onem": "orta"},
@@ -28,7 +30,7 @@
  "riskler": [
   "Fed'in beklenenden şahin mesajı veya hızlı artırım patikası altını baskılayabilir",
   "Dolar güçlenmeye devam ederse ons zayıflar",
-  "VIX 22 civarında; likidite satışı altını da vurabilir",
+  "VIX 21 civarında; likidite satışı altını da vurabilir",
   "USD/TRY hareketi gram altını onstan bağımsız etkileyebilir"
  ]
 }
