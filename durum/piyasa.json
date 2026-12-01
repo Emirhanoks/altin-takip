@@ -1,83 +1,79 @@
 {
-  "zaman": "2026-12-01T12:49:11+00:00",
-  "gram": 6038.84,
-  "ons": 3695.1,
-  "kur": 50.8319,
-  "son_veri_zamani": "2026-12-01T12:00:00+00:00",
+  "zaman": "2026-12-01T15:50:00+00:00",
+  "gram": 5945.92,
+  "ons": 3638.1,
+  "kur": 50.8339,
+  "son_veri_zamani": "2026-12-01T15:00:00+00:00",
   "piyasa_kapali": false,
   "degisim": {
-    "3s": 0.64,
-    "24s": 0.66,
-    "7g": 1.9,
-    "30g": -3.54,
-    "1y": 3.46
+    "3s": -1.4,
+    "24s": -0.73,
+    "7g": 2.4,
+    "30g": -5.02,
+    "1y": 1.87
   },
   "yil_ici_zirve": 7795.97,
   "yil_ici_dip": 5579.58,
   "baglam": {
     "dolar_endeksi": {
-      "son": 104.213,
-      "gunluk_degisim_yuzde": -0.17,
-      "aylik_degisim_yuzde": 2.29
+      "son": 104.562,
+      "gunluk_degisim_yuzde": 0.16,
+      "aylik_degisim_yuzde": 2.63
     },
     "abd_10y_faiz": {
-      "son": 4.923,
-      "gunluk_degisim_yuzde": -0.26,
-      "aylik_degisim_yuzde": -1.32
+      "son": 5.042,
+      "gunluk_degisim_yuzde": 2.42,
+      "aylik_degisim_yuzde": 2.29
     },
     "gumus_ons": {
-      "son": 44.5,
-      "gunluk_degisim_yuzde": 3.69,
-      "aylik_degisim_yuzde": -9.36
+      "son": 43.51,
+      "gunluk_degisim_yuzde": 1.38,
+      "aylik_degisim_yuzde": -11.38
     },
     "brent": {
-      "son": 89.72,
-      "gunluk_degisim_yuzde": -6.21,
-      "aylik_degisim_yuzde": -23.73
+      "son": 91.87,
+      "gunluk_degisim_yuzde": -3.96,
+      "aylik_degisim_yuzde": -21.91
     },
     "sp500": {
-      "son": 7344.73,
-      "gunluk_degisim_yuzde": 0.65,
-      "aylik_degisim_yuzde": -4.87
+      "son": 7395.6001,
+      "gunluk_degisim_yuzde": 0.69,
+      "aylik_degisim_yuzde": -2.43
     },
     "vix": {
-      "son": 20.58,
-      "gunluk_degisim_yuzde": -6.28,
-      "aylik_degisim_yuzde": -2.7
+      "son": 20.18,
+      "gunluk_degisim_yuzde": -8.11,
+      "aylik_degisim_yuzde": -4.59
     }
   },
-  "kapalicarsi": {
-    "alis": 5985.88,
-    "satis": 5986.66,
-    "kaynak": "finans.truncgil.com"
-  },
+  "kapalicarsi": null,
   "teknik": {
     "kisa": {
-      "yon": "yukari",
-      "puan": 100,
-      "guven": 85,
+      "yon": "asagi",
+      "puan": -40,
+      "guven": 55,
       "nedenler": [
-        "fiyat EMA20 üstünde",
-        "fiyat EMA50 üstünde",
+        "fiyat EMA20 altında",
+        "fiyat EMA50 altında",
         "EMA20 > EMA50",
         "kısa ortalama yükseliyor",
-        "MACD pozitif"
+        "MACD negatif"
       ],
-      "rsi": 62.8,
-      "macd_hist": 4.96,
-      "ema20": 5993.89,
-      "ema50": 5962.88,
+      "rsi": 42.2,
+      "macd_hist": -2.859,
+      "ema20": 5990.29,
+      "ema50": 5964.88,
       "seviyeler": {
         "destek": [
-          5995.12,
-          5940.05
+          5907.89,
+          5877.11
         ],
         "direnc": [
-          6096.4,
-          6150.62
+          5995.12,
+          6034.77
         ],
         "direnc_projeksiyon": false,
-        "atr": 32.16
+        "atr": 36.7
       }
     },
     "orta": {
@@ -91,20 +87,21 @@
         "kısa ortalama düşüyor",
         "MACD negatif"
       ],
-      "rsi": 43.6,
-      "macd_hist": -8.237,
-      "ema50": 6354.62,
-      "ema200": 6381.5,
+      "rsi": 40.2,
+      "macd_hist": -14.167,
+      "ema50": 6350.97,
+      "ema200": 6380.57,
       "seviyeler": {
         "destek": [
-          5940.96
+          5674.05,
+          5402.17
         ],
         "direnc": [
           6269.33,
           6534.76
         ],
         "direnc_projeksiyon": false,
-        "atr": 181.27
+        "atr": 181.25
       }
     },
     "uzun": {
@@ -118,13 +115,14 @@
         "kısa ortalama düşüyor",
         "MACD negatif"
       ],
-      "rsi": 42.4,
-      "macd_hist": -100.365,
-      "ema20": 6404.35,
-      "ema50": 6265.73,
+      "rsi": 40.4,
+      "macd_hist": -106.295,
+      "ema20": 6395.5,
+      "ema50": 6262.09,
       "seviyeler": {
         "destek": [
-          5900.11
+          5409.75,
+          4873.57
         ],
         "direnc": [
           7355.01,
@@ -137,9 +135,9 @@
   },
   "karne": {
     "kisa": {
-      "toplam": 90,
-      "dogru": 40,
-      "son_20_dogru": 16,
+      "toplam": 92,
+      "dogru": 41,
+      "son_20_dogru": 15,
       "son_20_toplam": 20
     },
     "orta": {
