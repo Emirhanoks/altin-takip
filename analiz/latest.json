@@ -1,18 +1,18 @@
 {
- "olusturma": "2026-12-02T21:54:15+00:00",
- "ozet": "Gram altın yaklaşık 6.017 TL'de (ons ~3.680 dolar, USD/TRY ~50,85); ADP'nin 76 bin ile beklentinin (~80 bin) altında gelmesi onsu bir günde yaklaşık %1,9 yukarı taşıdı. Güçlü dolar, %5'in üzerindeki ABD 10 yıllık faizi ve 9 Aralık'ta Fed'den beklenen 25 baz puanlık artırım yukarıyı sınırlıyor. Cuma günkü istihdam raporu bandın yönünü belirleyecek.",
+ "olusturma": "2026-12-03T00:53:59+00:00",
+ "ozet": "Gram altın yaklaşık 6.028 TL'de (ons ~3.686 dolar, USD/TRY ~50,86); ADP'nin beklentinin altında gelmesiyle son 24 saatte yaklaşık %1,6 yükseldi. Güçlü dolar (DXY ~104,8), %5'in üzerindeki ABD 10 yıllık faizi ve Fed'den beklenen sıkılaşma yukarıyı sınırlıyor. Son 3 saatte yeni belirleyici gelişme yok; Cuma günkü istihdam raporu ve 9 Aralık Fed kararı yönü belirleyecek.",
  "vadeler": {
   "kisa": {
    "yon": "yatay",
    "guven": 45,
-   "yorum": "Teknik tablo kısa vadede olumlu (fiyat EMA20 ~5.983 ve EMA50 ~5.966 üzerinde, RSI 62), ancak dolar ve faiz baskısı ile artırım beklentisi yukarıyı sınırlıyor. Kısa vade karnesi son 20 tahminde 11 doğru; çelişen tabloda yatay ve düşük güven.",
+   "yorum": "Teknik tablo kısa vadede olumlu (fiyat EMA20 ~5.995 ve EMA50 ~5.973 üzerinde, RSI 64), ancak dolar ve faiz baskısı ile Fed beklentisi yukarıyı sınırlıyor. Kısa vade karnesi son 20 tahminde 10 doğru; çelişen tabloda yatay ve düşük güven.",
    "hedef": "5.995-6.057 TL bandı; destek 5.995/5.940, direnç 6.035/6.057 TL",
    "iptal": "5.940 TL altında kalıcı kapanış (aşağı) veya 6.057 TL üzeri kalıcı kapanış (yukarı)"
   },
   "orta": {
    "yon": "asagi",
    "guven": 60,
-   "yorum": "Fiyat EMA50 (~6.337) ve EMA200 (~6.377) altında, RSI 44, MACD negatif. Fed sıkılaşma beklentisi sürdükçe dolar ve faiz baskısı devam edebilir. Orta vade karnesi yalnızca 2 örneğe dayanıyor, güven sınırlı.",
+   "yorum": "Fiyat EMA50 (~6.338) ve EMA200 (~6.377) altında, RSI 44, MACD negatif. Fed sıkılaşma beklentisi sürdükçe dolar ve faiz baskısı devam edebilir. Orta vade karnesi yalnızca 3 örneğe dayanıyor, güven sınırlı.",
    "hedef": "5.900-5.940 TL destek bölgesi; kırılırsa yıl içi dip ~5.580 TL. Tepki tavanı ~6.269 TL",
    "iptal": "6.269 TL üzerinde kalıcı kapanış veya Fed'in sıkılaşma beklentisini belirgin geri çekmesi"
   },
@@ -32,7 +32,7 @@
    "etki": "pozitif",
    "kaynak": "Kitco",
    "url": "https://www.kitco.com/news/article/2026-12-02/gold-rallies-toward-3700-silver-surges-us-private-hiring-remains-subdued",
-   "yorum": "ADP beklentinin (~80 bin) altında, Ekim 86 binden 67 bine revize edildi. Spot altın 09:05 ET'de +%1,9; ancak Fed artırımı büyük ölçüde fiyatlandığı için kalıcılık Cuma verisine bağlı."
+   "yorum": "ADP beklentinin (~80 bin) altında, Ekim 86 binden 67 bine revize edildi. Altın günde yaklaşık %1,9 yükseldi; ancak Fed sıkılaşması büyük ölçüde fiyatlandığı için kalıcılık Cuma verisine bağlı."
   },
   {
    "baslik": "ABD 10 yıllık faiz %5'in üzerinde, dolar 21 aylık zirveye yakın",
@@ -45,7 +45,7 @@
  "trader_gorusleri": [
   {
    "kim": "Kitco teknik seviyeleri",
-   "gorus": "Ons altında direnç 3.679 ve 3.754 dolar, destek 3.571 ve 3.499 dolar.",
+   "gorus": "Ons altında direnç 3.679 ve 3.754 dolar, destek 3.571 ve 3.499 dolar (2 Aralık notu; ons şu an direnç bölgesinin üzerinde).",
    "kaynak": "https://www.kitco.com/news/article/2026-12-02/gold-rallies-toward-3700-silver-surges-us-private-hiring-remains-subdued"
   },
   {
@@ -55,9 +55,21 @@
   }
  ],
  "takvim": [
-  {"zaman": "Per (saat teyit edilmedi)", "olay": "ABD ISM hizmet endeksi ve haftalık işsizlik başvuruları", "onem": "orta"},
-  {"zaman": "Cum 16:30", "olay": "ABD Kasım tarım dışı istihdam (NFP)", "onem": "yuksek"},
-  {"zaman": "Sal 9 Ara (gece)", "olay": "Fed faiz kararı (toplantı 8-9 Aralık)", "onem": "yuksek"}
+  {
+   "zaman": "Per (saat teyit edilmedi)",
+   "olay": "ABD ISM hizmet endeksi ve haftalık işsizlik başvuruları",
+   "onem": "orta"
+  },
+  {
+   "zaman": "Cum 16:30",
+   "olay": "ABD Kasım tarım dışı istihdam (NFP)",
+   "onem": "yuksek"
+  },
+  {
+   "zaman": "Sal 9 Ara (gece)",
+   "olay": "Fed faiz kararı (toplantı 8-9 Aralık)",
+   "onem": "yuksek"
+  }
  ],
  "riskler": [
   "Güçlü istihdam verisi Fed sıkılaşma beklentisini ve doları güçlendirebilir",
