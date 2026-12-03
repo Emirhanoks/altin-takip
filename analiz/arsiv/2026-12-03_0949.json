@@ -1,0 +1,128 @@
+{
+ "olusturma": "2026-12-03T09:49:06+00:00",
+ "ozet": "Gram altın öğlen öncesi yaklaşık 5.985-6.005 TL'de (ons ~3.660-3.670 dolar, USD/TRY ~50,88), zayıf ADP sonrası toparlanmanın ardından yatay. Türkiye enflasyonu beklentiye yakın geldi; güçlü dolar ve Fed artırım beklentisi yukarıyı sınırlıyor. Asıl yön için Cuma istihdam raporu ve 9 Aralık Fed kararı bekleniyor.",
+ "vadeler": {
+  "kisa": {
+   "yon": "yatay",
+   "guven": 43,
+   "yorum": "Görüş değişmedi: teknik tablo olumlu (otomatik veride gram ~6.053 TL), ancak spot ons üzerinden hesaplanan fiyat daha aşağıda ve dolar güçlü. Çelişki ve zayıf son isabet (20 tahminde 8) nedeniyle yatay, güven düşük.",
+   "hedef": "5.940-6.057 TL bandı; ara direnç 6.035 TL",
+   "iptal": "5.940 TL altında kalıcı kapanış (aşağı) veya 6.057 TL üzerinde kalıcı kapanış (yukarı)"
+  },
+  "orta": {
+   "yon": "asagi",
+   "guven": 58,
+   "yorum": "Fiyat orta vadeli ortalamaların (yaklaşık 6.326 ve 6.374 TL) altında; MACD pozitif olsa da eğilim zayıf. Fed artırımı büyük ölçüde fiyatlandığı için ek düşüş, sonrasına dair mesaja bağlı.",
+   "hedef": "5.900-5.940 TL destek bölgesi; kırılırsa yıl içi dip ~5.580 TL",
+   "iptal": "6.332 TL üzerinde kalıcı kapanış veya Fed'in sıkılaşma beklentisini belirgin geri çekmesi"
+  },
+  "uzun": {
+   "yon": "yatay",
+   "guven": 40,
+   "yorum": "Teknik görünüm zayıf, buna karşılık merkez bankası alımları sürüyor ve bazı büyük bankalar 2027 için daha yüksek ons seviyeleri öngörüyor. Hedeflerin aşağı çekilmiş olması ve faiz belirsizliği nedeniyle yön netleşmiş değil.",
+   "hedef": "Geniş bant: yaklaşık 5.580-7.355 TL",
+   "iptal": "5.580 TL altında kalıcı kırılma (aşağı) veya 7.355 TL üzeri (yukarı)"
+  }
+ },
+ "ana_senaryo": "Gram Cuma verisine kadar 5.940-6.057 TL bandında kalır. İstihdam beklentiye (~90 bin) yakın veya üstünde gelirse dolar güçlü kalır; 9 Aralık öncesi 5.940 ve 5.900 TL sınanabilir.",
+ "alternatif_senaryo": "İstihdam belirgin zayıf gelirse dolar ve faiz geriler, gram 6.057 TL'yi aşıp 6.206 TL direncine yönelebilir. Güçlü veri ise 5.940 TL altını gündeme getirir.",
+ "haberler": [
+  {
+   "baslik": "Kasım TÜFE beklentiye yakın: aylık %1,11, yıllık %30,08",
+   "etki": "notr",
+   "kaynak": "Euronews Türkçe",
+   "url": "https://tr.euronews.com/2026/12/03/kasimda-yillik-enflasyon-tuik-yuzde-3008-enag-yuzde-4457-acikladi",
+   "yorum": "Beklenti aylık %1,13, yıllık %30,10 idi; sürpriz olmadığı için USD/TRY üzerinden grama belirgin etki beklenmiyor. ENAG yıllık %44,57 açıkladı."
+  },
+  {
+   "baslik": "Orta Doğu gerilimi ve Fed beklentisi gündemde; dolar/TL 50,88",
+   "etki": "notr",
+   "kaynak": "En Son Dakika",
+   "url": "https://www.ensondakika.com.tr/dolar-tl-50-88-seviyesinde-islem-goruyor-3-aralik-2026/753679/",
+   "yorum": "İran açıklamaları ve Hürmüz'deki tanker saldırıları risk algısını artırdı; piyasa gelecek hafta ve olası Ocak faiz artırımını da fiyatlıyor. Kur 09:50'de yatay sayılır."
+  },
+  {
+   "baslik": "Ons zayıf ADP ile toparlandı, faiz baskısı sürüyor",
+   "etki": "notr",
+   "kaynak": "Mitrade",
+   "url": "https://www.mitrade.com/insights/commodity-analysis/gold/gold-rebounds-adp-miss-hawkish-fed",
+   "yorum": "ADP 76 bin (beklenti 80 bin) onsu destekledi; ABD 10 yıllık faizi %5,06 ve güçlü dolar tepkiyi sınırlıyor."
+  },
+  {
+   "baslik": "Fed'de 25 baz puan artırım ihtimali yaklaşık %91",
+   "etki": "negatif",
+   "kaynak": "Trading Economics",
+   "url": "https://tradingeconomics.com/commodity/gold",
+   "yorum": "Artırım büyük ölçüde fiyatlanmış; sürpriz alanı sonrasına dair mesajda."
+  },
+  {
+   "baslik": "Merkez bankaları 9 ayda net 675 ton altın aldı",
+   "etki": "pozitif",
+   "kaynak": "Business Today (WGC verisi)",
+   "url": "https://www.businesstoday.in/personal-finance/story/central-banks-buy-675-tonnes-of-gold-despite-price-crash-what-does-it-signal-for-bullion-investors-569243-2026-11-24",
+   "yorum": "Üçüncü çeyrek alımı 321 tonla güçlü; uzun vadede destek. Aynı dönemde Türkiye 82 ton net satıcı oldu."
+  },
+  {
+   "baslik": "Altın ETF'lerine Ekim'de 2,7 milyar dolar giriş",
+   "etki": "pozitif",
+   "kaynak": "World Gold Council",
+   "url": "https://www.gold.org/goldhub/research/gold-etfs-holdings-and-flows/2026/11",
+   "yorum": "Dördüncü ay üst üste giriş; Kuzey Amerika ise çıkış gösterdi. Veri Ekim sonuna ait."
+  }
+ ],
+ "trader_gorusleri": [
+  {
+   "kim": "Mitrade analiz ekibi",
+   "gorus": "Ons dirençleri 3.679-3.694 ve 3.760-3.785 dolar; destek 3.583-3.600, ardından 3.500-3.520. 3.583 altı toparlanmayı zayıflatır.",
+   "kaynak": "https://www.mitrade.com/insights/commodity-analysis/gold/gold-rebounds-adp-miss-hawkish-fed"
+  },
+  {
+   "kim": "İslam Memiş (1 Aralık)",
+   "gorus": "Gramda 6.000-6.250 TL aralığını, onsta 3.500 dolar destek ve 3.750 dolar direncini izliyor; aşılırsa sıradaki kritik seviye 3.880 dolar.",
+   "kaynak": "https://www.haberkenti.com/islam-memisten-1-aralik-altin-yorumu-gram-altinda-6250-tl-ons-altinda-3880-dolar-detayi"
+  },
+  {
+   "kim": "Goldman Sachs",
+   "gorus": "Ons hedefi Aralık 2026 için 4.150 dolar (önceki 4.650), 2027 sonu için 4.650 dolar (önceki 5.400).",
+   "kaynak": "https://beinsure.com/news/gold-price-forecast-fed-rate-hikes-threaten-recovery/"
+  },
+  {
+   "kim": "UBS",
+   "gorus": "Ons için Aralık 2026'da 4.500, Aralık 2027'de 5.000 dolar hedefi.",
+   "kaynak": "https://beinsure.com/news/gold-price-forecast-fed-rate-hikes-threaten-recovery/"
+  },
+  {
+   "kim": "JPMorgan Global Research",
+   "gorus": "2027 ilk çeyrekte ortalama 3.750 dolar, yıl sonunda 4.500 dolara toparlanma.",
+   "kaynak": "https://beinsure.com/news/gold-price-forecast-fed-rate-hikes-threaten-recovery/"
+  }
+ ],
+ "takvim": [
+  {
+   "zaman": "Per 16:30",
+   "olay": "ABD haftalık işsizlik başvuruları (beklenti 188 bin)",
+   "onem": "orta"
+  },
+  {
+   "zaman": "Per 18:00",
+   "olay": "ABD ISM hizmet endeksi (beklenti 54,5)",
+   "onem": "orta"
+  },
+  {
+   "zaman": "Cum 16:30",
+   "olay": "ABD Kasım tarım dışı istihdam (beklenti ~90 bin)",
+   "onem": "yuksek"
+  },
+  {
+   "zaman": "Çar 9 Ara 22:00",
+   "olay": "Fed faiz kararı",
+   "onem": "yuksek"
+  }
+ ],
+ "riskler": [
+  "Güçlü istihdam verisi doları ve faizi daha da yukarı itebilir",
+  "Fed'in beklenenden sert tonu ons bacağında yeni satış getirebilir",
+  "Hürmüz gerilimi her iki yönde ani oynaklık yaratabilir",
+  "TÜFE sürprizi veya ani USD/TRY hareketi gramı onstan ayrıştırabilir"
+ ]
+}
