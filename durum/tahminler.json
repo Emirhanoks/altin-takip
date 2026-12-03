@@ -1203,7 +1203,9 @@
     "yon": "asagi",
     "kaynak": "analiz",
     "fiyat": 5943.15,
-    "sonuc": null
+    "sonuc": "yanlis",
+    "gerceklesen_yuzde": 1.67,
+    "degerlendirme": "2026-12-03T09:49:38+00:00"
   },
   {
     "zaman": "2026-12-02T09:49:51+00:00",
@@ -1275,6 +1277,14 @@
     "yon": "yatay",
     "kaynak": "analiz",
     "fiyat": 6053.32,
+    "sonuc": null
+  },
+  {
+    "zaman": "2026-12-03T09:49:38+00:00",
+    "vade": "kisa",
+    "yon": "yatay",
+    "kaynak": "analiz",
+    "fiyat": 6042.62,
     "sonuc": null
   }
 ]
