@@ -1,18 +1,18 @@
 {
- "olusturma": "2026-12-03T03:49:36+00:00",
- "ozet": "Gram altın sabah saatlerinde yaklaşık 5.990 TL'de (ons ~3.645-3.670 dolar), ADP sonrası yükselişin bir kısmını geri vererek yatay-zayıf seyrediyor. Güçlü dolar, yüksek ABD faizi ve Fed'den beklenen artırım yukarıyı sınırlıyor. Bugün 10:00'da Türkiye enflasyonu, asıl yön için Cuma istihdam raporu ve 9 Aralık Fed kararı bekleniyor.",
+ "olusturma": "2026-12-03T06:50:06+00:00",
+ "ozet": "Gram altın sabah yaklaşık 5.990-6.005 TL'de (ons ~3.650-3.670 dolar, USD/TRY ~50,89), zayıf ADP sonrası tepkinin ardından yatay seyrediyor. Güçlü dolar, yüksek ABD faizi ve Fed artırım beklentisi yukarıyı sınırlıyor. 10:00'da Türkiye enflasyonu, asıl yön için Cuma istihdam raporu ve 9 Aralık Fed kararı bekleniyor.",
  "vadeler": {
   "kisa": {
    "yon": "yatay",
    "guven": 45,
-   "yorum": "Fiyat kısa ortalamalar (EMA20 ~5.995, EMA50 ~5.975 TL) civarında; son teknik tablo olumlu olsa da dolar ve faiz baskısı bunu dengeliyor. Önceki yatay görüş korunuyor; Cuma verisi öncesi güven düşük.",
+   "yorum": "Teknik tablo kısa vadede olumlu (fiyat kısa ortalamaların üstünde), ancak güncel piyasa fiyatları teknik verideki ~6.048 TL'nin altında ve dolar baskısı sürüyor. Bu çelişki nedeniyle yatay görüş korunuyor; Cuma verisi öncesi güven düşük.",
    "hedef": "5.940-6.057 TL bandı; ara direnç 6.035 TL",
    "iptal": "5.940 TL altında kalıcı kapanış (aşağı) veya 6.057 TL üzerinde kalıcı kapanış (yukarı)"
   },
   "orta": {
    "yon": "asagi",
    "guven": 58,
-   "yorum": "Fiyat orta vadeli ortalamaların (yaklaşık 6.337 ve 6.377 TL) altında ve MACD negatif. Fed artırımı büyük ölçüde fiyatlandığı için ek düşüş, Fed'in sonrası için vereceği mesaja bağlı.",
+   "yorum": "Fiyat orta vadeli ortalamaların (yaklaşık 6.338 ve 6.377 TL) altında; MACD hafif pozitife dönse de eğilim zayıf. Fed artırımı büyük ölçüde fiyatlandığı için ek düşüş, sonrasına dair mesaja bağlı.",
    "hedef": "5.900-5.940 TL destek bölgesi; kırılırsa yıl içi dip ~5.580 TL",
    "iptal": "6.332 TL üzerinde kalıcı kapanış veya Fed'in sıkılaşma beklentisini belirgin geri çekmesi"
   },
@@ -24,22 +24,22 @@
    "iptal": "5.580 TL altında kalıcı kırılma (aşağı) veya 7.355 TL üzeri (yukarı)"
   }
  },
- "ana_senaryo": "Gram Cuma verisine kadar 5.940-6.057 TL bandında kalır. İstihdam beklentiye (~90 bin) yakın gelirse odak Fed'in 9 Aralık mesajına kayar; şahin tonda 5.940 ve 5.900 TL sınanabilir.",
+ "ana_senaryo": "Gram Cuma verisine kadar 5.940-6.057 TL bandında kalır. İstihdam beklentiye (~90 bin) yakın veya üstünde gelirse dolar güçlü kalır; 9 Aralık öncesi 5.940 ve 5.900 TL sınanabilir.",
  "alternatif_senaryo": "İstihdam belirgin zayıf gelirse dolar ve faiz geriler, gram 6.057 TL'yi aşıp 6.206 TL direncine yönelebilir. Güçlü veri ise 5.940 TL altını gündeme getirir.",
  "haberler": [
   {
-   "baslik": "ADP zayıf geldi, altın tepki verdi; sabah yatay",
+   "baslik": "ADP zayıf geldi; ons 3.650-3.670 dolarda",
    "etki": "notr",
    "kaynak": "Goodreturns",
    "url": "https://www.goodreturns.in/news/gold-silver-rate-today-3-12-2026-live-updates-spot-gold-silver-price-mcx-gold-24k-22k-18k-gold-rate-1551145.html",
-   "yorum": "ADP Kasım'da 76 bin ile beklentinin altında kaldı ve altını destekledi. Yükselişin devamı için Cuma günkü resmi istihdam verisi bekleniyor."
+   "yorum": "ADP Kasım'da 76 bin ile beklentinin altında kaldı ve onsu dipten toparladı. Dolar güçlü kaldığı için tepki sınırlı; resmi istihdam verisi Cuma günü."
   },
   {
    "baslik": "Fed'de Aralık artırımı ihtimali %91",
    "etki": "negatif",
    "kaynak": "Goodreturns (CME FedWatch)",
    "url": "https://www.goodreturns.in/news/gold-silver-rate-today-3-12-2026-live-updates-spot-gold-silver-price-mcx-gold-24k-22k-18k-gold-rate-1551145.html",
-   "yorum": "Güçlü dolar ve yüksek tahvil faizi ons bacağını baskılıyor. Artırımın büyük kısmı fiyatlandığından sürpriz alanı Fed'in sonrası için mesajında."
+   "yorum": "Sayfaya göre 25 baz puanlık artırım ihtimali %91, 50 baz puan %9. Dolar endeksinin yüksek seyri ons bacağını baskılıyor; sürpriz alanı Fed'in sonrası için mesajında."
   },
   {
    "baslik": "Hürmüz kaynaklı ABD-İran gerilimi petrolü yükseltiyor",
@@ -49,11 +49,11 @@
    "yorum": "Jeopolitik risk güvenli liman talebini destekleyebilir, ancak petrol kaynaklı enflasyon kaygısı faiz beklentisini yükselterek altını baskılıyor."
   },
   {
-   "baslik": "Türkiye Kasım enflasyonu bugün 10:00'da; aylık beklenti %1,13",
+   "baslik": "Türkiye Kasım enflasyonu 10:00'da; aylık beklenti %1,13",
    "etki": "notr",
-   "kaynak": "Timeturk",
-   "url": "https://www.timeturk.com/kasim-enflasyonu-3-aralikta-aciklanacak-aylik-beklenti-yuzde-113",
-   "yorum": "Yıllık beklenti %30,10 (Ekim %29,77). Büyük bir sapma TCMB beklentisi ve USD/TRY üzerinden grama yansıyabilir."
+   "kaynak": "Takvim",
+   "url": "https://www.takvim.com.tr/ekonomi/2026/12/03/tuik-kasim-2026-enflasyon-rakamlari",
+   "yorum": "20 ekonomistin beklentisi aylık %1,13, yıllık %30,10 (Ekim %29,77). Analiz yazılırken veri açıklanmamıştı; büyük sapma USD/TRY üzerinden grama yansıyabilir."
   },
   {
    "baslik": "Merkez bankaları 9 ayda net 675 ton altın aldı",
@@ -73,12 +73,12 @@
  "trader_gorusleri": [
   {
    "kim": "Fawad Razaqzada (FOREX.com)",
-   "gorus": "Dolardaki yükseliş trendinin bittiğini söylemek için erken; altında gerçek toparlanma için 3.720 ve 3.870 dolar üzerinde tutunma gerekiyor.",
+   "gorus": "Dolar yükselişinin bittiğini söylemek için erken; toparlanma için ons 3.720 ve 3.870 dolar üzerinde tutunmalı. 3.500 dolar kritik; kırılırsa daha derin düşüş riski var.",
    "kaynak": "https://www.mitrade.com/insights/commodity-analysis/gold/gold-rebounds-adp-miss-hawkish-fed"
   },
   {
    "kim": "İslam Memiş (1 Aralık)",
-   "gorus": "Kısa vadede kesintisiz yükseliş beklemiyor; gramda 6.000-6.250 TL aralığını, onsta 3.500 destek ve 3.750 dolar direncini izliyor.",
+   "gorus": "Gramda 6.000-6.250 TL aralığını, onsta 3.500 dolar destek ve 3.750 dolar direncini izliyor; aşılırsa sıradaki kritik seviye 3.880 dolar.",
    "kaynak": "https://www.haberkenti.com/islam-memisten-1-aralik-altin-yorumu-gram-altinda-6250-tl-ons-altinda-3880-dolar-detayi"
   },
   {
