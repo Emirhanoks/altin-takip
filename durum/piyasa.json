@@ -1,24 +1,24 @@
 {
-  "zaman": "2026-12-03T18:54:29+00:00",
-  "gram": 6181.18,
-  "ons": 3778.8,
-  "kur": 50.8776,
-  "son_veri_zamani": "2026-12-03T18:00:00+00:00",
+  "zaman": "2026-12-03T21:53:55+00:00",
+  "gram": 6141.26,
+  "ons": 3756.1,
+  "kur": 50.8545,
+  "son_veri_zamani": "2026-12-03T21:00:00+00:00",
   "piyasa_kapali": false,
   "degisim": {
-    "3s": 0.08,
-    "24s": 2.72,
-    "7g": 4.79,
-    "30g": -2.39,
-    "1y": 7.0
+    "3s": -0.7,
+    "24s": 1.89,
+    "7g": 4.12,
+    "30g": -3.02,
+    "1y": 6.31
   },
   "yil_ici_zirve": 7795.97,
   "yil_ici_dip": 5579.58,
   "baglam": {
     "dolar_endeksi": {
-      "son": 105.066,
-      "gunluk_degisim_yuzde": 0.22,
-      "aylik_degisim_yuzde": 3.14
+      "son": 105.055,
+      "gunluk_degisim_yuzde": 0.21,
+      "aylik_degisim_yuzde": 3.13
     },
     "abd_10y_faiz": {
       "son": 5.076,
@@ -26,57 +26,57 @@
       "aylik_degisim_yuzde": 2.5
     },
     "gumus_ons": {
-      "son": 46.5,
-      "gunluk_degisim_yuzde": 5.12,
-      "aylik_degisim_yuzde": -6.23
+      "son": 46.09,
+      "gunluk_degisim_yuzde": 4.19,
+      "aylik_degisim_yuzde": -7.05
     },
     "brent": {
-      "son": 90.92,
-      "gunluk_degisim_yuzde": -4.63,
-      "aylik_degisim_yuzde": -12.24
+      "son": 90.17,
+      "gunluk_degisim_yuzde": -5.41,
+      "aylik_degisim_yuzde": -12.96
     },
     "sp500": {
-      "son": 7399.3301,
-      "gunluk_degisim_yuzde": -0.03,
-      "aylik_degisim_yuzde": -2.24
+      "son": 7405.98,
+      "gunluk_degisim_yuzde": 0.06,
+      "aylik_degisim_yuzde": -2.15
     },
     "vix": {
-      "son": 18.91,
-      "gunluk_degisim_yuzde": 2.88,
-      "aylik_degisim_yuzde": 13.85
+      "son": 18.46,
+      "gunluk_degisim_yuzde": 0.44,
+      "aylik_degisim_yuzde": 11.14
     }
   },
   "kapalicarsi": {
-    "alis": 6140.93,
-    "satis": 6141.75,
+    "alis": 6098.1,
+    "satis": 6099.06,
     "kaynak": "finans.truncgil.com"
   },
   "teknik": {
     "kisa": {
       "yon": "yukari",
-      "puan": 100,
-      "guven": 85,
+      "puan": 60,
+      "guven": 65,
       "nedenler": [
         "fiyat EMA20 üstünde",
         "fiyat EMA50 üstünde",
         "EMA20 > EMA50",
         "kısa ortalama yükseliyor",
-        "MACD pozitif"
+        "MACD negatif"
       ],
-      "rsi": 66.9,
-      "macd_hist": 6.192,
-      "ema20": 6112.98,
-      "ema50": 6049.02,
+      "rsi": 57.0,
+      "macd_hist": -2.127,
+      "ema20": 6125.65,
+      "ema50": 6061.88,
       "seviyeler": {
         "destek": [
-          6150.62,
-          6096.4
+          6096.4,
+          6056.73
         ],
         "direnc": [
           6222.3
         ],
         "direnc_projeksiyon": false,
-        "atr": 40.21
+        "atr": 37.57
       }
     },
     "orta": {
@@ -90,10 +90,10 @@
         "kısa ortalama düşüyor",
         "MACD pozitif"
       ],
-      "rsi": 50.0,
-      "macd_hist": 19.262,
-      "ema50": 6331.06,
-      "ema200": 6374.83,
+      "rsi": 48.5,
+      "macd_hist": 16.714,
+      "ema50": 6329.5,
+      "ema200": 6374.43,
       "seviyeler": {
         "destek": [
           5940.96
@@ -103,7 +103,7 @@
           6534.76
         ],
         "direnc_projeksiyon": false,
-        "atr": 184.79
+        "atr": 184.77
       }
     },
     "uzun": {
@@ -117,10 +117,10 @@
         "kısa ortalama düşüyor",
         "MACD negatif"
       ],
-      "rsi": 45.2,
-      "macd_hist": -91.281,
-      "ema20": 6417.9,
-      "ema50": 6271.31,
+      "rsi": 44.5,
+      "macd_hist": -93.829,
+      "ema20": 6414.1,
+      "ema50": 6269.75,
       "seviyeler": {
         "destek": [
           5900.11
@@ -130,22 +130,22 @@
           7795.97
         ],
         "direnc_projeksiyon": false,
-        "atr": 368.55
+        "atr": 368.34
       }
     }
   },
   "karne": {
     "kisa": {
-      "toplam": 108,
+      "toplam": 109,
       "dogru": 45,
-      "son_20_dogru": 7,
+      "son_20_dogru": 6,
       "son_20_toplam": 20
     },
     "orta": {
-      "toplam": 3,
+      "toplam": 4,
       "dogru": 2,
       "son_20_dogru": 2,
-      "son_20_toplam": 3
+      "son_20_toplam": 4
     },
     "uzun": {
       "toplam": 0,
