@@ -1,66 +1,66 @@
 {
- "olusturma": "2026-12-04T06:50:29+00:00",
- "ozet": "Perşembe günkü sert yükselişin ardından ons cuma sabahı güçlenen dolarla yaklaşık 3.690 dolara, gram da 6.050 TL civarına geriledi (TSİ 09:27); bazı yayınlar 5.975 TL'ye yakın daha sert bir düşüş bildirdi. Piyasa 16:30'daki ABD istihdam raporunu ve gelecek haftaki Fed kararını bekliyor. Genel görüş değişmedi; kısa vadede güven düşük, çünkü 6.096 TL desteği altına sarkma henüz kalıcı kapanışla teyit edilmedi.",
+ "olusturma": "2026-12-04T09:48:40+00:00",
+ "ozet": "Perşembe günkü sert yükseliş cuma günü büyük ölçüde geri veriliyor: ons TSİ 10:46'da 3.633 dolar civarında bildirildi, ons-kur hesabıyla gram yaklaşık 5.950 TL ve 5.941 TL desteğine çok yakın. Baskının nedeni 21 ayın zirvesindeki dolar ve Fed faiz artışı beklentisi. 16:30'daki ABD istihdam verisi öncesi kısa vadede yön net değil; destek henüz kalıcı kapanışla kırılmadı.",
  "vadeler": {
   "kisa": {
    "yon": "yatay",
    "guven": 35,
-   "yorum": "Önceki analizdeki 6.096 TL alt sınırının altı görülüyor, ancak istihdam verisi iki yönde de sert hareket yaratabileceği için yön henüz yatay. Teknik puan nötre döndü (RSI ~46, MACD negatif); son 20 kısa vade tahmininin yalnızca 5'i tuttu.",
-   "hedef": "5.941-6.150 TL bandı",
-   "iptal": "6.150 TL üzerinde kalıcı kapanış (yukarı) veya 5.941 TL altında kalıcı kapanış (aşağı)"
+   "yorum": "Gram 5.941 TL desteğini sınıyor ve teknik puan aşağıya döndü (RSI ~37, MACD negatif). Buna rağmen istihdam verisi iki yönde de sert hareket yaratabileceği için görüş yatayda kalıyor; son 20 kısa vade tahmininin yalnızca 6'sı tuttu.",
+   "hedef": "5.900-6.100 TL bandı",
+   "iptal": "5.900 TL altında kalıcı kapanış (aşağı) veya 6.100 TL üzerinde kalıcı kapanış (yukarı)"
   },
   "orta": {
    "yon": "asagi",
-   "guven": 53,
-   "yorum": "Fiyat orta vadeli ortalamaların (yaklaşık 6.328 ve 6.374 TL) altında; güçlü dolar ve Fed faiz artışı beklentisi ons üzerinde baskı. TL üzerindeki rezerv kaynaklı baskı ise düşüşü sınırlayabilir.",
-   "hedef": "5.941 TL desteği; kırılırsa 5.900 TL ve ardından yıl içi dip ~5.580 TL",
+   "guven": 55,
+   "yorum": "Fiyat orta vadeli ortalamaların (yaklaşık 6.318 ve 6.371 TL) altında; güçlü dolar ve yüksek ABD reel faizi ons üzerinde baskı. TL tarafındaki rezerv kaynaklı risk düşüşü sınırlayabilir.",
+   "hedef": "5.900 TL; kırılırsa yıl içi dip ~5.580 TL",
    "iptal": "6.375 TL üzerinde kalıcı kapanış veya Fed'in sıkılaşma beklentisini belirgin geri çekmesi"
   },
   "uzun": {
    "yon": "yatay",
    "guven": 40,
-   "yorum": "Teknik görünüm zayıf, buna karşılık merkez bankası alımları sürüyor ve bazı büyük bankalar 2027 için daha yüksek ons seviyeleri öngörüyor. Hedeflerin aşağı çekilmiş olması ve faiz belirsizliği nedeniyle yön netleşmiş değil.",
+   "yorum": "Teknik görünüm zayıf, buna karşılık merkez bankası alımları sürüyor ve büyük bankalar 2027 sonu için daha yüksek ons öngörüyor. Goldman'ın hedeflerini aşağı çekmesi ve faiz belirsizliği yönü bulanıklaştırıyor.",
    "hedef": "Geniş bant: yaklaşık 5.580-7.355 TL",
    "iptal": "5.580 TL altında kalıcı kırılma (aşağı) veya 7.355 TL üzeri (yukarı)"
   }
  },
- "ana_senaryo": "İstihdam verisi güçlü veya beklentiye yakın gelirse dolar gücünü korur; gram 5.941 TL desteğini sınar, ons tarafında 3.635 ve 3.589 dolar izlenir.",
- "alternatif_senaryo": "İstihdam beklentinin belirgin altında kalırsa ons 3.757 dolar direncine doğru toparlanır; gram 6.150 TL'yi aşarsa 6.206-6.222 TL, ardından 6.332 TL gündeme gelebilir.",
+ "ana_senaryo": "İstihdam verisi beklentiye yakın veya güçlü gelirse dolar gücünü korur; gram 5.940 TL altını dener, ons tarafında 3.618 dolar ve ardından yaklaşık 3.540-3.585 dolar bölgesi izlenir.",
+ "alternatif_senaryo": "İstihdam belirgin zayıf kalırsa (FinScans'e göre 40 binin altı) faiz artışı fiyatlaması geri çekilebilir; ons 3.704 ve 3.742 dolara, gram 6.100 TL üzerine toparlanabilir.",
  "haberler": [
   {
-   "baslik": "Ons cuma sabahı %1,1 gerileyip 3.689 dolara indi",
+   "baslik": "Ons cuma günü %2'den fazla geriledi",
    "etki": "negatif",
-   "kaynak": "Reuters (Business Recorder)",
-   "url": "https://www.brecorder.com/news/40452071/gold-eases-as-dollar-firms-ahead-of-us-payrolls-data",
-   "yorum": "Perşembe günkü %3'ü aşan yükselişin bir kısmı geri verildi. Güçlenen dolar ve istihdam verisi öncesi temkin gramı aşağı çekiyor."
+   "kaynak": "ANC Stock Investments",
+   "url": "https://ancstockinvestments.com/blog/2026/12/04/gold-falls-before-payrolls-dollar-21-month-high/",
+   "yorum": "Spot altın TSİ 08:53'te yaklaşık 3.650, 10:46'da 3.633 dolar civarındaydı. Perşembe yükselişinin büyük kısmının geri verilmesi gramı 5.941 TL desteğine itiyor."
   },
   {
-   "baslik": "Dolar endeksi 105,16 ile Mart 2025'ten beri en yüksekte",
+   "baslik": "Dolar endeksi 21 ayın zirvesinde, 105'in üzerinde",
    "etki": "negatif",
-   "kaynak": "Reuters (Free Malaysia Today)",
-   "url": "https://www.freemalaysiatoday.com/category/business/2026/12/04/dollar-heads-for-sixth-weekly-gain-as-bets-on-fed-tightening-grow",
-   "yorum": "Piyasa gelecek hafta en az 25 baz puan Fed artışını tam fiyatlıyor; ABD 2 yıllık faizi hafta içinde yaklaşık 16 baz puan yükseldi. Ons ve gram için baskı unsuru."
+   "kaynak": "FinScans",
+   "url": "https://finscans.com/news/2026/12/04/us-dollar-holds-21-month-high-above-10500-ahead-of-november",
+   "yorum": "Güçlü dolar ons altını baskılıyor; kurdaki sınırlı artış bunu grama tam telafi etmiyor."
   },
   {
-   "baslik": "ING: TCMB'nin aralıkta politika faizini %36'da tutması bekleniyor",
+   "baslik": "İstihdamda beklenti 90 bin; Fed artışı büyük ölçüde fiyatta",
+   "etki": "notr",
+   "kaynak": "FinScans",
+   "url": "https://finscans.com/news/2026/12/04/us-november-nonfarm-payrolls-expected-to-rise-90k-ahead-of",
+   "yorum": "Ekimde 165 bin olan istihdamın 90 bine yavaşlaması bekleniyor. Aralık artışı fiyatlandığı için asıl etki sonraki artış beklentileri üzerinden gelebilir."
+  },
+  {
+   "baslik": "ING: TCMB'nin aralıkta faizi %36'da tutması bekleniyor",
    "etki": "notr",
    "kaynak": "ING (TMGM)",
    "url": "https://www.tmgm.com/en/analysis/market-news/article/turkish-lira-inflation-pressures-ease-but-december-rate-cut-unlikely-ing-202612031304",
-   "yorum": "ING yıl sonu enflasyonunun %30'un altında kalmasını bekliyor. Faizin sabit kalması kurda ani bir hareket beklentisini sınırlar."
+   "yorum": "Faizin sabit kalması beklentisi kurda ani hareket ihtimalini sınırlar; gramda belirleyici ons olmaya devam eder."
   },
   {
-   "baslik": "Commerzbank: Rezerv kaybı TL üzerindeki baskıyı sürdürebilir",
-   "etki": "pozitif",
-   "kaynak": "Commerzbank (TMGM)",
-   "url": "https://www.tmgm.com/en/analysis/market-news/article/try-reserve-losses-keep-lira-under-pressure-against-us-dollar-commerzbank-202612030651",
-   "yorum": "Banka, azalan döviz rezervi ve müdahale kapasitesine dikkat çekiyor. Kurdaki yükseliş ons düşüşünün grama yansımasını yumuşatabilir."
-  },
-  {
-   "baslik": "TCMB'de swap hariç net rezerv eksiye geçti",
+   "baslik": "TCMB toplam rezervi 136,7 milyar dolara geriledi",
    "etki": "notr",
    "kaynak": "Banka Dünyası",
    "url": "https://bankadunyasi.com/merkez-bankasi-tcmb-rezervleri-27-kasim-2026/",
-   "yorum": "27 Kasım haftasında brüt rezerv 136,7 milyar dolara indi, swap hariç net rezerv -0,1 milyar dolar oldu. Kur riski artarsa gramı TL tarafından destekleyebilir."
+   "yorum": "27 Kasım haftasında rezervler 2,5 yılın en düşüğüne indi. Kur riski artarsa gramı TL tarafından destekleyebilir."
   },
   {
    "baslik": "Altın ETF çıkışları yavaşladı, fon pozisyonları azaldı",
@@ -79,34 +79,29 @@
  ],
  "trader_gorusleri": [
   {
-   "kim": "Ilya Spivak (Tastylive)",
-   "gorus": "İstihdam verisi beklentiden güçlü gelirse piyasada sert tepki olabilir; altın bu yüzden yükselişi sürdürmekte zorlanıyor.",
-   "kaynak": "https://www.brecorder.com/news/40452071/gold-eases-as-dollar-firms-ahead-of-us-payrolls-data"
+   "kim": "FXEmpire teknik analizi",
+   "gorus": "Ons 3.704 doların altında kaldıkça eğilim hafif aşağı; 3.653 altı kapanış 3.618 doları açabilir, 3.704 üzeri 3.742 doları gündeme getirir.",
+   "kaynak": "https://www.fxempire.com/forecasts/article/gold-xauusd-silver-price-forecast-dollar-firms-before-us-nfp-can-gold-hold-3653-1649716"
   },
   {
-   "kim": "OCBC analistleri",
-   "gorus": "Güçlü dolar ve yüksek ABD reel faizleri, altın için makro engellerin sürdüğünü gösteriyor.",
-   "kaynak": "https://www.brecorder.com/news/40452071/gold-eases-as-dollar-firms-ahead-of-us-payrolls-data"
-  },
-  {
-   "kim": "Kitco teknik analizi (İstanbul Ticaret aktarımı)",
-   "gorus": "Onsta 3.757 dolar direnç; 3.635 ve 3.589 dolar destek.",
-   "kaynak": "https://istanbulticaretgazetesi.com/son-dakika-gram-altin-icin-6181-tlden-sert-donus-fed-icin-son-kritik-sinav-bugun-saat-1630da"
-  },
-  {
-   "kim": "İslam Memiş (3 Aralık)",
-   "gorus": "Aralığın ilk haftasında gramda 6.000-6.200 TL; onsta 3.500 dolar destek, 3.750 dolar direnç, kalıcı aşılırsa 3.880 dolar. Yıl sonu dolar/TL için yaklaşık 52 bekliyor.",
-   "kaynak": "https://dokuzeylul.com/islam-memisten-yatirimcilara-uyari-aman-dikkat-4"
+   "kim": "İslam Memiş (4 Aralık)",
+   "gorus": "Kısa vadede gramda 6.000-6.200 TL; onsta 3.500 dolar destek, 3.750 dolar direnç, kalıcı aşılırsa 3.880 dolar. İstihdam verisinde sert dalga bekliyor.",
+   "kaynak": "https://www.haberkenti.com/islam-memisten-4-aralik-altin-ve-gumus-yorumu-gram-altinda-6200-tl-gumuste-buyuk-beklenti"
   },
   {
    "kim": "Goldman Sachs",
-   "gorus": "2027 sonu ons hedefi 4.650 dolar.",
-   "kaynak": "https://discoveryalert.com/analysis/gold-price-outlook-2027-december-2026/"
+   "gorus": "Aralık 2026 tahminini 4.150 dolara, 2027 sonu hedefini 4.650 dolara indirdi (1 Aralık tarihli derleme).",
+   "kaynak": "https://beinsure.com/news/gold-price-forecast-fed-rate-hikes-threaten-recovery/"
   },
   {
    "kim": "UBS",
-   "gorus": "Aralık 2027 için ons tahmini 5.000 dolar (1 Aralık tarihli derleme).",
+   "gorus": "Aralık 2027 için ons tahmini 5.000 dolar; 2027 başında baskı bekliyor.",
    "kaynak": "https://beinsure.com/news/gold-price-forecast-fed-rate-hikes-threaten-recovery/"
+  },
+  {
+   "kim": "J.P. Morgan Global Research",
+   "gorus": "2027 ilk çeyrek ortalaması yaklaşık 3.750 dolar, 2027 sonu 4.500 dolar.",
+   "kaynak": "https://discoveryalert.com/analysis/gold-price-outlook-2027-december-2026/"
   }
  ],
  "takvim": [
@@ -133,8 +128,8 @@
  ],
  "riskler": [
   "Güçlü istihdam veya ücret verisi dolar ve faizi yükselterek düşüşü hızlandırabilir",
-  "Zayıf veri ya da kripto satışının yeniden derinleşmesi altında ani tepki yükselişi getirebilir",
+  "Zayıf veri dolarda geri çekilme ve sert tepki yükselişi getirebilir",
   "ABD-İran geriliminin tırmanması petrol, enflasyon ve faiz beklentisini değiştirebilir",
-  "Fed'in 9 Aralık'ta artışın büyüklüğü veya tonuyla sürpriz yapması"
+  "Fed'in 9 Aralık'ta karar tonu veya projeksiyonlarla sürpriz yapması"
  ]
 }
