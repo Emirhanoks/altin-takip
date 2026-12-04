@@ -1,20 +1,20 @@
 {
- "olusturma": "2026-12-03T21:53:18+00:00",
- "ozet": "Gram altın; zayıf ADP verisi, düşen petrol ve kripto satışıyla onsta yaşanan sert yükselişin ardından güçlü: son sistem verisinde (TSİ 21:00 civarı) yaklaşık 6.181 TL, ons ~3.779 dolar, dolar/TL ~50,88. Önceki analize göre görüş değişmedi; bugün 16:30'daki ABD istihdam raporu kısa vadede yönü belirleyecek.",
+ "olusturma": "2026-12-04T00:49:25+00:00",
+ "ozet": "Gram altın, onstaki sert tepkinin ardından son sistem verisinde (4 Aralık TSİ 00:00) yaklaşık 6.141 TL, ons ~3.756 dolar, dolar/TL ~50,85; son 3 saatte %0,7 geriledi. Güçlü dolar ve yüksek ABD faizi yükselişi sınırlıyor; görüş değişmedi ve bugün 16:30'daki ABD istihdam raporu kısa vadede belirleyici.",
  "vadeler": {
   "kisa": {
    "yon": "yatay",
    "guven": 40,
-   "yorum": "Teknik tablo yukarı (RSI 67), ancak istihdam verisi iki yönde sert hareket yaratabilir. Son 20 kısa vade tahmininin yalnızca 7'si tuttuğu için yön yatay ve güven düşük.",
-   "hedef": "6.096-6.222 TL bandı; veri sürprizinde bandın dışına taşabilir",
-   "iptal": "6.222 TL üzerinde kalıcı kapanış (yukarı) veya 6.096 TL altında kalıcı kapanış (aşağı)"
+   "yorum": "Teknik puan hâlâ yukarı (RSI 67'den 57'ye indi), ancak istihdam verisi iki yönde sert hareket yaratabilir. Son 20 kısa vade tahmininin yalnızca 6'sı tuttuğu için yön yatay ve güven düşük.",
+   "hedef": "6.057-6.222 TL bandı; veri sürprizinde bandın dışına taşabilir",
+   "iptal": "6.222 TL üzerinde kalıcı kapanış (yukarı) veya 6.057 TL altında kalıcı kapanış (aşağı)"
   },
   "orta": {
    "yon": "asagi",
    "guven": 50,
-   "yorum": "Fiyat hâlâ orta vadeli ortalamaların (yaklaşık 6.330 ve 6.375 TL) altında ve Fed tarafında sıkılaşma riski sürüyor. Son tepki görüşü henüz bozmadı; teknik MACD'nin pozitife dönmesi güveni sınırlıyor.",
-   "hedef": "5.940 TL desteği; kırılırsa yıl içi dip ~5.580 TL",
-   "iptal": "6.375 TL üzerinde kalıcı kapanış veya Fed'in sıkılaşma beklentisini belirgin geri çekmesi"
+   "yorum": "Fiyat orta vadeli ortalamaların (yaklaşık 6.330 ve 6.374 TL) altında; dolar endeksi 105 civarında ve piyasa Fed'den faiz artışı bekliyor. Son tepki görüşü henüz bozmadı, teknik MACD'nin pozitif olması güveni sınırlıyor.",
+   "hedef": "5.941 TL desteği; kırılırsa yıl içi dip ~5.580 TL",
+   "iptal": "6.374 TL üzerinde kalıcı kapanış veya Fed'in sıkılaşma beklentisini belirgin geri çekmesi"
   },
   "uzun": {
    "yon": "yatay",
@@ -24,29 +24,36 @@
    "iptal": "5.580 TL altında kalıcı kırılma (aşağı) veya 7.355 TL üzeri (yukarı)"
   }
  },
- "ana_senaryo": "Gram istihdam verisine kadar 6.100-6.220 TL çevresinde dalgalanır; veri güçlü gelirse dolar ve faiz beklentisi yükselir, fiyat 6.096 TL altına ve 5.940 TL yönüne kazancın bir kısmını geri verir.",
- "alternatif_senaryo": "İstihdam ve ücret artışı beklentinin altında kalır, ons 3.750 dolar üzerinde yerleşirse gram 6.269-6.375 TL direnç bölgesine yönelebilir.",
+ "ana_senaryo": "Gram istihdam verisine kadar 6.100-6.200 TL çevresinde dalgalanır; veri güçlü gelirse dolar ve faiz beklentisi yükselir, fiyat 6.096 ve 6.057 TL desteklerinin altına, ardından 5.941 TL yönüne gerileyebilir.",
+ "alternatif_senaryo": "İstihdam ve ücret artışı beklentinin altında kalır, ons 3.750 dolar üzerinde yerleşirse gram 6.222 TL'yi aşıp 6.269-6.374 TL direnç bölgesine yönelebilir.",
  "haberler": [
   {
-   "baslik": "Ons altın iki haftanın zirvesine sıçradı",
+   "baslik": "Ons altın zayıf ADP sonrası yaklaşık %3 sıçradı",
    "etki": "pozitif",
-   "kaynak": "Reuters (Yahoo Finance)",
-   "url": "https://finance.yahoo.com/markets/commodities/articles/gold-jumps-two-week-high-125104246.html",
-   "yorum": "TSİ 15:24'te spot ons %2,6 artışla 3.753,76 dolardaydı. Hareket gramı yukarı taşıdı; istihdam verisi öncesi kâr satışı riski var."
+   "kaynak": "ROIC News",
+   "url": "https://www.roic.ai/news/gold-jumps-nearly-3-to-3766-an-ounce-as-weak-jobs-data-fuels-short-covering-rally-12-03-2026",
+   "yorum": "Haberde yükseliş kısa pozisyon kapatmalarına bağlanıyor ve trend dönüşü değil tepki olarak yorumlanıyor. Hareket gramı yukarı taşıdı."
   },
   {
-   "baslik": "Zayıf ADP: özel sektör istihdamı 76 bin",
-   "etki": "pozitif",
-   "kaynak": "USAGOLD",
-   "url": "https://www.usagold.com/daily-precious-metals-market-report-december-3-2026/",
-   "yorum": "Fed'in yeni artırım ihtimaline dair şüpheyi artırdı; kısa pozisyon kapatmaları da yükselişi besliyor. ABD 10 yıllık faizinin %5 üzerinde kalması sınırlayıcı."
+   "baslik": "Dolar endeksi 21 ayın zirvesinde",
+   "etki": "negatif",
+   "kaynak": "Reuters (GV Wire)",
+   "url": "https://gvwire.com/2026/12/03/dollar-climbs-on-fed-rate-hike-expectations-safe-haven-boost/",
+   "yorum": "Endeks 105,10'u gördü; piyasa Fed'den en az 25 baz puan artışı neredeyse kesin görüyor. Ons ve gram üzerinde baskı unsuru."
   },
   {
-   "baslik": "Bugün ABD istihdamı: beklenti yaklaşık 90-92 bin",
+   "baslik": "Bugün ABD istihdamı: beklenti 80-90 bin aralığında",
    "etki": "notr",
-   "kaynak": "Newsquawk",
-   "url": "https://www.newsquawk.com/headlines/preview-us-november-2026-jobs-data-is-due-on-4th-december-at-1330gmt0830est",
-   "yorum": "Önceki aya göre yavaşlama bekleniyor. Güçlü veri gramı baskılar, zayıf veri destekler."
+   "kaynak": "Unusual Whales",
+   "url": "https://unusualwhales.com/news/november-jobs-report-preview-fed-hike-odds-2026-12-03",
+   "yorum": "Bu kaynakta beklenti 80 bin, işsizlik %4,1; bazı ön değerlendirmelerde ~90 bin. Güçlü veri gramı baskılar, zayıf veri destekler."
+  },
+  {
+   "baslik": "Körfez'de tanker saldırıları ve Hürmüz gerilimi sürüyor",
+   "etki": "notr",
+   "kaynak": "Discovery Alert",
+   "url": "https://discoveryalert.com/news/oil-prices-hormuz-tanker-attacks-december-2026/",
+   "yorum": "Güvenli liman talebini destekleyebilir; ancak petrol kaynaklı enflasyon Fed'i sertleştirirse etki tersine döner."
   },
   {
    "baslik": "TCMB brüt rezervi 136,7 milyar dolarla 2,5 yılın dibinde",
@@ -54,13 +61,6 @@
    "kaynak": "Endeks24",
    "url": "https://www.endeks24.com/tcmb-nin-toplam-rezervi-5-3-milyar-dolar-azaldi-2-5-yilin-en-dusugunde",
    "yorum": "27 Kasım haftasındaki 5,3 milyar dolarlık düşüşün neredeyse tamamı altın kaleminden. Kur oynaklığı riski açısından izlenmeli."
-  },
-  {
-   "baslik": "Altında spekülatif net uzun pozisyon 157,3 bine indi",
-   "etki": "notr",
-   "kaynak": "FX.co (CFTC verisi, 30 Kasım)",
-   "url": "https://www.fx.co/en/forex-news/3314877",
-   "yorum": "Önceki 166,1 binden geriledi. Talep zayıflamış, ancak daha az kalabalık pozisyon yeni alıma yer de bırakıyor."
   },
   {
    "baslik": "Kasım TÜFE beklentiye yakın: aylık %1,11, yıllık %30,08",
@@ -95,8 +95,8 @@
   },
   {
    "kim": "Goldman Sachs",
-   "gorus": "Ons hedefi Aralık 2026 için 4.150 dolar (önceki 4.650), 2027 sonu için 4.650 dolar (önceki 5.400).",
-   "kaynak": "https://beinsure.com/news/gold-price-forecast-fed-rate-hikes-threaten-recovery/"
+   "gorus": "2027 sonu ons hedefi 4.650 dolar.",
+   "kaynak": "https://discoveryalert.com/analysis/gold-price-outlook-2027-december-2026/"
   },
   {
    "kim": "JPMorgan Global Research",
@@ -104,15 +104,15 @@
    "kaynak": "https://beinsure.com/news/gold-price-forecast-fed-rate-hikes-threaten-recovery/"
   },
   {
-   "kim": "Adarsha Dhakal (Investing.com yazarı)",
-   "gorus": "Toparlanmanın kalıcılığı reel faiz, dolar ve verilere bağlı; Fed'in yönlendirmesi karardan daha belirleyici olabilir.",
-   "kaynak": "https://www.investing.com/analysis/gold-is-rising-again-but-could-the-fed-trigger-another-major-selloff-200692840"
+   "kim": "UBS ve ANZ (ROIC News aktarımı)",
+   "gorus": "UBS 2026 sonu hedefini 4.500'den 4.250 dolara indirdi; ANZ, ETF satışı sürerse onsta 3.000-3.250 dolar riskine dikkat çekiyor.",
+   "kaynak": "https://www.roic.ai/news/gold-jumps-nearly-3-to-3766-an-ounce-as-weak-jobs-data-fuels-short-covering-rally-12-03-2026"
   }
  ],
  "takvim": [
   {
    "zaman": "Cum 4 Ara 16:30",
-   "olay": "ABD Kasım tarım dışı istihdam (beklenti ~90-92 bin), işsizlik ve ücretler",
+   "olay": "ABD Kasım tarım dışı istihdam (beklenti ~80-90 bin), işsizlik ve ücretler",
    "onem": "yuksek"
   },
   {
