@@ -1,18 +1,18 @@
 {
- "olusturma": "2026-12-04T18:54:32+00:00",
- "ozet": "ABD'de Kasım istihdamı 6 bin azalınca ons gün içi diplerden toparlandı ve gram akşam saatlerinde yaklaşık 6.110-6.150 TL'ye döndü. Dolar ve tahvil faizi geriledi, ancak Fed'in 9 Aralık'ta faiz artırması hâlâ bekleniyor. Karar öncesi yatay ve dalgalı seyir daha olası.",
+ "olusturma": "2026-12-04T21:53:29+00:00",
+ "ozet": "ABD'de Kasım istihdamı 6 bin azalınca ons gece diplerinden toparlandı; son sistem verisinde (21:55 TSİ) gram yaklaşık 6.200 TL ile 6.222 TL direncinin hemen altındaydı. Fed'in 9 Aralık'ta en az 25 baz puan artırması tamamen fiyatlanmış sayılıyor. Piyasa hafta sonuna girerken karar öncesi yatay ve dalgalı seyir daha olası.",
  "vadeler": {
   "kisa": {
    "yon": "yatay",
    "guven": 38,
-   "yorum": "Görüş değişmedi: zayıf veri 5.940 TL desteğini rahatlattı, kısa vadeli teknik göstergeler yukarı dönse de Fed kararı ve güçlü dolar 6.200-6.270 TL bölgesini zorlaştırıyor. Hafta sonu işlem azalacak; son 20 kısa vade tahmininin yalnızca 6'sı tuttu.",
-   "hedef": "5.950-6.220 TL bandı",
-   "iptal": "5.940 TL altında kalıcı kapanış (aşağı) veya 6.225 TL üzerinde kalıcı kapanış (yukarı)"
+   "yorum": "Görüş değişmedi: teknik tablo yukarı (puan 100) ama fiyat dirence dayanmış durumda ve Fed ile ABD enflasyonu henüz önümüzde. Spot ons haberlerde 3.700 dolar civarında, vadeli fiyatlar belirgin daha yüksek; TL karşılığı kaynağa göre değişebilir. Son 20 kısa vade tahmininin yalnızca 7'si tuttu.",
+   "hedef": "5.950-6.270 TL bandı",
+   "iptal": "5.940 TL altında kalıcı kapanış (aşağı) veya 6.270 TL üzerinde kalıcı kapanış (yukarı)"
   },
   "orta": {
    "yon": "asagi",
    "guven": 52,
-   "yorum": "Fiyat orta vadeli ortalamaların (yaklaşık 6.324 ve 6.373 TL) altında; yüksek ABD faizi ve güçlü dolar baskı yaratıyor. Zayıf istihdam sonraki faiz artışlarını sorgulattığı için güven sınırlı.",
+   "yorum": "Fiyat orta vadeli ortalamaların (yaklaşık 6.325 ve 6.373 TL) altında; yüksek ABD faizi ve güçlü dolar baskı yaratıyor. Son toparlanma bu görünümü henüz bozmadı, zayıf istihdam nedeniyle güven sınırlı.",
    "hedef": "5.900 TL; kırılırsa yıl içi dip ~5.580 TL",
    "iptal": "6.375 TL üzerinde kalıcı kapanış veya Fed'in sıkılaşma beklentisini belirgin geri çekmesi"
   },
@@ -24,36 +24,36 @@
    "iptal": "5.580 TL altında kalıcı kırılma (aşağı) veya 7.355 TL üzeri (yukarı)"
   }
  },
- "ana_senaryo": "Fed kararına kadar gram 5.950-6.220 TL arasında dalgalanır; Fed artırır ve devamı için sert ton kullanırsa 5.940 TL altı yeniden denenir.",
- "alternatif_senaryo": "Fed zayıf istihdamı öne çıkarıp sonraki artışlar için temkinli konuşursa ons 3.750 dolar üzerine yerleşebilir, gram 6.270 TL direncine yönelebilir.",
+ "ana_senaryo": "Fed kararına kadar gram 5.950-6.270 TL arasında dalgalanır; Fed artırır ve devamı için sert ton kullanırsa 6.090 ve 5.940 TL destekleri yeniden denenir.",
+ "alternatif_senaryo": "Fed zayıf istihdamı öne çıkarıp sonraki artışlar için temkinli konuşursa ve ABD enflasyonu sürpriz yapmazsa spot ons 3.750 dolar üzerine yerleşebilir, gram 6.270 TL üstünü deneyebilir.",
  "haberler": [
   {
-   "baslik": "Zayıf istihdam sonrası dolar ve ABD faizi geriledi",
+   "baslik": "Zayıf istihdam sonrası dolar geriledi",
    "etki": "pozitif",
-   "kaynak": "FinancialMarkets.com",
-   "url": "https://www.financialmarkets.com/article/a-december-fed-hike-still-looks-likely-after-the-jobs-miss-the-bets-on-more-are",
-   "yorum": "İstihdam 6 bin azaldı; dolar endeksi 105,17'den yaklaşık 104,7'ye, 10 yıllık faiz %5,04 civarına indi. Bu, ons üzerinden gramı destekliyor."
+   "kaynak": "Kitco (Reuters haberi)",
+   "url": "https://www.kitco.com/news/off-the-wire/2026-12-04/dollar-drops-after-jobs-report-still-week",
+   "yorum": "İstihdam 90 bin artış beklenirken 6 bin azaldı ve dolar endeksi günlük geriledi. Yine de endeks üst üste altıncı haftalık yükselişe gidiyordu; gram için destek sınırlı."
   },
   {
-   "baslik": "Fed'in gelecek hafta artırımı büyük ölçüde fiyatta",
+   "baslik": "Fed artırımı fiyatta, 2027 beklentisi bir miktar yumuşadı",
+   "etki": "notr",
+   "kaynak": "Kitco (Reuters haberi)",
+   "url": "https://www.kitco.com/news/off-the-wire/2026-12-04/dollar-drops-after-jobs-report-still-week",
+   "yorum": "Gelecek haftaki en az 25 baz puanlık artış tamamen fiyatlanmış. Gramı asıl Fed'in sonraki adımlar için vereceği mesaj oynatacaktır."
+  },
+  {
+   "baslik": "İran, Hürmüz'de üç tankerin mayına çarptığını öne sürdü",
+   "etki": "notr",
+   "kaynak": "AP (News4Jax)",
+   "url": "https://www.news4jax.com/news/world/2026/12/04/iran-says-3-tankers-have-struck-mines-in-strait-of-hormuz-and-other-mideast-news/",
+   "yorum": "İddia bağımsız olarak doğrulanamadı. Gerilim güvenli liman talebi yaratabilir, petrol yükselirse faiz beklentisi üzerinden altını baskılayabilir."
+  },
+  {
+   "baslik": "Altında büyük yatırımcıların net uzun pozisyonu azaldı",
    "etki": "negatif",
-   "kaynak": "FinancialMarkets.com",
-   "url": "https://www.financialmarkets.com/article/a-december-fed-hike-still-looks-likely-after-the-jobs-miss-the-bets-on-more-are",
-   "yorum": "Polymarket'te 25 baz puanlık artış yaklaşık %96 fiyatlanırken ocak artışı beklentisi biraz zayıfladı. Belirleyici olan Fed'in sonrası için vereceği mesaj."
-  },
-  {
-   "baslik": "Teknoloji hisselerinde satış, Bitcoin sert düştü",
-   "etki": "notr",
-   "kaynak": "Eurasia Business News",
-   "url": "https://eurasiabusinessnews.com/2026/12/04/stock-market-today-december-4-2026-openai-slowdown-hits-tech-as-jobs-report-lowers-yields/",
-   "yorum": "Gün içinde Nasdaq yaklaşık %2 geriledi. Risk satışı güvenli liman talebi de nakit ihtiyacı kaynaklı altın satışı da doğurabilir."
-  },
-  {
-   "baslik": "Kasım enflasyonu aylık %1,11, yıllık %30,08",
-   "etki": "notr",
-   "kaynak": "Euronews Türkçe",
-   "url": "https://tr.euronews.com/2026/12/03/kasimda-yillik-enflasyon-tuik-yuzde-3008-enag-yuzde-4457-acikladi",
-   "yorum": "Veri beklentiye yakın geldi, kurda belirgin bir sürpriz yaratacak nitelikte değil. Gramda kısa vadede ons belirleyici."
+   "kaynak": "GoldSeek (CFTC verisi)",
+   "url": "https://goldseek.com/article/cot-gold-silver-usdx-report-december-4-2026",
+   "yorum": "1 Aralık itibarıyla vadeli işlemlerde büyük spekülatörlerin net uzunu yaklaşık 6 bin azalıp 151 bin kontrata indi. İlginin zayıfladığını gösteriyor."
   },
   {
    "baslik": "TCMB'den 10 Aralık'ta 100 puan indirim bekleniyor",
@@ -79,19 +79,19 @@
  ],
  "trader_gorusleri": [
   {
-   "kim": "Tai Wong (bağımsız metal trader'ı)",
-   "gorus": "İstihdamın beklentinin çok altında gelmesi ve aşağı revizyonlarla altın piyasasının nefes aldığını söylüyor.",
-   "kaynak": "https://www.marketscreener.com/news/gold-pares-losses-sharply-after-weak-us-jobs-data-eases-higher-rate-worries-ce7851d2dd8af226"
+   "kim": "İslam Memiş (4 Aralık)",
+   "gorus": "Gramda kısa vadede 6.000-6.200 TL bandı; onsta 3.500 dolar destek, 3.750 dolar direnç, üzerinde kalıcılık olursa 3.880 dolar.",
+   "kaynak": "https://www.haberkenti.com/islam-memisten-4-aralik-altin-ve-gumus-yorumu-gram-altinda-6200-tl-gumuste-buyuk-beklenti"
   },
   {
-   "kim": "Kitco AM raporu (teknik seviyeler)",
-   "gorus": "Onsta direnç 3.704 ve 3.742 dolar, destek 3.653 ve 3.618 dolar; daha derin hedef 3.574 dolar.",
-   "kaynak": "https://www.kitco.com/news/article/2026-12-04/gold-silver-retreat-us-payrolls-unexpectedly-decline-kitco-am-report"
+   "kim": "RoboForex (7-11 Aralık görünümü)",
+   "gorus": "Onsta direnç 3.750-3.780 dolar, sonra 3.870; destek 3.613 ve 3.507 dolar. Eğilimi ılımlı yukarı görüyor.",
+   "kaynak": "https://roboforex.com/beginners/analytics/forex-forecast/gold/xau-usd-gold-weekly-forecast-2026-12-04/"
   },
   {
-   "kim": "İslam Memiş (30 Kasım)",
-   "gorus": "Kısa vadede gramda 6.000-6.620 TL bandı; onsta 3.500 dolar destek, 3.750 dolar direnç. 4 Aralık yorumunda gramda üst sınır olarak 6.200 TL öne çıktı.",
-   "kaynak": "https://www.turkiyegazetesi.com.tr/ekonomi/islam-memisten-altin-gumus-ve-2027-uyarisi-gram-altinda-iki-kritik-seviye-verdi-1832665"
+   "kim": "Brian Jacobsen (Annex Wealth Management)",
+   "gorus": "İstihdam verisini büyük bir ıskalama olarak niteliyor; rakamlar oynak olduğu için trend büyümenin daha bilgilendirici olduğunu söylüyor.",
+   "kaynak": "https://www.kitco.com/news/off-the-wire/2026-12-04/dollar-drops-after-jobs-report-still-week"
   },
   {
    "kim": "Goldman Sachs",
@@ -111,8 +111,8 @@
  ],
  "takvim": [
   {
-   "zaman": "Cum 4 Ara 23:30",
-   "olay": "CFTC pozisyon raporu (COT)",
+   "zaman": "Sal 8 Ara",
+   "olay": "ABD 10 yıllık tahvil ihalesi",
    "onem": "orta"
   },
   {
@@ -134,7 +134,7 @@
  "riskler": [
   "Fed'in 9 Aralık'ta beklenenden sert veya yumuşak ton kullanması",
   "Doların yeniden güçlenip 21 ayın zirvesini aşması",
-  "Hürmüz Boğazı kaynaklı gerilimin petrol, enflasyon beklentisi ve risk iştahını sert oynatması",
-  "Teknoloji ve kripto satışının derinleşmesiyle altında nakit amaçlı satış veya güvenli liman alımı"
+  "Hürmüz gerilimi nedeniyle petrol ve risk iştahında hafta sonu sıçrama (pazartesi açılış boşluğu)",
+  "Kripto ve hisse satışının altında nakit amaçlı satış veya güvenli liman alımı doğurması"
  ]
 }
