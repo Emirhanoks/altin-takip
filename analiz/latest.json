@@ -1,11 +1,11 @@
 {
- "olusturma": "2026-12-05T18:48:12+00:00",
- "ozet": "Piyasa hafta sonu kapalı; gram sistem verisinde yaklaşık 6.197 TL, cumartesi sabahı serbest piyasa satışı yaklaşık 6.208 TL. Hürmüz yakınında bir ABD F-16'sının düşmesi, yeni tanker olayı ve Husi-Suudi çatışması pazartesi açılışında oynaklık riskini artırdı. 9 Aralık Fed, 10 Aralık TCMB kararı ve ABD enflasyonu öncesinde yatay ama dalgalı seyir daha olası.",
+ "olusturma": "2026-12-05T21:48:08+00:00",
+ "ozet": "Piyasa hafta sonu kapalı; gram sistem verisinde yaklaşık 6.197 TL, cumartesi Kapalıçarşı satışı yaklaşık 6.208 TL. Cumartesi akşamı İran Devrim Muhafızları Hürmüz doğusunda beş tankerin yandığını öne sürdü (bağımsız doğrulama yok); pazartesi açılışında oynaklık riski yüksek. Fed, TCMB ve ABD enflasyonu öncesinde görüş değişmedi: yatay ama dalgalı seyir daha olası.",
  "vadeler": {
   "kisa": {
    "yon": "yatay",
    "guven": 35,
-   "yorum": "Görüş ve seviyeler değişmedi: teknik tablo yukarı (puan 100, RSI 60,8) ama fiyat 6.222 TL direncinin hemen altında ve yoğun veri haftası geliyor. Körfez gerilimi açılışta iki yönlü boşluk yaratabilir; son 20 kısa vade tahmininin yalnızca 6'sı tuttuğu için güven düşük.",
+   "yorum": "Görüş ve seviyeler değişmedi: teknik tablo yukarı (puan 100, RSI 60,8) ama fiyat 6.222 TL direncinin hemen altında ve yoğun veri haftası geliyor. Körfez gerilimi açılışta iki yönlü fiyat boşluğu yaratabilir; son 20 kısa vade tahmininin yalnızca 6'sı tuttuğu için güven düşük.",
    "hedef": "6.095-6.270 TL bandı",
    "iptal": "6.055 TL altında kalıcı kapanış (aşağı) veya 6.270 TL üzerinde kalıcı kapanış (yukarı)"
   },
@@ -28,25 +28,25 @@
  "alternatif_senaryo": "Fed zayıf istihdamı öne çıkarıp temkinli konuşursa ve ABD enflasyonu sürpriz yapmazsa gram 6.270 TL'yi aşıp 6.375 ve 6.535 TL dirençlerine yönelebilir.",
  "haberler": [
   {
-   "baslik": "Hürmüz yakınında ABD F-16'sı düştü, pilot kurtarıldı",
+   "baslik": "İran Devrim Muhafızları: Hürmüz doğusunda beş tanker yandı",
    "etki": "notr",
-   "kaynak": "Gulf News",
-   "url": "https://gulfnews.com/world/mena/middle-east-conflict-key-developments-uae-residents-need-to-know-this-evening-december-5-1.500772548",
-   "yorum": "Washington Post, ABD'li yetkililere dayanarak uçağı İran hava savunmasının vurduğunu yazdı; düşme nedeni netleşmedi. Tırmanma güvenli liman talebini artırabilir, petrol yoluyla faiz baskısı ise gramı sınırlayabilir."
+   "kaynak": "TokenPost",
+   "url": "https://www.tokenpost.com/news/regulation/69484",
+   "yorum": "İddia İran tarafına ait ve bağımsız doğrulanmadı. Tırmanma güvenli liman talebini artırabilir, petrol üzerinden faiz baskısı ise gramı sınırlayabilir."
   },
   {
-   "baslik": "Husiler Riyad'daki hedefleri tehdit etti; koalisyon karşılık açıkladı",
+   "baslik": "Hürmüz yakınında ABD F-16'sı düştü, neden tartışmalı",
    "etki": "notr",
-   "kaynak": "Yahoo News (Reuters haberi)",
-   "url": "https://www.yahoo.com/news/articles/saudi-arabia-says-destroyed-ballistic-230012285.html",
-   "yorum": "Farasan limanı vuruldu, koalisyon 'kararlı askeri yanıt' duyurdu. Pazartesi açılışında petrol ve altında oynaklık riski yaratıyor."
+   "kaynak": "CBS News",
+   "url": "https://www.cbsnews.com/live-updates/iran-war-donald-trump-strait-of-hormuz-israel-strikes-doubles-down-demands/",
+   "yorum": "ABD'li yetkililer füze ile vurulduğuna inanıldığını söyledi, CENTCOM incelemede; İran ordusu dost ateşi iddiasında. İran, şartları karşılanmadan boğazın kapalı kalacağını söylüyor."
   },
   {
-   "baslik": "Trump'tan İran'a saldırı uyarısı, Pakistan'dan görüşme daveti",
-   "etki": "notr",
-   "kaynak": "Iran International",
-   "url": "https://www.iranintl.com/en/liveblog/202612052272",
-   "yorum": "Trump kalıcı anlaşma olmazsa yeniden vuracaklarını söyledi; Pakistan tarafları İslamabad'a davet etti. Diplomasi ile tırmanma ihtimali birlikte masada olduğu için gramda net yön yok."
+   "baslik": "Altında spekülatif net uzun pozisyon azaldı",
+   "etki": "negatif",
+   "kaynak": "FX.co (CFTC verisi)",
+   "url": "https://www.fx.co/en/forex-news/3328252",
+   "yorum": "Net uzun pozisyon 157,3 binden 151,2 bine indi. Büyük yatırımcı iştahındaki zayıflama ons ve gram için sınırlayıcı."
   },
   {
    "baslik": "ABD istihdamı beklenmedik şekilde geriledi",
@@ -133,7 +133,7 @@
  ],
  "riskler": [
   "Fed'in 9 Aralık'ta beklenenden sert veya yumuşak ton kullanması",
-  "Hürmüz'de ABD-İran çatışmasının büyümesi, Suudi hedeflerine saldırılar veya sürpriz bir diplomatik adım nedeniyle pazartesi açılışında fiyat boşluğu",
+  "Hürmüz'de tanker olayları ve ABD-İran çatışmasının büyümesi ya da sürpriz diplomatik adım nedeniyle pazartesi açılışında fiyat boşluğu",
   "TCMB rezervlerindeki erimenin ve yabancı satışlarının kurda ani hareket doğurması",
   "Doların yeniden güçlenmesi ve altın fonlarından çıkışların hızlanması"
  ]
