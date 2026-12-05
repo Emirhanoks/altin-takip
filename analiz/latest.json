@@ -1,18 +1,18 @@
 {
- "olusturma": "2026-12-05T00:49:08+00:00",
- "ozet": "Piyasa hafta sonu kapalı; gram son sistem verisinde (Cuma gecesi) yaklaşık 6.254 TL ile 6.222 TL'yi aşmış, 6.309 TL direncinin altında. Hareketi beklenenden çok zayıf gelen ABD istihdamı ve gerileyen tahvil faizi sağladı. 9 Aralık Fed kararı öncesi pazartesi açılışında yatay ve dalgalı seyir daha olası.",
+ "olusturma": "2026-12-05T03:48:19+00:00",
+ "ozet": "Piyasa hafta sonu kapalı; gram son sistem verisinde yaklaşık 6.258 TL ile 6.222 TL'nin üzerinde, 6.314 TL direncinin altında. Cuma toparlanmasını beklenenden çok zayıf gelen ABD istihdamı ve gerileyen tahvil faizi destekledi. 9 Aralık Fed kararı öncesi pazartesi açılışında yatay ve dalgalı seyir daha olası.",
  "vadeler": {
   "kisa": {
    "yon": "yatay",
    "guven": 36,
-   "yorum": "Yön görüşü değişmedi: teknik tablo yukarı (puan 100) ama RSI 72 ile aşırı alıma yakın ve Fed ile ABD enflasyonu önümüzde. Cuma geç fiyatlaması güçlü olduğu için bandın üst sınırını 6.310 TL'ye yükselttim. Son 20 kısa vade tahmininin yalnızca 6'sı tuttu.",
+   "yorum": "Yön görüşü değişmedi: teknik tablo yukarı (puan 100) ama RSI 72,5 ile aşırı alım bölgesinde, önümüzde de Fed ve ABD enflasyonu var. Hafta sonu Hürmüz'den gelen yeni iddialar açılışta fiyat boşluğu riski yaratıyor. Son 20 kısa vade tahmininin yalnızca 6'sı tuttuğu için güven düşük.",
    "hedef": "6.090-6.310 TL bandı",
    "iptal": "6.090 TL altında kalıcı kapanış (aşağı) veya 6.310 TL üzerinde kalıcı kapanış (yukarı)"
   },
   "orta": {
    "yon": "asagi",
    "guven": 48,
-   "yorum": "Fiyat hâlâ orta vadeli ortalamaların (yaklaşık 6.328 ve 6.374 TL) altında; ABD faizi yüksek, dolar güçlü. Toparlanma ortalamalara yaklaştığı ve istihdam zayıf geldiği için güveni biraz düşürdüm.",
+   "yorum": "Fiyat hâlâ orta vadeli ortalamaların (yaklaşık 6.328 ve 6.374 TL) altında; ABD faizi yüksek, dolar güçlü. Toparlanma ortalamalara yaklaştığı ve istihdam zayıf geldiği için güven sınırlı.",
    "hedef": "5.940 TL; kırılırsa yıl içi dip ~5.580 TL",
    "iptal": "6.375 TL üzerinde kalıcı kapanış veya Fed'in sıkılaşma beklentisini belirgin geri çekmesi"
   },
@@ -42,18 +42,18 @@
    "yorum": "11 analistin 5'i yükseliş, 2'si düşüş bekliyor, 4'ü beklemede. Eğilim toparlandı ama net bir görüş birliği yok."
   },
   {
-   "baslik": "Fed artırımı hâlâ bekleniyor, sonrası daha belirsiz",
+   "baslik": "Türkiye'de Kasım enflasyonu yıllık %30,08",
    "etki": "notr",
-   "kaynak": "WHBL (Reuters haberi)",
-   "url": "https://whbl.com/2026/12/04/soft-november-jobs-report-complicates-fed-math/",
-   "yorum": "Yatırımcılar gelecek haftaki artışı bekliyor ancak 2027 için ek artış beklentisini azalttı. Gramı asıl Fed'in tonu oynatabilir."
+   "kaynak": "Euronews Türkçe",
+   "url": "https://tr.euronews.com/2026/12/03/kasimda-yillik-enflasyon-tuik-yuzde-3008-enag-yuzde-4457-acikladi",
+   "yorum": "Aylık artış %1,11 ile beklentiye yakın geldi (ENAG yıllık %44,57). 10 Aralık TCMB kararı kur üzerinden gramı etkileyebilir."
   },
   {
-   "baslik": "İran, Hürmüz'de tankerlerin mayına çarptığını öne sürüyor",
+   "baslik": "İran, Hürmüz doğusunda bir tankerde patlama olduğunu bildirdi",
    "etki": "notr",
-   "kaynak": "AP (News4Jax)",
-   "url": "https://www.news4jax.com/news/world/2026/12/04/iran-says-3-tankers-have-struck-mines-in-strait-of-hormuz-and-other-mideast-news/",
-   "yorum": "İddia bağımsız olarak doğrulanamadı. Gerilim güvenli liman talebi yaratabilir, petrol yükselirse faiz beklentisi üzerinden altını baskılayabilir."
+   "kaynak": "Middle East Eye",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/tanker-carrying-out-ship-ship-transfer-crude-explodes-hormuz-irgc-says",
+   "yorum": "Haber İran Devrim Muhafızları'na dayanıyor, bağımsız doğrulama yok. Gerilim güvenli liman talebi yaratabilir; petrol yükselirse faiz beklentisi üzerinden altını baskılayabilir."
   },
   {
    "baslik": "Altında büyük yatırımcıların net uzun pozisyonu azaldı",
@@ -134,7 +134,7 @@
  "riskler": [
   "Fed'in 9 Aralık'ta beklenenden sert veya yumuşak ton kullanması",
   "Doların yeniden güçlenip 21 ayın zirvesini aşması",
-  "Hürmüz gerilimi nedeniyle hafta sonu gelişmelerinin pazartesi açılışında fiyat boşluğu yaratması",
+  "Hürmüz'deki mayın ve tanker patlaması iddialarının pazartesi açılışında fiyat boşluğu yaratması",
   "Kripto ve hisse satışının altında nakit amaçlı satış veya güvenli liman alımı doğurması"
  ]
 }
