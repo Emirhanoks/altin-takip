@@ -1,11 +1,11 @@
 {
- "olusturma": "2026-12-05T09:53:48+00:00",
- "ozet": "Piyasa hafta sonu kapalı; gram son sistem verisinde yaklaşık 6.258 TL, Kapalıçarşı satışı ise yaklaşık 6.208 TL. Cuma toparlanmasını zayıf ABD istihdamı destekledi; Hürmüz yakınında düşen F-16'nın nedeni hâlâ tartışmalı. 9 Aralık Fed ve 10 Aralık TCMB kararı ile ABD enflasyonu öncesinde yatay ama dalgalı seyir daha olası.",
+ "olusturma": "2026-12-05T12:53:39+00:00",
+ "ozet": "Piyasa hafta sonu kapalı; gram son sistem verisinde yaklaşık 6.258 TL, Kapalıçarşı satışı yaklaşık 6.208 TL. Hafta sonu Trump'ın İran'a anlaşma olmazsa yeniden saldırı uyarısı ve Körfez'de yeni olaylar açılış riskini artırırken Pakistan görüşme daveti yaptı. 9 Aralık Fed, 10 Aralık TCMB kararı ve ABD enflasyonu öncesinde yatay ama dalgalı seyir daha olası.",
  "vadeler": {
   "kisa": {
    "yon": "yatay",
    "guven": 36,
-   "yorum": "Yön görüşü değişmedi: teknik tablo yukarı (puan 100) ama RSI 72,5 ile aşırı alımda ve haftanın ikinci yarısında yoğun veri var. Hürmüz gerilimi pazartesi açılışında fiyat boşluğu riski taşıyor. Son 20 kısa vade tahmininin yalnızca 6'sı tuttuğu için güven düşük.",
+   "yorum": "Yön görüşü değişmedi: teknik tablo yukarı (puan 100) ama RSI 72,5 ile aşırı alımda ve haftanın ikinci yarısında yoğun veri var. Körfez gerilimi pazartesi açılışında iki yönlü fiyat boşluğu riski taşıyor. Son 20 kısa vade tahmininin yalnızca 6'sı tuttuğu için güven düşük.",
    "hedef": "6.090-6.310 TL bandı",
    "iptal": "6.090 TL altında kalıcı kapanış (aşağı) veya 6.310 TL üzerinde kalıcı kapanış (yukarı)"
   },
@@ -35,25 +35,18 @@
    "yorum": "90 bin artış beklenirken istihdam 6 bin azaldı; tahvil faizleri ve dolar geriledi. Ons ve dolayısıyla gram için destekleyici."
   },
   {
-   "baslik": "Kitco anketinde kötümserlik azaldı",
+   "baslik": "Trump'tan İran'a saldırı uyarısı, Pakistan'dan görüşme daveti",
    "etki": "notr",
-   "kaynak": "Kitco",
-   "url": "https://www.kitco.com/news/article/2026-12-04/wall-street-abandons-bearish-bias-after-gold-flirts-3800-main-street",
-   "yorum": "11 analistin 5'i yükseliş, 2'si düşüş bekliyor, 4'ü beklemede. Eğilim toparlandı ama net bir görüş birliği yok."
+   "kaynak": "Iran International",
+   "url": "https://www.iranintl.com/en/liveblog/202612052272",
+   "yorum": "Trump kalıcı anlaşma olmazsa yeniden vuracaklarını söyledi; Fujairah açığında bir tankere mermi isabet etti. Tırmanma güvenli liman talebini, petrol yoluyla da faiz baskısını artırabileceği için gramda net yön vermiyor."
   },
   {
-   "baslik": "F-16 düşüşünde çelişkili açıklamalar",
+   "baslik": "Suudi Arabistan: Husi füzesi Farasan limanını vurdu",
    "etki": "notr",
-   "kaynak": "Business Recorder (Reuters haberi)",
-   "url": "https://www.brecorder.com/news/40452206/irans-military-blames-friendly-fire-for-us-f-16-crash-mehr-retracts-claim-iran-downed-jet",
-   "yorum": "İran ordusu uçağı yanlışlıkla başka bir ABD F-16'sının vurduğunu öne sürdü; Mehr ajansı 'İran düşürdü' haberini geri çekti. İddia bağımsız doğrulanmadı; tırmanma olursa gramda sert hareket görülebilir."
-  },
-  {
-   "baslik": "Husiler Riyad'ı üst üste üçüncü gece hedef aldı",
-   "etki": "notr",
-   "kaynak": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/liveblog/2026/12/5/iran-war-live-yemens-houthis-target-riyadh-for-third-consecutive-night",
-   "yorum": "Koalisyon güçleri bir balistik füzenin imha edildiğini açıkladı. Güvenli liman talebi altını destekleyebilir; petrol yükselirse faiz beklentisi baskı yaratır."
+   "kaynak": "KRMG (AP haberi)",
+   "url": "https://krmg.com/2026/12/05/saudi-arabia-accuses-houthis-of-port-attack-and-other-mideast-news/",
+   "yorum": "Sınırlı hasar bildirildi, Riyad karşılık sözü verdi. Katar arabuluculukta tıkanmalar olduğunu söylüyor; pazartesi açılışında oynaklık riski var."
   },
   {
    "baslik": "Ekonomistler TCMB'den sabit faiz bekliyor",
@@ -133,7 +126,7 @@
  ],
  "riskler": [
   "Fed'in 9 Aralık'ta beklenenden sert veya yumuşak ton kullanması",
-  "Hürmüz ve Suudi Arabistan'daki gerilimin pazartesi açılışında fiyat boşluğu yaratması",
+  "Hürmüz ve Suudi Arabistan'daki gerilimin (veya sürpriz bir diplomatik adımın) pazartesi açılışında fiyat boşluğu yaratması",
   "TCMB rezervlerindeki erimenin ve yabancı satışlarının kurda ani hareket doğurması",
   "Doların yeniden güçlenmesi ve altın fonlarından çıkışların hızlanması"
  ]
