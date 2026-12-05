@@ -1,16 +1,16 @@
 {
-  "zaman": "2026-12-05T09:54:23+00:00",
-  "gram": 6257.77,
-  "ons": 3820.1,
+  "zaman": "2026-12-05T12:54:05+00:00",
+  "gram": 6197.48,
+  "ons": 3783.3,
   "kur": 50.9511,
   "son_veri_zamani": "2026-12-04T21:00:00+00:00",
   "piyasa_kapali": true,
   "degisim": {
-    "3s": 0.69,
-    "24s": 1.79,
-    "7g": 4.32,
-    "30g": -5.44,
-    "1y": 7.94
+    "3s": -0.28,
+    "24s": 0.81,
+    "7g": 3.31,
+    "30g": -6.35,
+    "1y": 6.9
   },
   "yil_ici_zirve": 7795.97,
   "yil_ici_dip": 5579.58,
@@ -46,11 +46,7 @@
       "aylik_degisim_yuzde": -23.1
     }
   },
-  "kapalicarsi": {
-    "alis": 6207.42,
-    "satis": 6208.45,
-    "kaynak": "finans.truncgil.com"
-  },
+  "kapalicarsi": null,
   "teknik": {
     "kisa": {
       "yon": "yukari",
@@ -63,20 +59,19 @@
         "kısa ortalama yükseliyor",
         "MACD pozitif"
       ],
-      "rsi": 72.5,
-      "macd_hist": 20.757,
-      "ema20": 6150.33,
-      "ema50": 6101.81,
+      "rsi": 60.8,
+      "macd_hist": 16.91,
+      "ema20": 6144.58,
+      "ema50": 6099.44,
       "seviyeler": {
         "destek": [
-          6222.3,
-          6093.89
+          6093.89,
+          6056.73
         ],
         "direnc": [
-          6317.83,
-          6377.89
+          6222.3
         ],
-        "direnc_projeksiyon": true,
+        "direnc_projeksiyon": false,
         "atr": 40.04
       }
     },
@@ -91,17 +86,17 @@
         "kısa ortalama düşüyor",
         "MACD pozitif"
       ],
-      "rsi": 52.7,
-      "macd_hist": 37.11,
-      "ema50": 6327.73,
-      "ema200": 6373.54,
+      "rsi": 50.6,
+      "macd_hist": 33.263,
+      "ema50": 6325.37,
+      "ema200": 6372.94,
       "seviyeler": {
         "destek": [
           5940.96
         ],
         "direnc": [
-          6534.76,
-          6708.63
+          6269.33,
+          6534.76
         ],
         "direnc_projeksiyon": false,
         "atr": 191.29
@@ -118,10 +113,10 @@
         "kısa ortalama düşüyor",
         "MACD negatif"
       ],
-      "rsi": 46.6,
-      "macd_hist": -86.394,
-      "ema20": 6425.2,
-      "ema50": 6274.32,
+      "rsi": 45.5,
+      "macd_hist": -90.241,
+      "ema20": 6419.46,
+      "ema50": 6271.95,
       "seviyeler": {
         "destek": [
           5900.11
@@ -137,7 +132,7 @@
   },
   "karne": {
     "kisa": {
-      "toplam": 122,
+      "toplam": 123,
       "dogru": 51,
       "son_20_dogru": 6,
       "son_20_toplam": 20
