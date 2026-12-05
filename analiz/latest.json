@@ -1,18 +1,18 @@
 {
- "olusturma": "2026-12-05T12:53:39+00:00",
- "ozet": "Piyasa hafta sonu kapalı; gram son sistem verisinde yaklaşık 6.258 TL, Kapalıçarşı satışı yaklaşık 6.208 TL. Hafta sonu Trump'ın İran'a anlaşma olmazsa yeniden saldırı uyarısı ve Körfez'de yeni olaylar açılış riskini artırırken Pakistan görüşme daveti yaptı. 9 Aralık Fed, 10 Aralık TCMB kararı ve ABD enflasyonu öncesinde yatay ama dalgalı seyir daha olası.",
+ "olusturma": "2026-12-05T15:55:49+00:00",
+ "ozet": "Piyasa hafta sonu kapalı; gram güncel sistem verisinde yaklaşık 6.197 TL, serbest piyasada cumartesi satışı yaklaşık 6.208 TL. Körfez'de tanker ve Suudi limanı saldırıları açılış riskini canlı tutarken diplomasi girişimleri de sürüyor. 9 Aralık Fed, 10 Aralık TCMB kararı ve ABD enflasyonu öncesinde yatay ama dalgalı seyir daha olası.",
  "vadeler": {
   "kisa": {
    "yon": "yatay",
    "guven": 36,
-   "yorum": "Yön görüşü değişmedi: teknik tablo yukarı (puan 100) ama RSI 72,5 ile aşırı alımda ve haftanın ikinci yarısında yoğun veri var. Körfez gerilimi pazartesi açılışında iki yönlü fiyat boşluğu riski taşıyor. Son 20 kısa vade tahmininin yalnızca 6'sı tuttuğu için güven düşük.",
-   "hedef": "6.090-6.310 TL bandı",
-   "iptal": "6.090 TL altında kalıcı kapanış (aşağı) veya 6.310 TL üzerinde kalıcı kapanış (yukarı)"
+   "yorum": "Yön görüşü değişmedi: teknik tablo yukarı (puan 100, RSI güncel veride 60,8) ama fiyat 6.222 TL direncinin hemen altında ve haftanın ikinci yarısında yoğun veri var. Üst sınır, güncellenen sistem verisine göre 6.310'dan 6.270 TL'ye çekildi; son 20 kısa vade tahmininin yalnızca 6'sı tuttuğu için güven düşük.",
+   "hedef": "6.095-6.270 TL bandı",
+   "iptal": "6.055 TL altında kalıcı kapanış (aşağı) veya 6.270 TL üzerinde kalıcı kapanış (yukarı)"
   },
   "orta": {
    "yon": "asagi",
    "guven": 47,
-   "yorum": "Fiyat hâlâ orta vadeli ortalamaların (yaklaşık 6.328 ve 6.374 TL) altında; ABD faizi yüksek, Fed artırımı bekleniyor. Fiyat ortalamalara yaklaştığı, istihdam zayıf geldiği ve TCMB rezervleri gerilediği (kur riski) için güven sınırlı.",
+   "yorum": "Fiyat hâlâ orta vadeli ortalamaların (yaklaşık 6.325 ve 6.373 TL) altında; ABD faizi yüksek, Fed artırımı bekleniyor. Zayıf istihdam verisi ve TCMB rezervlerindeki gerileme (kur riski) nedeniyle güven sınırlı.",
    "hedef": "5.940 TL; kırılırsa yıl içi dip ~5.580 TL",
    "iptal": "6.375 TL üzerinde kalıcı kapanış veya Fed'in sıkılaşma beklentisini belirgin geri çekmesi"
   },
@@ -24,8 +24,8 @@
    "iptal": "5.580 TL altında kalıcı kırılma (aşağı) veya 7.355 TL üzeri (yukarı)"
   }
  },
- "ana_senaryo": "Fed kararına kadar gram 6.090-6.310 TL arasında dalgalanır; 25 baz puanlık artış büyük ölçüde beklendiği için asıl belirleyici sonraki adımlara dair ton olur. Sert ton gelirse 6.090 ve 5.940 TL destekleri yeniden denenir.",
- "alternatif_senaryo": "Fed zayıf istihdamı öne çıkarıp sonraki artışlar için temkinli konuşursa ve ABD enflasyonu sürpriz yapmazsa gram 6.310 TL'yi aşıp 6.375 ve 6.535 TL dirençlerine yönelebilir.",
+ "ana_senaryo": "Fed kararına kadar gram 6.095-6.270 TL arasında dalgalanır; asıl belirleyici sonraki faiz adımlarına dair ton olur. Sert ton gelirse 6.095-6.055 TL desteği, ardından 5.940 TL denenebilir.",
+ "alternatif_senaryo": "Fed zayıf istihdamı öne çıkarıp temkinli konuşursa ve ABD enflasyonu sürpriz yapmazsa gram 6.270 TL'yi aşıp 6.375 ve 6.535 TL dirençlerine yönelebilir.",
  "haberler": [
   {
    "baslik": "ABD istihdamı beklenmedik şekilde geriledi",
@@ -42,18 +42,25 @@
    "yorum": "Trump kalıcı anlaşma olmazsa yeniden vuracaklarını söyledi; Fujairah açığında bir tankere mermi isabet etti. Tırmanma güvenli liman talebini, petrol yoluyla da faiz baskısını artırabileceği için gramda net yön vermiyor."
   },
   {
-   "baslik": "Suudi Arabistan: Husi füzesi Farasan limanını vurdu",
+   "baslik": "Husiler Farasan limanını vurdu, Riyad'a füze engellendi",
    "etki": "notr",
-   "kaynak": "KRMG (AP haberi)",
-   "url": "https://krmg.com/2026/12/05/saudi-arabia-accuses-houthis-of-port-attack-and-other-mideast-news/",
-   "yorum": "Sınırlı hasar bildirildi, Riyad karşılık sözü verdi. Katar arabuluculukta tıkanmalar olduğunu söylüyor; pazartesi açılışında oynaklık riski var."
+   "kaynak": "House of Saud",
+   "url": "https://houseofsaud.com/houthis-farasan-port-missile-december-2026/",
+   "yorum": "Limanda sınırlı hasar var, koalisyon karşılık vereceğini söyledi. Pazartesi açılışında petrol ve altında oynaklık riski yaratıyor."
   },
   {
-   "baslik": "Ekonomistler TCMB'den sabit faiz bekliyor",
+   "baslik": "Katar ve Pakistan ABD-İran görüşmeleri için devrede",
    "etki": "notr",
-   "kaynak": "Emlak Manşet (AA Finans ve Matriks anketleri)",
-   "url": "https://www.emlakmanset.com/yilin-son-faiz-karari-oncesi-ekonomistler-sabit-faiz-bekliyor.html",
-   "yorum": "AA Finans anketinde 20 ekonomistten 19'u faizin %36'da kalacağını öngörüyor. Beklenti gerçekleşirse kur ve gramın TL bacağında etki sınırlı olabilir."
+   "kaynak": "The National",
+   "url": "https://www.thenationalnews.com/news/mena/2026/12/05/live-iran-war-houthi-rebels-strike-red-sea-port-saudi-arabia/",
+   "yorum": "Diplomatik ilerleme güvenli liman talebini azaltabilir, petrol üzerinden faiz baskısını da hafifletebilir; net etki belirsiz."
+  },
+  {
+   "baslik": "ForInvest anketi: TCMB'den sabit faiz bekleniyor",
+   "etki": "notr",
+   "kaynak": "Foreks",
+   "url": "https://www.foreks.com/haber/detay/6b0ecafd3e59075acef6c787/FRKS/tr/forinvest-haber-anketi-tcmb-nin-aralik-ayi-toplantisinda-politika-faizini-degistirmesi-beklenmiyor-01-12-26/",
+   "yorum": "17 katılımcının 16'sı faizin %36'da kalacağını öngörüyor. Beklenti gerçekleşirse kur ve gramın TL bacağında etki sınırlı olabilir."
   },
   {
    "baslik": "TCMB brüt rezervi 136,7 milyar dolara indi",
