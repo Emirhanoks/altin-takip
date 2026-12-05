@@ -1,5 +1,5 @@
 {
-  "zaman": "2026-12-05T00:51:38+00:00",
+  "zaman": "2026-12-05T03:48:49+00:00",
   "gram": 6257.77,
   "ons": 3820.1,
   "kur": 50.9511,
@@ -8,7 +8,7 @@
   "degisim": {
     "3s": 0.69,
     "24s": 1.79,
-    "7g": 4.31,
+    "7g": 4.32,
     "30g": -5.44,
     "1y": 7.94
   },
@@ -16,9 +16,9 @@
   "yil_ici_dip": 5579.58,
   "baglam": {
     "dolar_endeksi": {
-      "son": 104.945,
-      "gunluk_degisim_yuzde": -0.09,
-      "aylik_degisim_yuzde": 3.38
+      "son": 104.898,
+      "gunluk_degisim_yuzde": -0.14,
+      "aylik_degisim_yuzde": 3.34
     },
     "abd_10y_faiz": {
       "son": 5.022,
@@ -64,20 +64,20 @@
         "MACD pozitif"
       ],
       "rsi": 72.5,
-      "macd_hist": 20.746,
-      "ema20": 6150.42,
-      "ema50": 6101.87,
+      "macd_hist": 20.757,
+      "ema20": 6150.33,
+      "ema50": 6101.81,
       "seviyeler": {
         "destek": [
           6222.3,
           6093.89
         ],
         "direnc": [
-          6313.86,
-          6369.95
+          6313.93,
+          6370.09
         ],
         "direnc_projeksiyon": true,
-        "atr": 37.39
+        "atr": 37.44
       }
     },
     "orta": {
@@ -137,7 +137,7 @@
   },
   "karne": {
     "kisa": {
-      "toplam": 118,
+      "toplam": 119,
       "dogru": 51,
       "son_20_dogru": 6,
       "son_20_toplam": 20
