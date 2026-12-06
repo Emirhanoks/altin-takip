@@ -1,6 +1,6 @@
 {
- "olusturma": "2026-12-05T21:48:08+00:00",
- "ozet": "Piyasa hafta sonu kapalı; gram sistem verisinde yaklaşık 6.197 TL, cumartesi Kapalıçarşı satışı yaklaşık 6.208 TL. Cumartesi akşamı İran Devrim Muhafızları Hürmüz doğusunda beş tankerin yandığını öne sürdü (bağımsız doğrulama yok); pazartesi açılışında oynaklık riski yüksek. Fed, TCMB ve ABD enflasyonu öncesinde görüş değişmedi: yatay ama dalgalı seyir daha olası.",
+ "olusturma": "2026-12-06T00:48:36+00:00",
+ "ozet": "Piyasa hafta sonu kapalı; gram sistem verisinde yaklaşık 6.197 TL, cumartesi Kapalıçarşı satışı yaklaşık 6.208 TL. Hürmüz'de İran'ın öne sürdüğü tanker yangınları (bağımsız doğrulama yok) pazartesi açılışı için iki yönlü oynaklık riski yaratıyor. Fed, TCMB ve ABD enflasyonu öncesinde görüş değişmedi: yatay ama dalgalı seyir daha olası.",
  "vadeler": {
   "kisa": {
    "yon": "yatay",
@@ -30,16 +30,16 @@
   {
    "baslik": "İran Devrim Muhafızları: Hürmüz doğusunda beş tanker yandı",
    "etki": "notr",
-   "kaynak": "TokenPost",
-   "url": "https://www.tokenpost.com/news/regulation/69484",
+   "kaynak": "Arab News",
+   "url": "https://www.arabnews.pk/middle-east/irans-guards-say-five-tankers-catch-fire-in-hormuz-strait-3009065",
    "yorum": "İddia İran tarafına ait ve bağımsız doğrulanmadı. Tırmanma güvenli liman talebini artırabilir, petrol üzerinden faiz baskısı ise gramı sınırlayabilir."
   },
   {
-   "baslik": "Hürmüz yakınında ABD F-16'sı düştü, neden tartışmalı",
+   "baslik": "Kasım enflasyonu yıllık %30,08; TCMB'den indirim beklenmiyor",
    "etki": "notr",
-   "kaynak": "CBS News",
-   "url": "https://www.cbsnews.com/live-updates/iran-war-donald-trump-strait-of-hormuz-israel-strikes-doubles-down-demands/",
-   "yorum": "ABD'li yetkililer füze ile vurulduğuna inanıldığını söyledi, CENTCOM incelemede; İran ordusu dost ateşi iddiasında. İran, şartları karşılanmadan boğazın kapalı kalacağını söylüyor."
+   "kaynak": "İstanbul Ticaret Gazetesi",
+   "url": "https://istanbulticaretgazetesi.com/kasim-2026-enflasyon-rakamlari-aciklandi-merkez-bankasi-faiz-karari-ne-olacak-uzmanlar-mart-ayini-isaret-etti",
+   "yorum": "Aylık artış %1,11; çekirdek enflasyon beklentinin üzerinde. Faizin yüksek kalması beklentisi kur üzerinden gramda ani yükselişi sınırlayabilir."
   },
   {
    "baslik": "Altında spekülatif net uzun pozisyon azaldı",
@@ -104,9 +104,9 @@
    "kaynak": "https://beinsure.com/news/gold-price-forecast-fed-rate-hikes-threaten-recovery/"
   },
   {
-   "kim": "UBS",
-   "gorus": "Aralık 2027 için ons tahmini 5.000 dolar; 2027 başında baskı bekliyor.",
-   "kaynak": "https://beinsure.com/news/gold-price-forecast-fed-rate-hikes-threaten-recovery/"
+   "kim": "J.P. Morgan Global Research",
+   "gorus": "Ons için 2027 ilk çeyrek ortalaması yaklaşık 3.750 dolar, 2027 sonu yaklaşık 4.500 dolar.",
+   "kaynak": "https://discoveryalert.com/analysis/gold-price-outlook-2027-december-2026/"
   }
  ],
  "takvim": [
