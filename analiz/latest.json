@@ -1,6 +1,6 @@
 {
- "olusturma": "2026-12-06T15:47:58+00:00",
- "ozet": "Piyasa hafta sonu kapalı; gram yaklaşık 6.197 TL (Kapalıçarşı satışı ~6.208 TL), ons ~3.783 dolar. Son analizden bu yana yeni fiyat oluşmadı; gündem 9 Aralık Fed kararı (25 baz puan artış fiyatlanmış, asıl belirleyici dot plot ve oy bölünmesi), 10 Aralık ABD TÜFE ve TCMB. Görüş korunuyor: kısa vadede yatay-dalgalı seyir daha olası.",
+ "olusturma": "2026-12-06T18:47:56+00:00",
+ "ozet": "Piyasa hafta sonu kapalı; gram yaklaşık 6.197 TL (Kapalıçarşı satışı ~6.208 TL), ons ~3.783 dolar. Yeni fiyat oluşmadı; gündem 9 Aralık Fed kararı (25 baz puan artış fiyatlanmış, belirleyici olan 2027 faiz yolunu gösteren dot plot), 10 Aralık TCMB ve ABD TÜFE. Pazartesi açılışında Hürmüz kaynaklı boşluk riski var; görüş korunuyor: kısa vadede yatay-dalgalı seyir daha olası.",
  "vadeler": {
   "kisa": {
    "yon": "yatay",
@@ -63,11 +63,11 @@
    "yorum": "90 bin artış beklenirken istihdam 6 bin azaldı; tahvil faizleri ve dolar geriledi. Ons ve dolayısıyla gram için destekleyici."
   },
   {
-   "baslik": "ForInvest anketi: TCMB'den sabit faiz bekleniyor",
+   "baslik": "Fed haftası: dot plot ve TÜFE altının yönünü belirleyecek",
    "etki": "notr",
-   "kaynak": "Foreks",
-   "url": "https://www.foreks.com/haber/detay/6b0ecafd3e59075acef6c787/FRKS/tr/forinvest-haber-anketi-tcmb-nin-aralik-ayi-toplantisinda-politika-faizini-degistirmesi-beklenmiyor-01-12-26/",
-   "yorum": "17 katılımcının 16'sı faizin %36'da kalacağını öngörüyor. Beklenti gerçekleşirse kur ve gramın TL bacağında etki sınırlı olabilir."
+   "kaynak": "FXStreet (4 Aralık)",
+   "url": "https://www.fxstreet.com/analysis/gold-weekly-forecast-fed-policy-decision-us-cpi-to-dictate-direction-into-year-end-202612041433",
+   "yorum": "Piyasa 25 baz puan artışı tam fiyatlıyor; dot plot 2027'de üç artış gösterirse dolar güçlenip ons baskılanabilir, iki veya daha azı toparlanmayı destekler. Ons için 3.830 dolar direnç, 3.500 dolar destek."
   },
   {
    "baslik": "TCMB brüt rezervi 136,7 milyar dolara indi",
