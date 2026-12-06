@@ -1,5 +1,5 @@
 {
-  "zaman": "2026-12-06T03:48:44+00:00",
+  "zaman": "2026-12-06T06:48:57+00:00",
   "gram": 6197.48,
   "ons": 3783.3,
   "kur": 50.9511,
@@ -26,9 +26,9 @@
       "aylik_degisim_yuzde": 2.62
     },
     "gumus_ons": {
-      "son": 45.683,
-      "gunluk_degisim_yuzde": -0.53,
-      "aylik_degisim_yuzde": -12.35
+      "son": 46.123,
+      "gunluk_degisim_yuzde": 0.43,
+      "aylik_degisim_yuzde": -11.51
     },
     "brent": {
       "son": 91.63,
@@ -64,9 +64,9 @@
         "MACD pozitif"
       ],
       "rsi": 60.8,
-      "macd_hist": 16.899,
-      "ema20": 6144.68,
-      "ema50": 6099.51,
+      "macd_hist": 16.91,
+      "ema20": 6144.58,
+      "ema50": 6099.44,
       "seviyeler": {
         "destek": [
           6093.89,
@@ -76,7 +76,7 @@
           6222.3
         ],
         "direnc_projeksiyon": false,
-        "atr": 39.99
+        "atr": 40.04
       }
     },
     "orta": {
@@ -136,7 +136,7 @@
   },
   "karne": {
     "kisa": {
-      "toplam": 127,
+      "toplam": 128,
       "dogru": 52,
       "son_20_dogru": 7,
       "son_20_toplam": 20
