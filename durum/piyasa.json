@@ -1,5 +1,5 @@
 {
-  "zaman": "2026-12-06T18:48:24+00:00",
+  "zaman": "2026-12-06T21:48:21+00:00",
   "gram": 6197.48,
   "ons": 3783.3,
   "kur": 50.9511,
@@ -47,8 +47,8 @@
     }
   },
   "kapalicarsi": {
-    "alis": 6207.42,
-    "satis": 6208.45,
+    "alis": 6216.25,
+    "satis": 6217.73,
     "kaynak": "finans.truncgil.com"
   },
   "teknik": {
@@ -136,8 +136,8 @@
   },
   "karne": {
     "kisa": {
-      "toplam": 132,
-      "dogru": 54,
+      "toplam": 133,
+      "dogru": 55,
       "son_20_dogru": 8,
       "son_20_toplam": 20
     },
