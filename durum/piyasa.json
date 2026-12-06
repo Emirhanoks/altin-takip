@@ -1,5 +1,5 @@
 {
-  "zaman": "2026-12-05T21:48:38+00:00",
+  "zaman": "2026-12-06T00:49:05+00:00",
   "gram": 6197.48,
   "ons": 3783.3,
   "kur": 50.9511,
@@ -9,7 +9,7 @@
     "3s": -0.28,
     "24s": 0.81,
     "7g": 3.31,
-    "30g": -6.35,
+    "30g": -5.68,
     "1y": 6.9
   },
   "yil_ici_zirve": 7795.97,
@@ -136,16 +136,16 @@
   },
   "karne": {
     "kisa": {
-      "toplam": 125,
+      "toplam": 126,
       "dogru": 52,
       "son_20_dogru": 7,
       "son_20_toplam": 20
     },
     "orta": {
-      "toplam": 5,
+      "toplam": 6,
       "dogru": 2,
       "son_20_dogru": 2,
-      "son_20_toplam": 5
+      "son_20_toplam": 6
     },
     "uzun": {
       "toplam": 0,
