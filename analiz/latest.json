@@ -1,11 +1,11 @@
 {
- "olusturma": "2026-12-06T00:48:36+00:00",
- "ozet": "Piyasa hafta sonu kapalı; gram sistem verisinde yaklaşık 6.197 TL, cumartesi Kapalıçarşı satışı yaklaşık 6.208 TL. Hürmüz'de İran'ın öne sürdüğü tanker yangınları (bağımsız doğrulama yok) pazartesi açılışı için iki yönlü oynaklık riski yaratıyor. Fed, TCMB ve ABD enflasyonu öncesinde görüş değişmedi: yatay ama dalgalı seyir daha olası.",
+ "olusturma": "2026-12-06T03:47:59+00:00",
+ "ozet": "Piyasa hafta sonu kapalı; gram yaklaşık 6.197 TL (Kapalıçarşı satışı ~6.208 TL), son 7 günde %3,3 yukarıda ama 30 günde %5,7 aşağıda. Yeni gelişme yok: pazartesi açılışı Körfez haberlerine, ardından 9 Aralık Fed ve 10 Aralık TCMB/ABD TÜFE'ye bağlı. Yatay-dalgalı seyir daha olası.",
  "vadeler": {
   "kisa": {
    "yon": "yatay",
    "guven": 35,
-   "yorum": "Görüş ve seviyeler değişmedi: teknik tablo yukarı (puan 100, RSI 60,8) ama fiyat 6.222 TL direncinin hemen altında ve yoğun veri haftası geliyor. Körfez gerilimi açılışta iki yönlü fiyat boşluğu yaratabilir; son 20 kısa vade tahmininin yalnızca 6'sı tuttuğu için güven düşük.",
+   "yorum": "Görüş değişmedi: teknik tablo yukarı (puan 100, RSI 60,8) ama fiyat 6.222 TL direncinin hemen altında ve veri haftası geliyor. Son 20 kısa vade tahmininin yalnızca 7'si tuttuğu için güven düşük.",
    "hedef": "6.095-6.270 TL bandı",
    "iptal": "6.055 TL altında kalıcı kapanış (aşağı) veya 6.270 TL üzerinde kalıcı kapanış (yukarı)"
   },
@@ -27,6 +27,13 @@
  "ana_senaryo": "Pazartesi Körfez haberleriyle dalgalı bir açılışın ardından gram Fed kararına kadar 6.095-6.270 TL arasında kalır; asıl belirleyici sonraki faiz adımlarına dair ton olur. Sert ton gelirse 6.095-6.055 TL desteği, ardından 5.940 TL denenebilir.",
  "alternatif_senaryo": "Fed zayıf istihdamı öne çıkarıp temkinli konuşursa ve ABD enflasyonu sürpriz yapmazsa gram 6.270 TL'yi aşıp 6.375 ve 6.535 TL dirençlerine yönelebilir.",
  "haberler": [
+  {
+   "baslik": "UBS 2027 sonu için ons 5.000 dolar, Goldman 4.650 dolar öngörüyor",
+   "etki": "pozitif",
+   "kaynak": "investingLive (25 Kasım)",
+   "url": "https://investinglive.com/commodities/ubs-sees-gold-at-5-000-by-end-2027-well-above-goldman-s-4-650-call/",
+   "yorum": "Kurumlar uzun vadede merkez bankası alımlarıyla toparlanma bekliyor; kısa vadede Fed'in faiz artırım beklentisi baskı yaratıyor."
+  },
   {
    "baslik": "İran Devrim Muhafızları: Hürmüz doğusunda beş tanker yandı",
    "etki": "notr",
@@ -68,13 +75,6 @@
    "kaynak": "Emlak Manşet (TCMB verisi)",
    "url": "https://www.emlakmanset.com/tcmb-rezervleri-1367-milyar-dolara-indi-yabanci-tahvil-satti.html",
    "yorum": "27 Kasım haftasında rezerv 5,3 milyar dolar geriledi; düşüşün çoğu altın rezervinden. Yabancıların tahvil ve hisse satışıyla birlikte kur riskini artırarak gramı TL tarafından destekleyebilir."
-  },
-  {
-   "baslik": "Ekimde TCMB net altın satıcısı; küresel alımlar sürdü",
-   "etki": "pozitif",
-   "kaynak": "World Gold Council",
-   "url": "https://www.gold.org/goldhub/gold-focus/2026/12/central-bank-gold-buying-marches-october",
-   "yorum": "Merkez bankalarının süren alımları uzun vadede destek. TCMB ekimde 2 ton, yıl başından beri 83 ton net sattı."
   }
  ],
  "trader_gorusleri": [
