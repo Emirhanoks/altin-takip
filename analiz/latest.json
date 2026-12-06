@@ -1,11 +1,11 @@
 {
- "olusturma": "2026-12-06T12:47:57+00:00",
- "ozet": "Piyasa hafta sonu kapalı; gram yaklaşık 6.197 TL (Kapalıçarşı satışı ~6.208 TL). Son 3 saatte yeni, doğrulanmış bir gelişme çıkmadı; görüş korunuyor. Pazartesi açılışı Körfez haberlerine, ardından 9 Aralık Fed ve 10 Aralık TCMB/ABD TÜFE'ye bağlı; yatay-dalgalı seyir daha olası.",
+ "olusturma": "2026-12-06T15:47:58+00:00",
+ "ozet": "Piyasa hafta sonu kapalı; gram yaklaşık 6.197 TL (Kapalıçarşı satışı ~6.208 TL), ons ~3.783 dolar. Son analizden bu yana yeni fiyat oluşmadı; gündem 9 Aralık Fed kararı (25 baz puan artış fiyatlanmış, asıl belirleyici dot plot ve oy bölünmesi), 10 Aralık ABD TÜFE ve TCMB. Görüş korunuyor: kısa vadede yatay-dalgalı seyir daha olası.",
  "vadeler": {
   "kisa": {
    "yon": "yatay",
    "guven": 35,
-   "yorum": "Görüş değişmedi: teknik tablo yukarı (puan 100, RSI 60,8) ama fiyat 6.222 TL direncinin hemen altında ve veri haftası geliyor. Son 20 kısa vade tahmininin yalnızca 7'si tuttuğu için güven düşük.",
+   "yorum": "Görüş değişmedi: teknik tablo yukarı (puan 100, RSI 60,8) ama fiyat 6.222 TL direncinin hemen altında ve Fed/TÜFE haftası geliyor. Son 20 kısa vade tahmininin yalnızca 7'si tuttuğu için güven düşük.",
    "hedef": "6.095-6.270 TL bandı",
    "iptal": "6.055 TL altında kalıcı kapanış (aşağı) veya 6.270 TL üzerinde kalıcı kapanış (yukarı)"
   },
@@ -112,12 +112,12 @@
  "takvim": [
   {
    "zaman": "Çar 9 Ara 22:00",
-   "olay": "Fed faiz kararı ve yeni projeksiyonlar (25 baz puan artış bekleniyor)",
+   "olay": "Fed faiz kararı ve projeksiyonlar (25 baz puan artış bekleniyor, 50 baz puan ihtimali ~%10)",
    "onem": "yuksek"
   },
   {
    "zaman": "Çar 9 Ara 22:30",
-   "olay": "Fed Başkanı Warsh'ın basın toplantısı",
+   "olay": "Fed Başkanı Warsh basın toplantısı",
    "onem": "yuksek"
   },
   {
@@ -127,7 +127,7 @@
   },
   {
    "zaman": "Per 10 Ara 16:30",
-   "olay": "ABD Kasım TÜFE ve haftalık işsizlik başvuruları",
+   "olay": "ABD Kasım TÜFE (çekirdek beklentisi aylık %0,2)",
    "onem": "yuksek"
   }
  ],
