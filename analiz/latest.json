@@ -1,6 +1,6 @@
 {
- "olusturma": "2026-12-06T06:48:30+00:00",
- "ozet": "Piyasa hafta sonu kapalı; gram yaklaşık 6.197 TL (Kapalıçarşı satışı ~6.208 TL). Son 3 saatte yeni bir gelişme bulunmadı: pazartesi açılışı Körfez haberlerine, ardından 9 Aralık Fed ve 10 Aralık TCMB/ABD TÜFE'ye bağlı. Yatay-dalgalı seyir daha olası.",
+ "olusturma": "2026-12-06T09:47:54+00:00",
+ "ozet": "Piyasa hafta sonu kapalı; gram yaklaşık 6.197 TL (Kapalıçarşı satışı ~6.208 TL). Son 3 saatte yeni bir gelişme bulunmadı: pazartesi açılışı Hürmüz/Körfez haberlerine, ardından 9 Aralık Fed ve 10 Aralık TCMB/ABD TÜFE'ye bağlı. Yatay-dalgalı seyir daha olası.",
  "vadeler": {
   "kisa": {
    "yon": "yatay",
@@ -35,11 +35,11 @@
    "yorum": "Kurumlar uzun vadede merkez bankası alımlarıyla toparlanma bekliyor; kısa vadede Fed'in faiz artırım beklentisi baskı yaratıyor."
   },
   {
-   "baslik": "İran Devrim Muhafızları: Hürmüz doğusunda beş tanker yandı",
+   "baslik": "Hürmüz Boğazı'nda saldırılar yoğunlaşıyor",
    "etki": "notr",
-   "kaynak": "Arab News",
-   "url": "https://www.arabnews.pk/middle-east/irans-guards-say-five-tankers-catch-fire-in-hormuz-strait-3009065",
-   "yorum": "İddia İran tarafına ait ve bağımsız doğrulanmadı. Tırmanma güvenli liman talebini artırabilir, petrol üzerinden faiz baskısı ise gramı sınırlayabilir."
+   "kaynak": "Al Jazeera (4 Aralık)",
+   "url": "https://www.aljazeera.com/news/2026/12/4/why-are-attacks-intensifying-in-the-strait-of-hormuz-and-whats-next",
+   "yorum": "Tırmanma güvenli liman talebini artırabilir; petrol üzerinden faiz baskısı ise gramı sınırlayabilir. Pazartesi açılışında fiyat boşluğu riski var."
   },
   {
    "baslik": "Kasım enflasyonu yıllık %30,08; TCMB'den indirim beklenmiyor",
