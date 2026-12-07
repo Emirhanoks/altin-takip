@@ -1,45 +1,45 @@
 {
- "olusturma": "2026-12-07T00:49:19+00:00",
- "ozet": "Yeni haftada ons altın yaklaşık 3.797 dolardan, cuma kapanışının hafif üzerinde açıldı; belirgin bir fiyat boşluğu görülmedi ve gramın hesaplanan karşılığı 6.220 TL civarında. Piyasa 9 Aralık Fed kararı ile 10 Aralık TCMB ve ABD enflasyonunu bekliyor. Kısa vadede yatay-dalgalı görüş korunuyor.",
+ "olusturma": "2026-12-07T03:48:57+00:00",
+ "ozet": "Ons altın geçen haftaki yaklaşık %3,7'lik yükselişin ardından Fed kararı öncesi geriledi (Asya'da yaklaşık 3.760 dolar, -%0,8). Spotla hesaplanan gram 6.165 TL, grafiklerdeki vadeli bazlı karşılığı yaklaşık 6.205 TL; yani gece görülen 6.290 TL'den geri çekilme var. Kısa vadede yatay-dalgalı görüş korunuyor.",
  "vadeler": {
   "kisa": {
    "yon": "yatay",
    "guven": 35,
-   "yorum": "Görüş değişmedi: teknik tablo yukarı ama fiyat 6.222 TL direncinin tam sınırında ve Fed/TÜFE öncesi kalıcı kırılım teyit edilmedi. Son 20 kısa vade tahmininin yalnızca 8'i tuttuğu için güven düşük.",
-   "hedef": "6.095-6.270 TL bandı",
-   "iptal": "6.055 TL altında kalıcı kapanış (aşağı) veya 6.270 TL üzerinde kalıcı kapanış (yukarı)"
+   "yorum": "Görüş değişmedi: gece 6.222 TL üzerine çıkış kalıcı görünmüyor, Fed, TCMB ve ABD enflasyonu öncesi yön net değil. Teknik tablo yukarı olsa da RSI 70'e yakın; son 20 kısa vade tahmininin yalnızca 6'sı tuttuğu için güven düşük.",
+   "hedef": "6.095-6.290 TL bandı",
+   "iptal": "6.095 TL altında kalıcı kapanış (aşağı) veya 6.355 TL üzerinde kalıcı kapanış (yukarı)"
   },
   "orta": {
    "yon": "asagi",
-   "guven": 47,
-   "yorum": "Fiyat hâlâ orta vadeli ortalamaların (yaklaşık 6.325 ve 6.373 TL) altında; ABD faizi yüksek, dolar güçlü ve Fed artırımı bekleniyor. Zayıf istihdam verisi ve TCMB rezervlerindeki gerileme (kur riski) nedeniyle güven sınırlı.",
+   "guven": 45,
+   "yorum": "Fiyat hâlâ orta vadeli ortalamaların (yaklaşık 6.325 ve 6.372 TL) altında; ABD faizi yüksek, dolar güçlü ve Fed artırımı bekleniyor. Zayıf istihdam verisi, kur riski ve bu vadedeki zayıf tahmin karnesi güveni sınırlıyor.",
    "hedef": "5.940 TL; kırılırsa yıl içi dip ~5.580 TL",
    "iptal": "6.375 TL üzerinde kalıcı kapanış veya Fed'in sıkılaşma beklentisini belirgin geri çekmesi"
   },
   "uzun": {
    "yon": "yatay",
    "guven": 40,
-   "yorum": "Teknik görünüm zayıf, buna karşılık merkez bankası alımları sürüyor ve büyük bankalar 2027 sonu için daha yüksek ons öngörüyor. Goldman'ın hedeflerini aşağı çekmesi ve faiz belirsizliği yönü bulanıklaştırıyor.",
+   "yorum": "Teknik görünüm karışık; büyük bankalar 2027 sonu için daha yüksek ons öngörüyor ancak hedefler birbirinden uzak (4.500-5.000 dolar) ve faiz yolu belirsiz.",
    "hedef": "Geniş bant: yaklaşık 5.580-7.355 TL",
    "iptal": "5.580 TL altında kalıcı kırılma (aşağı) veya 7.355 TL üzeri (yukarı)"
   }
  },
- "ana_senaryo": "Gram Fed kararına kadar 6.095-6.270 TL arasında dalgalanır; asıl belirleyici sonraki faiz adımlarına dair ton olur. Sert ton gelirse 6.095-6.055 TL desteği, ardından 5.940 TL denenebilir.",
- "alternatif_senaryo": "Fed zayıf istihdamı öne çıkarıp temkinli konuşursa ve ABD enflasyonu sürpriz yapmazsa gram 6.270 TL'yi aşıp 6.375 ve 6.535 TL dirençlerine yönelebilir.",
+ "ana_senaryo": "Gram Fed kararına kadar 6.095-6.290 TL arasında dalgalanır; belirleyici olan artıştan çok 2027 faiz projeksiyonları ve Warsh'ın tonu olur. Sert ton gelirse 6.095 TL, ardından 5.940 TL denenebilir.",
+ "alternatif_senaryo": "Fed zayıf istihdamı öne çıkarıp temkinli konuşur ve ABD enflasyonu sürpriz yapmazsa gram 6.355 TL'yi aşıp 6.420 ve 6.535 TL dirençlerine yönelebilir.",
  "haberler": [
   {
-   "baslik": "Ons haftaya 3.797 dolardan yatay açıldı",
-   "etki": "notr",
-   "kaynak": "TokenPost (7 Aralık)",
-   "url": "https://www.tokenpost.com/news/investing/70017",
-   "yorum": "Açılışta yalnızca 3 dolarlık artış var; hafta sonu riski şimdilik sert fiyatlanmadı. Gram 6.222 TL direncine dayanmış durumda."
+   "baslik": "Ons iki haftayı aşkın zirveden geri çekildi",
+   "etki": "negatif",
+   "kaynak": "Business Recorder (7 Aralık)",
+   "url": "https://www.brecorder.com/news/40452400/gold-retreats-from-over-two-week-high-fed-decision-in-focus",
+   "yorum": "Spot ons TSİ 04:50 itibarıyla %0,8 düşüşle 3.759,57 dolar; piyasa 25 baz puanlık Fed artışına %95 ihtimal veriyor. Kur yaklaşık 51 TL'de sakin olduğundan gram da geriliyor."
   },
   {
-   "baslik": "Fed haftası: dot plot ve TÜFE altının yönünü belirleyecek",
+   "baslik": "2027 için faiz artışı beklentisi biraz yumuşadı",
    "etki": "notr",
-   "kaynak": "FXStreet (4 Aralık)",
-   "url": "https://www.fxstreet.com/analysis/gold-weekly-forecast-fed-policy-decision-us-cpi-to-dictate-direction-into-year-end-202612041433",
-   "yorum": "Piyasa 25 baz puan artışı tam fiyatlıyor; dot plot 2027'de üç artış gösterirse dolar güçlenip ons baskılanabilir, iki veya daha azı toparlanmayı destekler. Ons için 3.830 dolar direnç, 3.500 dolar destek."
+   "kaynak": "Goodreturns (7 Aralık)",
+   "url": "https://www.goodreturns.in/news/gold-silver-rate-today-live-7-december-2026-fed-policy-silver-price-mcx-gold-24k-22k-18k-gold-rate-1551867.html",
+   "yorum": "Zayıf istihdam sonrası beklenti 2027'de üç yerine iki artışa indi; Brent ise %1'den fazla yükselip 93 dolara yaklaştı. Biri altını destekliyor, petrol kaynaklı enflasyon riski ise sınırlıyor."
   },
   {
    "baslik": "ABD istihdamı beklenmedik şekilde geriledi",
@@ -56,18 +56,11 @@
    "yorum": "Endeks cuma 104,86 ile günü hafif ekside, haftayı yaklaşık %1 artıda bitirdi. Güçlü dolar ons tarafında yükselişi sınırlıyor."
   },
   {
-   "baslik": "Hürmüz Boğazı'nda saldırılar yoğunlaşıyor",
+   "baslik": "TCMB'nin perşembe günü faizi %36'da tutması bekleniyor",
    "etki": "notr",
-   "kaynak": "Al Jazeera (4 Aralık)",
-   "url": "https://www.aljazeera.com/news/2026/12/4/why-are-attacks-intensifying-in-the-strait-of-hormuz-and-whats-next",
-   "yorum": "Tırmanma güvenli liman talebini artırabilir; petrol üzerinden faiz baskısı ise gramı sınırlayabilir. Yeni hafta açılışında altında sert bir tepki görülmedi."
-  },
-  {
-   "baslik": "Kasım enflasyonu yıllık %30,08; TCMB'den indirim beklenmiyor",
-   "etki": "notr",
-   "kaynak": "İstanbul Ticaret Gazetesi",
-   "url": "https://istanbulticaretgazetesi.com/kasim-2026-enflasyon-rakamlari-aciklandi-merkez-bankasi-faiz-karari-ne-olacak-uzmanlar-mart-ayini-isaret-etti",
-   "yorum": "Aylık artış %1,11; çekirdek enflasyon beklentinin üzerinde. Faizin yüksek kalması beklentisi kur üzerinden gramda ani yükselişi sınırlayabilir."
+   "kaynak": "Endeks24",
+   "url": "https://www.endeks24.com/tcmb-nin-politika-faizi-enflasyonun-5-92-puan-uzerinde-karar-persembe",
+   "yorum": "Ankette 20 ekonomistten 19'u sabit faiz, biri 100 baz puan indirim bekliyor. Beklentiye uygun karar kurda, dolayısıyla gramda sınırlı etki yapar."
   },
   {
    "baslik": "TCMB brüt rezervi 136,7 milyar dolara indi",
@@ -75,6 +68,13 @@
    "kaynak": "Emlak Manşet (TCMB verisi)",
    "url": "https://www.emlakmanset.com/tcmb-rezervleri-1367-milyar-dolara-indi-yabanci-tahvil-satti.html",
    "yorum": "27 Kasım haftasında rezerv 5,3 milyar dolar geriledi; düşüşün çoğu altın rezervinden. Yabancıların tahvil ve hisse satışıyla birlikte kur riskini artırarak gramı TL tarafından destekleyebilir."
+  },
+  {
+   "baslik": "Hürmüz Boğazı'nda saldırılar yoğunlaşıyor",
+   "etki": "notr",
+   "kaynak": "Al Jazeera (4 Aralık)",
+   "url": "https://www.aljazeera.com/news/2026/12/4/why-are-attacks-intensifying-in-the-strait-of-hormuz-and-whats-next",
+   "yorum": "Tırmanma güvenli liman talebini artırabilir; petrol üzerinden faiz baskısı ise gramı sınırlayabilir. Yeni hafta açılışında altında sert bir tepki görülmedi."
   }
  ],
  "trader_gorusleri": [
@@ -94,6 +94,11 @@
    "kaynak": "https://www.kitco.com/news/article/2026-12-04/golds-recovery-faces-critical-test-fed-and-inflation-take-center-stage"
   },
   {
+   "kim": "OCBC",
+   "gorus": "Güçlü dolar ve yüksek reel faiz baskı yaratıyor, toparlanma inişli çıkışlı olabilir; destek 3.400-3.500 dolar, ardından 3.250 dolar. 2027 sonu hedefi 4.500 dolar.",
+   "kaynak": "https://www.tmgm.com/en/analysis/market-news/article/gold-falls-to-near-3-750-as-traders-reassess-fed-rate-outlook-202612070157"
+  },
+  {
    "kim": "UBS",
    "gorus": "2027 sonu için ons 5.000 dolar öngörüyor (25 Kasım tarihli haber).",
    "kaynak": "https://investinglive.com/commodities/ubs-sees-gold-at-5-000-by-end-2027-well-above-goldman-s-4-650-call/"
@@ -102,17 +107,12 @@
    "kim": "Goldman Sachs",
    "gorus": "Aralık 2026 tahminini 4.150 dolara, 2027 sonu hedefini 4.650 dolara indirdi (1 Aralık tarihli derleme).",
    "kaynak": "https://beinsure.com/news/gold-price-forecast-fed-rate-hikes-threaten-recovery/"
-  },
-  {
-   "kim": "Kitco haftalık anketi (4 Aralık)",
-   "gorus": "11 uzmandan 5'i yükseliş, 2'si düşüş, 4'ü yatay bekliyor; bireysel yatırımcıların yaklaşık %52'si yükseliş öngörüyor.",
-   "kaynak": "https://www.hamlegazetesi.com.tr/altin-bu-hafta-yukselir-mi-duser-mi-gozler-iki-kritik-gunde"
   }
  ],
  "takvim": [
   {
    "zaman": "Çar 9 Ara 22:00",
-   "olay": "Fed faiz kararı ve projeksiyonlar (25 baz puan artış bekleniyor, 50 baz puan ihtimali ~%10)",
+   "olay": "Fed faiz kararı ve projeksiyonlar (25 baz puan artış bekleniyor)",
    "onem": "yuksek"
   },
   {
@@ -122,19 +122,24 @@
   },
   {
    "zaman": "Per 10 Ara 14:00",
-   "olay": "TCMB faiz kararı",
+   "olay": "TCMB faiz kararı (beklenti %36'da sabit)",
    "onem": "yuksek"
   },
   {
    "zaman": "Per 10 Ara 16:30",
-   "olay": "ABD Kasım TÜFE (çekirdek beklentisi aylık %0,2)",
+   "olay": "ABD Kasım TÜFE",
    "onem": "yuksek"
+  },
+  {
+   "zaman": "Cum 11 Ara 10:00",
+   "olay": "Türkiye cari işlemler dengesi ve TCMB Piyasa Katılımcıları Anketi",
+   "onem": "orta"
   }
  ],
  "riskler": [
   "Fed'in 9 Aralık'ta beklenenden sert veya yumuşak ton kullanması",
-  "Hürmüz'de tanker olayları ve ABD-İran çatışmasının büyümesi ya da sürpriz diplomatik adım nedeniyle ani fiyat hareketi",
+  "Hürmüz'de çatışmanın büyümesi ya da sürpriz diplomatik adımla petrol ve altında ani hareket",
   "TCMB rezervlerindeki erimenin ve yabancı satışlarının kurda ani hareket doğurması",
-  "Doların yeniden güçlenmesi ve altın fonlarından çıkışların hızlanması"
+  "Grafiklerdeki fiyat vadeli ons üzerinden hesaplandığından spot ve Kapalıçarşı fiyatından sapabilir"
  ]
 }
