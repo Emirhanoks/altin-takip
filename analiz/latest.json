@@ -1,18 +1,18 @@
 {
- "olusturma": "2026-12-07T09:48:37+00:00",
- "ozet": "Ons altın, güçlü kalan dolar ve çarşamba günkü Fed kararı öncesi satışlarla sabah 3.754-3.768 dolar civarındaydı (cuma zirvesi 3.790); dolar/TL 51,02 ile sakin. Spot gram TSİ 10:00 sularında yaklaşık 6.160-6.180 TL, grafiklerdeki vadeli bazlı fiyat ise son veride 6.220 TL; Fed, TCMB ve ABD enflasyonu öncesi yatay-dalgalı görüş korunuyor.",
+ "olusturma": "2026-12-07T12:51:36+00:00",
+ "ozet": "Ons altın, güçlü dolar ve çarşamba günkü Fed kararı öncesi, Asya seansındaki 3.823 dolardan 3.750-3.770 dolara geriledi. Spot gram TSİ 12:45'te yaklaşık 6.206 TL idi (grafiklerdeki vadeli bazlı fiyat TSİ 12:00 verisinde 6.248 TL); Fed, TCMB ve ABD enflasyonu öncesi yatay-dalgalı görüş korunuyor.",
  "vadeler": {
   "kisa": {
    "yon": "yatay",
    "guven": 35,
-   "yorum": "Görüş değişmedi: teknik tablo yukarı (RSI 58) olsa da güçlü dolar ve Fed öncesi bekleyiş yönü belirsiz bırakıyor. Son 20 kısa vade tahmininin yalnızca 6'sı tuttuğu için güven düşük.",
-   "hedef": "6.095-6.290 TL bandı",
+   "yorum": "Görüş değişmedi: teknik tablo yukarı (RSI 60) olsa da güçlü dolar ve Fed öncesi bekleyiş yönü belirsiz bırakıyor. Son 20 kısa vade tahmininin yalnızca 6'sı tuttuğu için güven düşük.",
+   "hedef": "6.095-6.310 TL bandı",
    "iptal": "6.095 TL altında kalıcı kapanış (aşağı) veya 6.355 TL üzerinde kalıcı kapanış (yukarı)"
   },
   "orta": {
    "yon": "asagi",
    "guven": 45,
-   "yorum": "Fiyat orta vadeli ortalamaların (yaklaşık 6.320 ve 6.370 TL) altında; ABD faizi yüksek, dolar güçlü ve Fed'den artış bekleniyor. Zayıf istihdam, kur riski ve bu vadedeki zayıf tahmin karnesi güveni sınırlıyor.",
+   "yorum": "Fiyat orta vadeli ortalamaların (yaklaşık 6.320 ve 6.370 TL) altında; ABD 10 yıllık faizi %5 civarında, dolar güçlü ve Fed'den artış bekleniyor. Zayıf istihdam, kur riski ve bu vadedeki zayıf tahmin karnesi güveni sınırlıyor.",
    "hedef": "5.940 TL; kırılırsa yıl içi dip ~5.580 TL",
    "iptal": "6.375 TL üzerinde kalıcı kapanış veya Fed'in sıkılaşma beklentisini belirgin geri çekmesi"
   },
@@ -24,15 +24,15 @@
    "iptal": "5.580 TL altında kalıcı kırılma (aşağı) veya 7.355 TL üzeri (yukarı)"
   }
  },
- "ana_senaryo": "Gram Fed kararına kadar 6.095-6.290 TL arasında dalgalanır; 25 baz puanlık artış büyük ölçüde fiyatlandığı için belirleyici olan 2027 faiz sinyali ve Warsh'ın tonu olur. Sert ton gelirse 6.095 TL, ardından 5.940 TL denenebilir.",
+ "ana_senaryo": "Gram Fed kararına kadar 6.095-6.310 TL arasında dalgalanır; 25 baz puanlık artış büyük ölçüde fiyatlandığı için belirleyici olan 2027 faiz sinyali ve Warsh'ın tonu olur. Sert ton gelirse 6.095 TL, ardından 5.940 TL denenebilir.",
  "alternatif_senaryo": "Fed zayıf istihdamı öne çıkarıp temkinli konuşur ve ABD enflasyonu sürpriz yapmazsa gram 6.355 TL'yi aşıp 6.420 ve 6.535 TL dirençlerine yönelebilir.",
  "haberler": [
   {
-   "baslik": "Altın Fed haftasına kayıpla başladı",
+   "baslik": "Ons iki haftalık zirveden geri çekildi",
    "etki": "negatif",
-   "kaynak": "Doviz.com (7 Aralık)",
-   "url": "https://haber.doviz.com/altin-ve-degerli-metal-haberleri/altin-fed-haftasina-kayipla-basladi/963870",
-   "yorum": "TSİ 08:45'te ons 3.754 dolar, gram 6.159 TL idi. Piyasa 25 baz puanlık artışa %95, 50 baz puana %5 ihtimal veriyor; artış büyük ölçüde fiyatlanmış durumda."
+   "kaynak": "Trading Economics (7 Aralık)",
+   "url": "https://tradingeconomics.com/commodity/gold",
+   "yorum": "Ons yaklaşık %1 düşüşle 3.757 dolar civarında; Fed'den 25 baz puan artış bekleniyor. Zayıf istihdam 2027 için sıkılaşma beklentisini azalttı; bu, düşüşü sınırlayabilir."
   },
   {
    "baslik": "ABD istihdamı beklenmedik şekilde geriledi",
@@ -56,18 +56,18 @@
    "yorum": "CFTC verisinde (1 Aralık haftası) metallerde satış sürdü. İlgi zayıf; öte yandan düşük pozisyon, olumlu sürprizde alım alanı bırakır."
   },
   {
-   "baslik": "Hürmüz'de gerilim sürüyor, petrol yüksek",
+   "baslik": "Orta Doğu gerilimi petrolü ve enflasyon kaygısını canlı tutuyor",
    "etki": "notr",
-   "kaynak": "En Son Dakika (7 Aralık)",
-   "url": "https://www.ensondakika.com.tr/dolar-tl-51-02-seviyesinde-islem-goruyor-7-aralik-2026/756725/",
-   "yorum": "Enerji tesislerine saldırılar ve tanker olayıyla Brent 93 dolara çıktı; dolar/TL 51,02. Güvenli liman talebi ile enflasyon-faiz baskısı birbirini dengeleyebilir."
+   "kaynak": "Saxo Bank (7 Aralık)",
+   "url": "https://www.home.saxo/en-mena/content/articles/macro/market-quick-take--markets-begin-week-on-the-defensive--7-december-2026-07122026",
+   "yorum": "Brent 93 dolar civarında. Güvenli liman talebi ile yüksek enerjinin doğurduğu faiz baskısı birbirini dengeleyebilir."
   },
   {
-   "baslik": "TCMB'nin perşembe günü faizi %36'da tutması bekleniyor",
+   "baslik": "TCMB'den perşembe günü faizi %36'da tutması bekleniyor",
    "etki": "notr",
-   "kaynak": "Endeks24",
-   "url": "https://www.endeks24.com/tcmb-nin-politika-faizi-enflasyonun-5-92-puan-uzerinde-karar-persembe",
-   "yorum": "Ankette 20 ekonomistten 19'u sabit faiz, biri 100 baz puan indirim bekliyor. Beklentiye uygun karar kurda, dolayısıyla gramda sınırlı etki yapar."
+   "kaynak": "İstanbul Ticaret Gazetesi",
+   "url": "https://istanbulticaretgazetesi.com/merkez-bankasi-faiz-karari-ne-zaman-goldman-sachs-aralik-2026-faiz-tahminini-acikladi-iste-faiz-beklentisi",
+   "yorum": "Goldman Sachs da sabit faiz bekliyor; fiili fonlama faizi %39 civarında. Beklentiye uygun kararın kur ve gram üzerinde etkisi sınırlı olur."
   },
   {
    "baslik": "TCMB toplam rezervi 2,5 yılın en düşüğünde",
@@ -94,9 +94,9 @@
    "kaynak": "https://www.mitrade.com/insights/commodity-analysis/gold/gold-nears-3800-weak-jobs-fed-test"
   },
   {
-   "kim": "OCBC",
-   "gorus": "Düşen reel faiz ve zayıf dolar gibi destekler henüz yok; 2027 sonu ons hedefi 4.500 dolar.",
-   "kaynak": "https://finscans.com/news/2026/12/07/gold-slips-to-3755-as-markets-price-in-25-bps-fed-hike-for"
+   "kim": "Hebe Chen (Vantage Global Prime)",
+   "gorus": "Yeni artış büyük ölçüde fiyatlandı; altındaki toparlanmanın kalıcılığını Fed'in 2027'de ne kadar daha sıkılaşacağı belirleyecek.",
+   "kaynak": "https://www.forbes.com.tr/para-yatirim/7-aralik-2026-altin-fiyatlari-guclu-dolar-ve-fed-beklentisiyle-geriledi"
   },
   {
    "kim": "UBS",
@@ -110,6 +110,11 @@
   }
  ],
  "takvim": [
+  {
+   "zaman": "Pzt 7 Ara 19:00",
+   "olay": "New York Fed enflasyon beklentileri anketi",
+   "onem": "orta"
+  },
   {
    "zaman": "Çar 9 Ara 22:00",
    "olay": "Fed faiz kararı ve projeksiyonlar (25 baz puan artış bekleniyor)",
