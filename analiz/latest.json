@@ -1,12 +1,12 @@
 {
- "olusturma": "2026-12-07T15:51:17+00:00",
- "ozet": "Ons altın, güçlü dolar ve çarşamba günkü Fed kararı öncesi iki haftalık zirvesi 3.823 dolardan 3.760-3.780 dolara çekildi. Spot gram TSİ 16:45 civarında yaklaşık 6.197 TL, dolar/TL 51,00 idi; Fed, TCMB ve ABD enflasyonu öncesi yatay-dalgalı görüş korunuyor.",
+ "olusturma": "2026-12-07T18:50:16+00:00",
+ "ozet": "Ons altın, güçlü dolar ve çarşamba günkü Fed kararı öncesi sabah gördüğü iki haftalık zirve 3.823 dolardan 3.760 dolar civarına geriledi. Spot gram TSİ 20:15 itibarıyla yaklaşık 6.165 TL; Fed, TCMB ve ABD enflasyonu öncesi kısa vadede yatay-dalgalı görüş korunuyor.",
  "vadeler": {
   "kisa": {
    "yon": "yatay",
    "guven": 35,
-   "yorum": "Görüş değişmedi: teknik tablo hafif yukarı (RSI 53, MACD negatif) olsa da güçlü dolar ve Fed öncesi bekleyiş yönü belirsiz bırakıyor. Son 20 kısa vade tahmininin yalnızca 7'si tuttuğu için güven düşük.",
-   "hedef": "6.095-6.310 TL bandı",
+   "yorum": "Görüş değişmedi: teknik tablo hafif yukarı (RSI 54, MACD negatif) olsa da güçlü dolar ve Fed öncesi bekleyiş yönü belirsiz bırakıyor. Son 20 kısa vade tahmininin yalnızca 8'i tuttuğu için güven düşük.",
+   "hedef": "6.095-6.310 TL bandı (grafik fiyatıyla; spot gram bunun biraz altında)",
    "iptal": "6.095 TL altında kalıcı kapanış (aşağı) veya 6.355 TL üzerinde kalıcı kapanış (yukarı)"
   },
   "orta": {
@@ -24,15 +24,29 @@
    "iptal": "5.580 TL altında kalıcı kırılma (aşağı) veya 7.355 TL üzeri (yukarı)"
   }
  },
- "ana_senaryo": "Gram Fed kararına kadar 6.095-6.310 TL arasında dalgalanır; 25 baz puanlık artış büyük ölçüde fiyatlandığı için belirleyici olan 2027 faiz sinyali ve Warsh'ın tonu olur. Sert ton gelirse 6.095 TL, ardından 5.940 TL denenebilir.",
+ "ana_senaryo": "Gram Fed kararına kadar 6.095-6.310 TL arasında dalgalanır; 25 baz puanlık artış büyük ölçüde fiyatlandığı için belirleyici olan 2027 faiz sinyali ve Fed Başkanı Warsh'ın tonu olur. Sert ton gelirse 6.095 TL, ardından 5.940 TL denenebilir.",
  "alternatif_senaryo": "Fed zayıf istihdamı öne çıkarıp temkinli konuşur ve ABD enflasyonu sürpriz yapmazsa gram 6.355 TL'yi aşıp 6.420 ve 6.535 TL dirençlerine yönelebilir.",
  "haberler": [
   {
-   "baslik": "Ons iki haftalık zirveden geri çekildi",
+   "baslik": "Ons günü düşüşle geçirdi",
    "etki": "negatif",
-   "kaynak": "Kitco (Reuters haberi, 7 Aralık)",
-   "url": "https://www.kitco.com/news/off-the-wire/2026-12-07/gold-eases-after-touching-two-week-high-fed-meeting-spotlight",
-   "yorum": "Spot ons TSİ 14:28'de %0,5 düşüşle 3.771 dolardı; gün içinde 3.823 dolar görülmüştü. Piyasa Fed'den 25 baz puan artış bekliyor."
+   "kaynak": "Haber Kenti (7 Aralık)",
+   "url": "https://www.haberkenti.com/altin-fiyatlari-gunu-dususle-tamamladi-7-aralik-gram-ceyrek-ve-cumhuriyet-altini-ne-kadar-oldu",
+   "yorum": "TSİ 20:15 itibarıyla ons 3.758 dolar, spot gram 6.165 TL. Sabah görülen yükseliş geri verildi."
+  },
+  {
+   "baslik": "Güçlü dolar ve Fed bekleyişi altını bastırdı",
+   "etki": "negatif",
+   "kaynak": "MarketScreener (Reuters haberi, 7 Aralık)",
+   "url": "https://www.marketscreener.com/news/gold-steadies-after-touching-two-week-high-fed-meeting-in-spotlight-ce7851d3d881f127",
+   "yorum": "Piyasa çarşamba günü 25 baz puan faiz artışını büyük ölçüde bekliyor. Karardan çok sonraki adımlara dair sinyal fiyatı oynatabilir."
+  },
+  {
+   "baslik": "TD Securities art arda üç faiz artışı bekliyor",
+   "etki": "negatif",
+   "kaynak": "FinScans (7 Aralık)",
+   "url": "https://finscans.com/news/2026/12/07/td-securities-forecasts-three-consecutive-fed-rate-hikes",
+   "yorum": "Aralıktan başlayarak 25'er baz puanlık üç artış öngörüyor. Fed bu yola işaret ederse ons ve gram baskı görebilir."
   },
   {
    "baslik": "ABD istihdamı beklenmedik şekilde geriledi",
@@ -47,20 +61,6 @@
    "kaynak": "Kitco (Reuters haberi, 7 Aralık)",
    "url": "https://www.kitco.com/news/off-the-wire/2026-12-07/china-set-become-third-largest-country-holder-official-gold-reserves",
    "yorum": "Merkez bankası rezervi 2.455 tona çıkardı. Ons için orta-uzun vadeli destek; birkaç günlük yönü belirlemesi beklenmez."
-  },
-  {
-   "baslik": "Körfez'de tanker saldırıları petrolü yukarıda tutuyor",
-   "etki": "notr",
-   "kaynak": "Business Recorder (7 Aralık)",
-   "url": "https://www.brecorder.com/news/40452406/oil-rises-as-tanker-attacks-add-to-supply-concerns",
-   "yorum": "Brent 92 dolar civarında, Hürmüz'de tıkanıklık sürüyor. Güvenli liman talebi ile enerji kaynaklı faiz baskısı birbirini dengeleyebilir."
-  },
-  {
-   "baslik": "BofA dolar/TL'de aşağı yönlü pozisyon açtı",
-   "etki": "negatif",
-   "kaynak": "Bloomberg HT (4 Aralık)",
-   "url": "https://bloomberght.com/bofa-dan-dolartl-de-yeni-tavsiye-3796645",
-   "yorum": "3 aylık vadeli kurda giriş 55,55, hedef 53,50; yani banka kurun vadeli piyasanın fiyatladığından yavaş yükselmesini bekliyor. Bu gerçekleşirse gramın kur desteği sınırlı kalır."
   },
   {
    "baslik": "TCMB kararında tahminler ayrışıyor",
@@ -84,19 +84,19 @@
    "kaynak": "https://www.haberkenti.com/islam-memisten-7-aralik-altin-yorumu-yeni-haftada-altin-yukselecek-mi"
   },
   {
-   "kim": "Ole Hansen (Saxo Bank)",
-   "gorus": "Net sinyal gelene kadar sıkışma bekliyor; taban oluştuğunu doğrulamak için ons 3.880 dolar üzerine bakıyor.",
-   "kaynak": "https://www.mitrade.com/insights/commodity-analysis/gold/gold-nears-3800-weak-jobs-fed-test"
-  },
-  {
    "kim": "Cüneyt Paksoy (stratejist)",
    "gorus": "Onsta direnç 3.850-4.000, destek 3.400-3.450 dolar; destek kırılırsa 3.000-3.200 dolar riski görüyor.",
    "kaynak": "https://www.bomba32.com/7-uzmandan-altin-tahmini-gram-altinda-bu-seviyeler-gorulebilir"
   },
   {
-   "kim": "Mert Avcı (Kare Portföy)",
-   "gorus": "2027'nin ilk yarısında onsun 3.500, hatta 3.300 dolara gerileyebileceğini düşünüyor.",
-   "kaynak": "https://www.bomba32.com/7-uzmandan-altin-tahmini-gram-altinda-bu-seviyeler-gorulebilir"
+   "kim": "Fawad Razaqzada (FOREX.com, 2 Aralık)",
+   "gorus": "Onsta 3.500 dolar kritik eşik; kırılırsa 3.000 doların biraz üstüne kadar düşüş riski görüyor.",
+   "kaynak": "https://www.kitco.com/news/article/2026-12-02/gold-risks-falling-low-3000s-hawkish-fed-fuels-us-dollar-rally-analysts"
+  },
+  {
+   "kim": "Kitco haftalık anketi (4 Aralık)",
+   "gorus": "11 analistin 5'i yükseliş, 2'si düşüş bekliyor, 4'ü Fed'i görmek istiyor.",
+   "kaynak": "https://www.kitco.com/news/article/2026-12-04/wall-street-abandons-bearish-bias-after-gold-flirts-3800-main-street"
   },
   {
    "kim": "Goldman Sachs",
