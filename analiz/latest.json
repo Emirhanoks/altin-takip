@@ -1,11 +1,11 @@
 {
- "olusturma": "2026-12-08T06:51:52+00:00",
- "ozet": "Ons altın pazartesi 3.800 doların üzerini koruyamadı ve salı Asya işlemlerinde yaklaşık 3.760-3.780 dolara geriledi; gram, son grafik verisine göre 6.250 TL civarında. Çarşamba akşamı Fed, perşembe TCMB kararı ve ABD enflasyonu gelene kadar yatay-dalgalı görüş korunuyor.",
+ "olusturma": "2026-12-08T09:48:42+00:00",
+ "ozet": "Ons altın salı günü 3.750-3.815 dolar aralığında, 3.800'ün biraz altında dalgalanıyor; gram spot piyasada yaklaşık 6.200 TL, grafik verisinde (vadeli onsa dayalı) 6.250 TL civarında. Çarşamba akşamı Fed, perşembe TCMB kararı ve ABD enflasyonu beklendiği için yatay-dalgalı görüş korunuyor.",
  "vadeler": {
   "kisa": {
    "yon": "yatay",
    "guven": 35,
-   "yorum": "Görüş değişmedi: kısa vadeli teknik tablo yukarı (RSI 58, MACD pozitif) ama onstaki geri çekilme ve Fed riski bununla çelişiyor. Son 20 kısa vade tahmininin 10'u tuttuğu ve önde üç büyük olay olduğu için güven düşük.",
+   "yorum": "Görüş değişmedi: fiyat kısa ortalamaların üstünde (RSI 56) ama MACD negatife döndü ve ons 3.800 doların üzerinde tutunamıyor. Son 20 kısa vade tahmininin 10'u tuttuğu ve önde üç büyük olay olduğu için güven düşük.",
    "hedef": "6.095-6.310 TL bandı (grafik fiyatıyla; yakın destek 6.190, yakın direnç 6.270 TL)",
    "iptal": "6.095 TL altında kalıcı kapanış (aşağı) veya 6.355 TL üzerinde kalıcı kapanış (yukarı)"
   },
@@ -24,22 +24,22 @@
    "iptal": "5.580 TL altında kalıcı kırılma (aşağı) veya 7.355 TL üzeri (yukarı)"
   }
  },
- "ana_senaryo": "Gram Fed kararına kadar 6.095-6.310 TL arasında dalgalanır; 25 baz puanlık artış neredeyse tamamen fiyatlandığı için belirleyici olan 2027 faiz sinyali ve Fed Başkanı Warsh'ın tonu olur. Sert ton gelirse 6.095 TL, ardından 5.940 TL denenebilir.",
+ "ana_senaryo": "Gram Fed kararına kadar 6.095-6.310 TL arasında dalgalanır; 25 baz puanlık artış beklendiği için belirleyici olan 2027 faiz sinyali ve Fed Başkanı Warsh'ın tonu olur. Sert ton gelirse 6.095 TL, ardından 5.940 TL denenebilir.",
  "alternatif_senaryo": "Fed zayıf istihdamı öne çıkarıp temkinli konuşur ve ABD enflasyonu sürpriz yapmazsa, azalmış spekülatif pozisyonların da etkisiyle gram 6.355 TL'yi aşıp 6.535 TL direncine yönelebilir.",
  "haberler": [
   {
-   "baslik": "Ons 3.800 doların altına döndü",
+   "baslik": "Ons 3.800 doların altında Fed'i bekliyor",
    "etki": "negatif",
-   "kaynak": "Mitrade (FXStreet haberi, 8 Aralık)",
-   "url": "https://www.mitrade.com/insights/commodity-analysis/gold/fxstreet-XAUUSDXAGUSD-202612080924",
-   "yorum": "Üç günlük yükseliş kâr satışıyla kesildi; piyasa çarşamba günkü 25 baz puanlık artışı tamamen, ocakta bir artışı daha %64,5 olasılıkla fiyatlıyor. Ons kaynaklı baskı gramı sınırlıyor."
+   "kaynak": "Mitrade (8 Aralık)",
+   "url": "https://www.mitrade.com/insights/commodity-analysis/gold/gold-retreats-below-3800-ahead-fomc",
+   "yorum": "ABD teknoloji hisselerindeki satış sırasında kurumların nakit için altın sattığı belirtiliyor. Dolar ve tahvil faizindeki gevşemeye rağmen gelen bu baskı gramı sınırlıyor."
   },
   {
-   "baslik": "Hürmüz riskine rağmen petrol geriliyor",
+   "baslik": "Petrol dördüncü günde de geriledi",
    "etki": "notr",
-   "kaynak": "Business Recorder (Reuters haberi, 8 Aralık)",
-   "url": "https://www.brecorder.com/news/40452589/oil-extends-decline-as-surplus-concern-outweighs-hormuz-shipping-risk",
-   "yorum": "Tanker saldırı haberlerine karşın arz fazlası kaygısıyla Brent 89,6 dolara indi. Petrolün düşmesi faiz baskısını biraz hafifletir; gerilim büyürse tablo hızla değişebilir."
+   "kaynak": "Arab News (Reuters haberi, 8 Aralık)",
+   "url": "https://www.arabnews.com/energy/oil-extends-decline-as-surplus-concern-outweighs-hormuz-shipping-risk-3015608",
+   "yorum": "Hürmüz'deki aksamalara rağmen arz fazlası kaygısıyla Brent 89,6 dolara indi. Ucuz petrol faiz baskısını biraz hafifletir; gerilim büyürse tablo hızla değişebilir."
   },
   {
    "baslik": "ABD istihdamı beklenmedik şekilde geriledi",
@@ -49,11 +49,11 @@
    "yorum": "90 bin artış beklenirken istihdam 6 bin azaldı; tahvil faizleri ve dolar geriledi. Ons ve dolayısıyla gram için destekleyici."
   },
   {
-   "baslik": "Çin kasımda yaklaşık 20 ton altın daha aldı",
+   "baslik": "Çin 25. ayda da altın aldı",
    "etki": "pozitif",
-   "kaynak": "Kitco (Reuters haberi, 7 Aralık)",
-   "url": "https://www.kitco.com/news/off-the-wire/2026-12-07/china-set-become-third-largest-country-holder-official-gold-reserves",
-   "yorum": "Merkez bankası rezervi 2.455 tona çıkardı. Ons için orta-uzun vadeli destek; birkaç günlük yönü belirlemesi beklenmez."
+   "kaynak": "Kitco (7 Aralık)",
+   "url": "https://www.kitco.com/news/article/2026-12-07/china-extends-gold-buying-streak-25-months-central-bank-demand-remains",
+   "yorum": "Merkez bankası kasımda yaklaşık 20 ton ekleyerek rezervini 2.455 tona çıkardı. Ons için orta-uzun vadeli destek; birkaç günlük yönü belirlemesi beklenmez."
   },
   {
    "baslik": "TCMB rezervleri 2,5 yılın en düşüğünde",
@@ -89,9 +89,9 @@
    "kaynak": "https://www.tradingview.com/news/cnbctv:bdc866c41094b:0/"
   },
   {
-   "kim": "İslam Memiş (7 Aralık)",
-   "gorus": "Kısa vadede gram için 6.000-6.500 TL; onsta 3.750 dolar üzerinde kalıcılık olursa 3.900, destek 3.500 dolar. 2027 için 4.500-4.800 dolar sürpriz olmaz diyor.",
-   "kaynak": "https://www.haberkenti.com/islam-memisten-7-aralik-altin-yorumu-yeni-haftada-altin-yukselecek-mi"
+   "kim": "İslam Memiş (8 Aralık)",
+   "gorus": "Onsta 3.700 dolar önemli destek, 4.000 dolar direnç; Fed kararına kadar gramda 6.000-6.650 TL aralığının izlenebileceğini belirtmişti.",
+   "kaynak": "https://www.haberkenti.com/islam-memis-8-aralik-2026-altin-yorumu-gram-altin-ceyrek-altin-ve-ons-altinda-beklenti-ne"
   },
   {
    "kim": "Bank of America (Michael Widmer, 7 Aralık)",
@@ -145,6 +145,6 @@
   "Fed'in 50 baz puan artırması ya da beklenenden sert veya yumuşak ton kullanması",
   "Hürmüz ve Körfez'de saldırıların büyümesi veya sürpriz diplomatik adımla petrol ve altında ani hareket",
   "TCMB rezervlerindeki erimenin ve yabancı satışlarının kurda ani hareket doğurması",
-  "Borsalardaki satışın nakit ihtiyacıyla altına yayılması; ayrıca grafik fiyatı (vadeli ons) spot fiyattan yüksek seyrettiği için seviyeler sapabilir"
+  "Borsalardaki satışın nakit ihtiyacıyla altında yeni satışa yol açması; ayrıca grafik fiyatı (vadeli ons) spot fiyattan yüksek seyrettiği için seviyeler sapabilir"
  ]
 }
