@@ -1726,5 +1726,13 @@
     "kaynak": "analiz",
     "fiyat": 6252.77,
     "sonuc": null
+  },
+  {
+    "zaman": "2026-12-08T06:52:21+00:00",
+    "vade": "kisa",
+    "yon": "yatay",
+    "kaynak": "analiz",
+    "fiyat": 6248.73,
+    "sonuc": null
   }
 ]
