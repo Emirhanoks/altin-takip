@@ -1,18 +1,18 @@
 {
- "olusturma": "2026-12-08T18:53:33+00:00",
- "ozet": "Ons altın Fed kararı öncesinde 3.770 dolar civarında yatay; gram Kapalıçarşı'da akşamüstü yaklaşık 6.200 TL, dolar/TL 51,05 civarındaydı. Çarşamba Fed, perşembe TCMB kararı ve ABD enflasyonu görülmeden belirgin bir yön beklenmiyor.",
+ "olusturma": "2026-12-08T21:48:34+00:00",
+ "ozet": "Ons altın Fed kararı öncesinde 3.780 dolar civarında dar bantta; Kapalıçarşı'da gram yaklaşık 6.190 TL, grafik fiyatıyla 6.224 TL (son veri salı akşamı). Bu akşamki Fed, perşembe TCMB kararı ve ABD enflasyonu görülmeden belirgin bir yön beklenmiyor.",
  "vadeler": {
   "kisa": {
    "yon": "yatay",
    "guven": 35,
-   "yorum": "Görüş değişmedi: son teknik veride fiyat 6.206 TL'deki ortalamanın üstünde, 6.235 TL'deki kısa ortalamanın altında ve MACD (ivme göstergesi) negatif. 25 baz puanlık Fed artışı büyük ölçüde fiyatlandı; yönü 2027 faiz sinyali belirleyecek.",
-   "hedef": "6.095-6.310 TL bandı (grafik fiyatıyla; yakın destek 6.190, yakın direnç 6.270 TL)",
+   "yorum": "Görüş değişmedi: fiyat 6.209 TL'deki ortalamanın üstünde, 6.233 TL'deki kısa ortalamanın altında ve MACD (ivme göstergesi) negatif. 25 baz puanlık Fed artışı büyük ölçüde fiyatlandı; yönü 2027 faiz sinyali belirleyecek ve karar anında oynaklık artabilir.",
+   "hedef": "6.095-6.310 TL bandı (grafik fiyatıyla; yakın destek 6.195, yakın direnç 6.270 TL)",
    "iptal": "6.095 TL altında kalıcı kapanış (aşağı) veya 6.355 TL üzerinde kalıcı kapanış (yukarı)"
   },
   "orta": {
    "yon": "asagi",
    "guven": 45,
-   "yorum": "Fiyat orta vadeli ortalamaların (yaklaşık 6.315 ve 6.370 TL) altında, ABD 10 yıllık faizi %5 civarında ve piyasa yeni artışlar bekliyor. Zayıf istihdam, spekülatif pozisyonların hafiflemesi ve bu vadedeki zayıf tahmin karnesi (8'de 2) güveni sınırlıyor.",
+   "yorum": "Fiyat orta vadeli ortalamaların (yaklaşık 6.315 ve 6.370 TL) altında, ABD 10 yıllık faizi %5 civarında ve dolar güçlü. Zayıf istihdam, spekülatif pozisyonların hafiflemesi ve bu vadedeki zayıf tahmin karnesi (8'de 2) güveni sınırlıyor.",
    "hedef": "5.940 TL; kırılırsa yıl içi dip ~5.580 TL",
    "iptal": "6.375 TL üzerinde kalıcı kapanış veya Fed'in sıkılaşma beklentisini belirgin geri çekmesi"
   },
@@ -24,22 +24,22 @@
    "iptal": "5.580 TL altında kalıcı kırılma (aşağı) veya 7.355 TL üzeri (yukarı)"
   }
  },
- "ana_senaryo": "Gram Fed kararına kadar 6.095-6.310 TL arasında dalgalanır; belirleyici olan 2027 faiz projeksiyonları ve Fed Başkanı Warsh'ın tonu olur. Sert tablo gelirse 6.095 TL, ardından 5.940 TL denenebilir.",
+ "ana_senaryo": "Gram bu akşamki Fed kararına kadar 6.095-6.310 TL arasında dalgalanır; belirleyici olan 2027 faiz projeksiyonları ve Fed Başkanı Warsh'ın tonu olur. Sert tablo gelirse 6.095 TL, ardından 5.940 TL denenebilir.",
  "alternatif_senaryo": "Fed 2027 için sınırlı artış gösterirse dolar zayıflayabilir; ABD enflasyonu da sürpriz yapmazsa gram 6.355 TL'yi aşıp 6.535 TL direncine yönelebilir.",
  "haberler": [
   {
-   "baslik": "Ons Fed kararı öncesi hafif geride",
+   "baslik": "Ons Fed kararı öncesi dar bantta",
    "etki": "notr",
-   "kaynak": "Trading Economics (8 Aralık)",
-   "url": "https://tradingeconomics.com/commodity/gold",
-   "yorum": "Ons yaklaşık 3.770 dolar (-%0,3), 25 baz puanlık artış %95 fiyatlanmış ve dolar 21 ayın zirvesine yakın. Güçlü dolar onsu baskılıyor; kararın kendisinden çok sonrasına dair mesaj gramı oynatır."
+   "kaynak": "Business Recorder (Reuters, 8 Aralık)",
+   "url": "https://www.brecorder.com/news/40452645/gold-edges-up-as-traders-brace-for-feds-final-rate-decision-of-the-year",
+   "yorum": "Spot ons TSİ 17:33'te 3.783,56 dolardaydı (+%0,2); pazartesi 3.822,83 ile 18 Kasım'dan beri en yükseği görmüştü. Piyasa karar öncesi büyük pozisyon almıyor, gram da yatay."
   },
   {
-   "baslik": "Trump faiz artışı öncesi büyük indirim istedi",
+   "baslik": "Dolar güçlü, ABD 10 yıllık faizi %5 civarında",
    "etki": "notr",
-   "kaynak": "TheStreet (6 Aralık)",
-   "url": "https://www.thestreet.com/fed/trump-fed-rate-cuts-kevin-warsh-interest-rate-hike",
-   "yorum": "Fed'in 25 baz puan artırması bekleniyor. Siyasi baskı Fed'in bağımsızlığı tartışmasını büyütürse altın destek bulabilir; kısa vadede etkisi belirsiz."
+   "kaynak": "The Library (New York kapanış özeti, 8 Aralık)",
+   "url": "https://thelibraryestate.com/forex-new-york-afternoon-update-dollar-holds-its-gain-into-the-fed-dec-8-2026/",
+   "yorum": "Dolar endeksi yaklaşık %0,2 artışla 104,8 civarında; 39 milyar dolarlık 10 yıllık tahvil ihalesinde faiz %4,977 oldu. Güçlü dolar ve yüksek faiz onsun yükselişini sınırlıyor."
   },
   {
    "baslik": "Altın fonlarından kasımda 1,6 milyar dolar çıkış",
