@@ -1,18 +1,18 @@
 {
- "olusturma": "2026-12-08T03:50:38+00:00",
- "ozet": "Ons altın 3.800 doların üzerinde tutunamayıp salı sabahı yaklaşık 3.775-3.785 dolara geriledi; grafik fiyatıyla gram 6.230 TL civarında. Çarşamba gecesi Fed, perşembe TCMB ve ABD enflasyonu gelene kadar yatay-dalgalı görüş korunuyor.",
+ "olusturma": "2026-12-08T06:51:52+00:00",
+ "ozet": "Ons altın pazartesi 3.800 doların üzerini koruyamadı ve salı Asya işlemlerinde yaklaşık 3.760-3.780 dolara geriledi; gram, son grafik verisine göre 6.250 TL civarında. Çarşamba akşamı Fed, perşembe TCMB kararı ve ABD enflasyonu gelene kadar yatay-dalgalı görüş korunuyor.",
  "vadeler": {
   "kisa": {
    "yon": "yatay",
    "guven": 35,
-   "yorum": "Görüş değişmedi: teknik tablo hafif yukarı (RSI 54) ama MACD negatif ve Fed'in faiz artırımı beklentisi yükselişi sınırlıyor. Son 20 kısa vade tahmininin yalnızca 9'u tuttuğu ve önde üç büyük olay olduğu için güven düşük.",
+   "yorum": "Görüş değişmedi: kısa vadeli teknik tablo yukarı (RSI 58, MACD pozitif) ama onstaki geri çekilme ve Fed riski bununla çelişiyor. Son 20 kısa vade tahmininin 10'u tuttuğu ve önde üç büyük olay olduğu için güven düşük.",
    "hedef": "6.095-6.310 TL bandı (grafik fiyatıyla; yakın destek 6.190, yakın direnç 6.270 TL)",
    "iptal": "6.095 TL altında kalıcı kapanış (aşağı) veya 6.355 TL üzerinde kalıcı kapanış (yukarı)"
   },
   "orta": {
    "yon": "asagi",
    "guven": 45,
-   "yorum": "Fiyat orta vadeli ortalamaların (yaklaşık 6.320 ve 6.370 TL) altında; ABD 10 yıllık faizi %5 civarında ve piyasa Fed'den yeni artışlar bekliyor. Zayıf istihdam, kur riski ve bu vadedeki zayıf tahmin karnesi (8'de 2) güveni sınırlıyor.",
+   "yorum": "Fiyat orta vadeli ortalamaların (yaklaşık 6.320 ve 6.370 TL) altında; ABD 10 yıllık faizi %5 civarında ve piyasa Fed'in ocakta da artırabileceğini fiyatlıyor. Zayıf istihdam, kur riski ve bu vadedeki zayıf tahmin karnesi (8'de 2) güveni sınırlıyor.",
    "hedef": "5.940 TL; kırılırsa yıl içi dip ~5.580 TL",
    "iptal": "6.375 TL üzerinde kalıcı kapanış veya Fed'in sıkılaşma beklentisini belirgin geri çekmesi"
   },
@@ -24,22 +24,22 @@
    "iptal": "5.580 TL altında kalıcı kırılma (aşağı) veya 7.355 TL üzeri (yukarı)"
   }
  },
- "ana_senaryo": "Gram Fed kararına kadar 6.095-6.310 TL arasında dalgalanır; 25 baz puanlık artış büyük ölçüde fiyatlandığı (yaklaşık %95) için belirleyici olan 2027 faiz sinyali ve Fed Başkanı Warsh'ın tonu olur. Sert ton gelirse 6.095 TL, ardından 5.940 TL denenebilir.",
+ "ana_senaryo": "Gram Fed kararına kadar 6.095-6.310 TL arasında dalgalanır; 25 baz puanlık artış neredeyse tamamen fiyatlandığı için belirleyici olan 2027 faiz sinyali ve Fed Başkanı Warsh'ın tonu olur. Sert ton gelirse 6.095 TL, ardından 5.940 TL denenebilir.",
  "alternatif_senaryo": "Fed zayıf istihdamı öne çıkarıp temkinli konuşur ve ABD enflasyonu sürpriz yapmazsa, azalmış spekülatif pozisyonların da etkisiyle gram 6.355 TL'yi aşıp 6.535 TL direncine yönelebilir.",
  "haberler": [
   {
-   "baslik": "Ons 3.800 doları koruyamadı",
-   "etki": "notr",
-   "kaynak": "Mitrade (8 Aralık)",
-   "url": "https://www.mitrade.com/insights/commodity-analysis/gold/gold-retreats-below-3800-ahead-fomc",
-   "yorum": "Teknoloji hisselerindeki satış değerli metallere de yansıdı; dolar ve faiz gerilemesine rağmen ons yaklaşık 3.778 dolara indi. Gramda yön Fed mesajına kadar net değil."
+   "baslik": "Ons 3.800 doların altına döndü",
+   "etki": "negatif",
+   "kaynak": "Mitrade (FXStreet haberi, 8 Aralık)",
+   "url": "https://www.mitrade.com/insights/commodity-analysis/gold/fxstreet-XAUUSDXAGUSD-202612080924",
+   "yorum": "Üç günlük yükseliş kâr satışıyla kesildi; piyasa çarşamba günkü 25 baz puanlık artışı tamamen, ocakta bir artışı daha %64,5 olasılıkla fiyatlıyor. Ons kaynaklı baskı gramı sınırlıyor."
   },
   {
-   "baslik": "Hürmüz'de tankerlere yönelik olaylar",
+   "baslik": "Hürmüz riskine rağmen petrol geriliyor",
    "etki": "notr",
-   "kaynak": "OPB (AP derlemesi, 7 Aralık)",
-   "url": "https://www.opb.org/article/2026/12/07/iran-says-3-oil-tankers-struck-mines-in-the-strait-of-hormuz-and-other-mideast-news/",
-   "yorum": "İran üç tankerin mayına çarptığını söyledi (AP doğrulayamadı); İngiliz denizcilik kurumu ayrıca iki tankerin vurulduğunu bildirdi. Güvenli liman talebi ile petrol kaynaklı faiz baskısı ters yönde çalışabilir."
+   "kaynak": "Business Recorder (Reuters haberi, 8 Aralık)",
+   "url": "https://www.brecorder.com/news/40452589/oil-extends-decline-as-surplus-concern-outweighs-hormuz-shipping-risk",
+   "yorum": "Tanker saldırı haberlerine karşın arz fazlası kaygısıyla Brent 89,6 dolara indi. Petrolün düşmesi faiz baskısını biraz hafifletir; gerilim büyürse tablo hızla değişebilir."
   },
   {
    "baslik": "ABD istihdamı beklenmedik şekilde geriledi",
@@ -47,13 +47,6 @@
    "kaynak": "WHBL (Reuters haberi)",
    "url": "https://whbl.com/2026/12/04/soft-november-jobs-report-complicates-fed-math/",
    "yorum": "90 bin artış beklenirken istihdam 6 bin azaldı; tahvil faizleri ve dolar geriledi. Ons ve dolayısıyla gram için destekleyici."
-  },
-  {
-   "baslik": "Bank of America 2027 altın tahminini indirdi",
-   "etki": "negatif",
-   "kaynak": "TheStreet (7 Aralık)",
-   "url": "https://www.thestreet.com/investing/bank-of-america-cuts-gold-price-target-for-2027",
-   "yorum": "2027 ortalama tahmini 4.813'ten 4.438 dolara çekildi; 2028 tahmini 5.250 dolara yükseltildi. Fed artışları bitene kadar kalıcı yükselişin zor olacağı görüşü gram için baskı unsuru."
   },
   {
    "baslik": "Çin kasımda yaklaşık 20 ton altın daha aldı",
@@ -75,18 +68,25 @@
    "kaynak": "CNBC-e (7 Aralık)",
    "url": "https://www.cnbce.com/piyasalar/jpmorgan-tcmb-faiz-beklentisini-degistirdi-subat-ve-mart-icin-yeni-senaryo-h43454",
    "yorum": "Banka aralık ve ocak indirimlerini beklentisinden çıkardı. Faizin sabit kalması TL'yi destekleyip gramın kur kaynaklı yükselişini sınırlayabilir."
+  },
+  {
+   "baslik": "TCMB için anket beklentisi 100 puan indirim",
+   "etki": "notr",
+   "kaynak": "Sabır Gazetesi",
+   "url": "https://www.sabirgazetesi.com/merkez-bankasi-10-aralik-2026-faiz-karari-beklentiler",
+   "yorum": "Kasım anketinde politika faizinin %36'dan %35'e inmesi bekleniyordu; anket 26 Kasım adımlarından önce yapıldı. Sürpriz bir karar kuru, dolayısıyla gramı oynatabilir."
   }
  ],
  "trader_gorusleri": [
   {
-   "kim": "Heraeus (7 Aralık)",
-   "gorus": "Piyasa sıkılaşmanın sonunu görürse Fed artırımına rağmen altın yükselebilir; zayıf spekülatif pozisyonun tek başına dip işareti olmadığı uyarısını yapıyor.",
-   "kaynak": "https://www.kitco.com/news/article/2026-12-07/gold-and-silver-prices-could-rally-despite-fed-hike-if-markets-see-end"
+   "kim": "OCBC (8 Aralık)",
+   "gorus": "Reel faizler yüksek ve dolarda zayıflama henüz yok; toparlanma dalgalı olabilir. 3.500 dolar bölgesini önemli destek görüyor.",
+   "kaynak": "https://www.mitrade.com/insights/commodity-analysis/gold/fxstreet-XAUUSDXAGUSD-202612080924"
   },
   {
-   "kim": "Tim Waterer (KCM Trade, 7 Aralık)",
-   "gorus": "Fed öncesi altının dar bantta kalabileceğini, dolar ve tahvil faizindeki değişime duyarlı olacağını söylüyor.",
-   "kaynak": "https://www.forbes.com.tr/para-yatirim/7-aralik-2026-altin-fiyatlari-guclu-dolar-ve-fed-beklentisiyle-geriledi"
+   "kim": "Rajeev Sharan (Brickwork Ratings, 8 Aralık)",
+   "gorus": "Fed yumuşak sinyal verirse ons 3.900 dolara yönelebilir, sert durursa 3.650 dolara çekilebilir.",
+   "kaynak": "https://www.tradingview.com/news/cnbctv:bdc866c41094b:0/"
   },
   {
    "kim": "İslam Memiş (7 Aralık)",
@@ -134,12 +134,17 @@
    "zaman": "Cum 11 Ara 10:00",
    "olay": "Türkiye cari işlemler dengesi ve TCMB Piyasa Katılımcıları Anketi",
    "onem": "orta"
+  },
+  {
+   "zaman": "Cum 11 Ara",
+   "olay": "ABD hükümet bütçe finansmanı için son gün",
+   "onem": "orta"
   }
  ],
  "riskler": [
   "Fed'in 50 baz puan artırması ya da beklenenden sert veya yumuşak ton kullanması",
   "Hürmüz ve Körfez'de saldırıların büyümesi veya sürpriz diplomatik adımla petrol ve altında ani hareket",
   "TCMB rezervlerindeki erimenin ve yabancı satışlarının kurda ani hareket doğurması",
-  "Borsalardaki satışın nakit ihtiyacıyla altına yayılması; ayrıca grafik fiyatı (vadeli ons) spot ve Kapalıçarşı fiyatından sapabilir"
+  "Borsalardaki satışın nakit ihtiyacıyla altına yayılması; ayrıca grafik fiyatı (vadeli ons) spot fiyattan yüksek seyrettiği için seviyeler sapabilir"
  ]
 }
