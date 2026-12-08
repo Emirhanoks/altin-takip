@@ -1,11 +1,11 @@
 {
- "olusturma": "2026-12-08T15:49:05+00:00",
- "ozet": "Ons altın Fed kararı öncesinde 3.770-3.785 dolar civarında yatay; gram Kapalıçarşı'da yaklaşık 6.200 TL, grafik verisinde (vadeli onsa dayalı) 6.225 TL civarında. Çarşamba Fed, perşembe TCMB kararı ve ABD enflasyonu görülmeden belirgin bir yön beklenmiyor.",
+ "olusturma": "2026-12-08T18:53:33+00:00",
+ "ozet": "Ons altın Fed kararı öncesinde 3.770 dolar civarında yatay; gram Kapalıçarşı'da akşamüstü yaklaşık 6.200 TL, dolar/TL 51,05 civarındaydı. Çarşamba Fed, perşembe TCMB kararı ve ABD enflasyonu görülmeden belirgin bir yön beklenmiyor.",
  "vadeler": {
   "kisa": {
    "yon": "yatay",
    "guven": 35,
-   "yorum": "Görüş değişmedi: fiyat 6.200 TL civarındaki ortalamanın hemen üstünde, 6.235 TL'deki kısa ortalamanın altında ve MACD (ivme göstergesi) negatif. 25 baz puanlık Fed artışı büyük ölçüde fiyatlandı; yönü 2027 faiz sinyali belirleyecek.",
+   "yorum": "Görüş değişmedi: son teknik veride fiyat 6.206 TL'deki ortalamanın üstünde, 6.235 TL'deki kısa ortalamanın altında ve MACD (ivme göstergesi) negatif. 25 baz puanlık Fed artışı büyük ölçüde fiyatlandı; yönü 2027 faiz sinyali belirleyecek.",
    "hedef": "6.095-6.310 TL bandı (grafik fiyatıyla; yakın destek 6.190, yakın direnç 6.270 TL)",
    "iptal": "6.095 TL altında kalıcı kapanış (aşağı) veya 6.355 TL üzerinde kalıcı kapanış (yukarı)"
   },
@@ -28,11 +28,11 @@
  "alternatif_senaryo": "Fed 2027 için sınırlı artış gösterirse dolar zayıflayabilir; ABD enflasyonu da sürpriz yapmazsa gram 6.355 TL'yi aşıp 6.535 TL direncine yönelebilir.",
  "haberler": [
   {
-   "baslik": "Ons Fed öncesi yatay, 25 baz puan %95 fiyatlandı",
+   "baslik": "Ons Fed kararı öncesi hafif geride",
    "etki": "notr",
-   "kaynak": "Business Recorder (Reuters, 8 Aralık)",
-   "url": "https://www.brecorder.com/news/40452645/gold-edges-up-as-traders-brace-for-feds-final-rate-decision-of-the-year",
-   "yorum": "TSİ 17:33'te spot ons 3.783 dolardaydı. Artış beklendiği için kararın kendisinden çok sonrasına dair mesaj gramı oynatır."
+   "kaynak": "Trading Economics (8 Aralık)",
+   "url": "https://tradingeconomics.com/commodity/gold",
+   "yorum": "Ons yaklaşık 3.770 dolar (-%0,3), 25 baz puanlık artış %95 fiyatlanmış ve dolar 21 ayın zirvesine yakın. Güçlü dolar onsu baskılıyor; kararın kendisinden çok sonrasına dair mesaj gramı oynatır."
   },
   {
    "baslik": "Trump faiz artışı öncesi büyük indirim istedi",
@@ -56,11 +56,11 @@
    "yorum": "Büyük fonların net uzun (yükseliş yönlü) pozisyonu 28 ton azalıp 287 tona indi. Talebin zayıfladığını gösterir, ama yeni sert satış için alanı da daraltır."
   },
   {
-   "baslik": "Petrol arz fazlası beklentisiyle 90 doların altına indi",
+   "baslik": "Hürmüz riski sürüyor, arz fazlası petrolü sınırlıyor",
    "etki": "notr",
-   "kaynak": "HeyGoTrade (7 Aralık seansı)",
-   "url": "https://www.heygotrade.com/en/news/oil-price-falls-surplus-outlook-tanker-attacks/",
-   "yorum": "Tanker saldırılarına rağmen Brent 89,89 dolarda kapandı. Ucuz petrol faiz baskısını azaltabilir, ama güvenli liman talebini de zayıflatır."
+   "kaynak": "Business Recorder (Reuters, 8 Aralık)",
+   "url": "https://www.brecorder.com/news/40452589/oil-prices-steady-as-surplus-concern-outweighs-hormuz-shipping-risk",
+   "yorum": "İran Devrim Muhafızları dört tankerin mayına çarparak patladığını açıkladı; Brent TSİ 13:02'de 90,09 dolardaydı. Gerilim büyürse güvenli liman talebi artabilir, ama pahalı petrol faiz baskısını da yükseltir."
   },
   {
    "baslik": "Çin 25. ayda da altın aldı",
@@ -94,9 +94,9 @@
    "kaynak": "https://www.brecorder.com/news/40452596/gold-holds-steady-as-markets-await-fed-decision"
   },
   {
-   "kim": "İslam Memiş (8 Aralık)",
-   "gorus": "Onsta 3.700 dolar önemli destek, 4.000 dolar direnç; daha önce Fed kararına kadar gramda 6.000-6.650 TL aralığını işaret etmişti.",
-   "kaynak": "https://www.haberkenti.com/islam-memis-8-aralik-2026-altin-yorumu-gram-altin-ceyrek-altin-ve-ons-altinda-beklenti-ne"
+   "kim": "İslam Memiş (7 Aralık)",
+   "gorus": "Onsta 3.700 dolar destek, 4.000 dolar direnç; gramda 6.000-6.650 TL aralığının izlenebileceğini söylüyor.",
+   "kaynak": "https://www.yatirimx.com.tr/piyasa/islam-memisten-altin-uyarisi-3700-ve-4000-dolar-detayi/29342"
   },
   {
    "kim": "Bank of America",
@@ -110,11 +110,6 @@
   }
  ],
  "takvim": [
-  {
-   "zaman": "Sal 8 Ara 21:00",
-   "olay": "ABD 10 yıllık tahvil ihalesi",
-   "onem": "orta"
-  },
   {
    "zaman": "Çar 9 Ara 22:00",
    "olay": "Fed faiz kararı ve projeksiyonlar (25 baz puan artış bekleniyor)",
