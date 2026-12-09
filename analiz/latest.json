@@ -1,12 +1,12 @@
 {
- "olusturma": "2026-12-09T03:48:58+00:00",
- "ozet": "Ons altın bu akşamki Fed kararı öncesinde hafif geriledi (spot yaklaşık 3.756, vadeli 3.780 dolar); gram grafik fiyatıyla yaklaşık 6.205 TL, spot hesapla 6.170 TL civarında. Güçlü dolar ve %5 üzerindeki ABD faizi baskı yapıyor; Fed, TCMB ve ABD enflasyonu görülmeden net bir yön beklenmiyor.",
+ "olusturma": "2026-12-09T06:53:28+00:00",
+ "ozet": "Gram altın bu akşamki Fed kararı öncesinde grafik fiyatıyla yaklaşık 6.235 TL'de, dar bantta ve kısa ortalamaların hemen üzerinde; spot ons 3.756 dolar civarında seyrediyor. Güçlü dolar ve %5 üzerindeki ABD faizi baskı yapıyor; Fed'in 2027 faiz sinyali, TCMB ve ABD enflasyonu görülmeden net yön beklenmiyor.",
  "vadeler": {
   "kisa": {
    "yon": "yatay",
    "guven": 35,
-   "yorum": "Görüş değişmedi: fiyat 6.209-6.225 TL'deki kısa ortalamaların hemen altında ve 6.196 TL desteğinde sallanıyor; gece ölçülen hafif yukarı teknik işaret bu sarkmayla zayıfladı. 25 baz puanlık artış neredeyse tamamen fiyatlandığı için yönü Fed'in 2027 faiz sinyali belirleyecek.",
-   "hedef": "6.095-6.310 TL bandı (grafik fiyatıyla; yakın destek 6.195 ve 6.095, direnç 6.272 ve 6.310 TL)",
+   "yorum": "Fiyat 6.220-6.209 TL'deki kısa ortalamaların biraz üzerinde, teknik tablo hafif yukarı; ancak Fed kararı öncesi hareket sınırlı. 25 baz puanlık artış neredeyse tamamen fiyatlandığı için yönü Fed'in 2027 faiz sinyali belirleyecek.",
+   "hedef": "6.195-6.310 TL bandı (yakın destek 6.222 ve 6.196, direnç 6.272 ve 6.309 TL)",
    "iptal": "6.055 TL altında kalıcı kapanış (aşağı) veya 6.335 TL üzerinde kalıcı kapanış (yukarı)"
   },
   "orta": {
@@ -24,7 +24,7 @@
    "iptal": "5.580 TL altında kalıcı kırılma (aşağı) veya 7.355 TL üzeri (yukarı)"
   }
  },
- "ana_senaryo": "Gram akşamki Fed kararına kadar dar bantta kalır; ardından 2027 faiz projeksiyonları ve Fed Başkanı Warsh'ın tonu yönü belirler. Piyasanın beklediğinden de sert bir tablo gelirse 6.095 TL, ardından 5.940 TL denenebilir.",
+ "ana_senaryo": "Gram akşamki Fed kararına kadar dar bantta kalır; ardından 2027 faiz projeksiyonları ve Fed Başkanı Warsh'ın tonu yönü belirler. Beklenenden sert bir tablo gelirse 6.196 TL, ardından 6.095 ve 5.940 TL denenebilir.",
  "alternatif_senaryo": "Piyasa 2027 için yaklaşık iki artış daha fiyatlıyor; Fed bundan daha az artış ima ederse dolar zayıflayabilir. ABD enflasyonu da yukarı sürpriz yapmazsa gram 6.335 TL'yi aşıp 6.535 TL direncine yönelebilir.",
  "haberler": [
   {
