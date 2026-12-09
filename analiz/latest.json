@@ -1,18 +1,18 @@
 {
- "olusturma": "2026-12-09T12:53:35+00:00",
- "ozet": "Gram altın Fed kararı (bu akşam 22:00 TSİ) öncesinde yaklaşık 6.250 TL'de (piyasa verisi, 09:53 UTC), ons ise 3.800 dolar civarında ve yön vermeyen bir bantta. Güçlü dolar ve %5 civarındaki ABD faizi baskı yapıyor; Fed'in 2027 faiz sinyali, perşembe günkü TCMB kararı ve ABD enflasyonu görülmeden net yön beklenmiyor.",
+ "olusturma": "2026-12-09T15:48:06+00:00",
+ "ozet": "Gram altın Fed kararı (bu akşam 22:00 TSİ) öncesinde yaklaşık 6.240 TL'de (piyasa verisi, 12:54 UTC), ons vadelide 3.800 dolar civarında ve dar bantta. 25 baz puan artış neredeyse tam fiyatlanmış durumda; yönü Fed'in 2027 faiz projeksiyonu ve Başkan Warsh'ın tonu, ardından perşembe TCMB kararı ile ABD enflasyonu belirleyecek.",
  "vadeler": {
   "kisa": {
    "yon": "yatay",
    "guven": 40,
-   "yorum": "Fiyat kısa ortalamaların (yaklaşık 6.225 ve 6.213 TL) biraz üstünde, teknik tablo yukarı yönlü; ancak 25 baz puanlık artış büyük ölçüde fiyatlandığı için yönü Fed'in 2027 sinyali belirleyecek. Karar öncesi teknik ile temel çeliştiği için yatay görüş korunuyor, güven düşük.",
-   "hedef": "6.190-6.310 TL bandı (destek 6.222 ve 6.190, direnç 6.268 ve 6.309 TL)",
+   "yorum": "Fiyat kısa ortalamaların (yaklaşık 6.229 ve 6.216 TL) üstünde, teknik tablo yukarı yönlü; ancak karar öncesi temel tablo dengeli ve 25 baz puanlık artış fiyatlanmış. Teknik ile temel çeliştiği için yatay görüş korunuyor, güven düşük.",
+   "hedef": "6.190-6.310 TL bandı (destek 6.222 ve 6.190, direnç 6.254 ve 6.272 TL)",
    "iptal": "6.055 TL altında kalıcı kapanış (aşağı) veya 6.335 TL üzerinde kalıcı kapanış (yukarı)"
   },
   "orta": {
    "yon": "asagi",
    "guven": 45,
-   "yorum": "Fiyat orta vadeli ortalamaların (yaklaşık 6.314 ve 6.369 TL) altında; güçlü dolar, yüksek faiz ve fon çıkışları baskıyı destekliyor. Merkez bankası alımları, hafiflemiş fon pozisyonları ve bu vadedeki zayıf tahmin karnesi (9'da 2) güveni sınırlıyor.",
+   "yorum": "Fiyat orta vadeli ortalamaların (yaklaşık 6.314 ve 6.369 TL) altında; güçlü dolar ve %5 civarı ABD faizi baskı yapıyor. Merkez bankası alımları, fon çıkışlarının yavaşlaması ihtimali ve bu vadedeki zayıf tahmin karnesi (9'da 2) güveni sınırlıyor.",
    "hedef": "5.940 TL; kırılırsa yıl içi dip ~5.580 TL",
    "iptal": "6.375 TL üzerinde kalıcı kapanış veya Fed'in sıkılaşma beklentisini belirgin geri çekmesi"
   },
@@ -27,6 +27,13 @@
  "ana_senaryo": "Gram akşamki Fed kararına kadar dar bantta kalır; ardından 2027 faiz projeksiyonları ve Fed Başkanı Warsh'ın tonu yönü belirler. Beklenenden sert bir tablo gelirse 6.196 TL, ardından 6.095 ve 5.940 TL denenebilir.",
  "alternatif_senaryo": "Piyasa 2027 için yaklaşık iki artış daha fiyatlıyor; Fed bundan daha az artış ima ederse dolar zayıflayabilir. ABD enflasyonu da yukarı sürpriz yapmazsa gram 6.335 TL'yi aşıp 6.535 TL direncine yönelebilir.",
  "haberler": [
+  {
+   "baslik": "Altın Fed öncesi 3.730-3.850 dolar bandında; Fed'in 2027 sinyali kritik",
+   "etki": "notr",
+   "kaynak": "Trading News (8 Aralık)",
+   "url": "https://www.tradingnews.com/news/gold-xau-usd-holds-3782-into-fed-hike-close-above-3823-opens-3980-usd-target",
+   "yorum": "Analiste göre ons 3.823 doları aşarsa 3.980 dolara yönelebilir; sert Fed mesajı 3.730 ve 3.650 dolar seviyelerini gündeme getirir. Kasım ABD istihdamı -6 bin ile beklentinin altında kaldı."
+  },
   {
    "baslik": "Altın Fed kararı öncesi sakin ve hafif aşağıda",
    "etki": "notr",
@@ -68,16 +75,14 @@
    "kaynak": "gCaptain (Bloomberg, 8 Aralık)",
    "url": "https://gcaptain.com/261812-2/",
    "yorum": "İran neredeyse her gün füze ve İHA saldırısı düzenliyor; Brent 90 dolar civarında. Gerilim güvenli liman talebini artırabilir, ama pahalı petrol faiz baskısını da yükseltir."
-  },
-  {
-   "baslik": "TCMB'de gözler faizden çok repo ihalelerinde",
-   "etki": "notr",
-   "kaynak": "Investing.com Türkiye (7 Aralık)",
-   "url": "https://tr.investing.com/analysis/fed-faiz-artrrsa-tcmb-bekler-mi-mevduat-altn-ve-borsa-200507439",
-   "yorum": "Politika faizinin %36'da kalması bekleniyor; durdurulan haftalık repo ihalelerinin yeniden açılıp açılmayacağı izlenecek. Dolar/TL 51,08 civarında sakin, kurdan grama şimdilik sınırlı etki var."
   }
  ],
  "trader_gorusleri": [
+  {
+   "kim": "Itai Smidt (Trading News, 8 Aralık)",
+   "gorus": "Kısa vadede nötr, hafif yukarı eğilimli; 3.730-3.850 dolar aralığı bekliyor. 3.823 dolar üzeri kapanış sıçramayı doğrular, sert Fed mesajında 3.730 ve 3.650 dolar gündeme gelir.",
+   "kaynak": "https://www.tradingnews.com/news/gold-xau-usd-holds-3782-into-fed-hike-close-above-3823-opens-3980-usd-target"
+  },
   {
    "kim": "Edward Meir (Marex, 9 Aralık)",
    "gorus": "Piyasalar fiyata net yön veremeyecek kadar dengesiz olduğu için aralığa girerken altında nötr olduklarını söylüyor.",
@@ -102,11 +107,6 @@
    "kim": "Bank of America",
    "gorus": "2027 altın hedefini düşürdü; ortalama 4.438 dolar bekliyor, 5.000 dolara dönüş için Fed artışlarının bitmesini şart görüyor.",
    "kaynak": "https://www.thestreet.com/investing/bank-of-america-cuts-gold-price-target-for-2027"
-  },
-  {
-   "kim": "UBS ve Goldman Sachs (25 Kasım, investingLive)",
-   "gorus": "UBS 2027 sonu için 5.000 dolar, Goldman 4.650 dolar hedefliyor; Goldman kısa vadede yükselen faiz beklentilerinin altını yavaşlatabileceğini söylüyor.",
-   "kaynak": "https://investinglive.com/commodities/ubs-sees-gold-at-5-000-by-end-2027-well-above-goldman-s-4-650-call/"
   }
  ],
  "takvim": [
