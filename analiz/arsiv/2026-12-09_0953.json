@@ -1,0 +1,145 @@
+{
+ "olusturma": "2026-12-09T09:53:06+00:00",
+ "ozet": "Gram altın bu akşamki Fed kararı öncesinde yaklaşık 6.205 TL'de (grafik verisi), kısa ortalamaların hemen altında ve dar bantta; son 24 saatte %0,75 geriledi. Güçlü dolar ve %5 civarındaki ABD faizi baskı yapıyor; Fed'in 2027 faiz sinyali, perşembe günkü TCMB kararı ve ABD enflasyonu görülmeden net yön beklenmiyor.",
+ "vadeler": {
+  "kisa": {
+   "yon": "yatay",
+   "guven": 40,
+   "yorum": "Fiyat 6.220 ve 6.210 TL'deki kısa ortalamaların biraz altına inmiş, teknik tablo aşağı yönlü ama Fed kararı öncesi hareket sınırlı. 25 baz puanlık artış büyük ölçüde fiyatlandığı için yönü Fed'in 2027 faiz sinyali belirleyecek; bu yüzden yatay görüş korunuyor, güven düşük.",
+   "hedef": "6.195-6.310 TL bandı (destek 6.196 ve 6.094, direnç 6.222 ve 6.272 TL)",
+   "iptal": "6.055 TL altında kalıcı kapanış (aşağı) veya 6.335 TL üzerinde kalıcı kapanış (yukarı)"
+  },
+  "orta": {
+   "yon": "asagi",
+   "guven": 45,
+   "yorum": "Fiyat orta vadeli ortalamaların (yaklaşık 6.313 ve 6.368 TL) altında; güçlü dolar, yüksek faiz ve fon çıkışları baskıyı destekliyor. Merkez bankası alımları, hafiflemiş fon pozisyonları ve bu vadedeki zayıf tahmin karnesi (9'da 2) güveni sınırlıyor.",
+   "hedef": "5.940 TL; kırılırsa yıl içi dip ~5.580 TL",
+   "iptal": "6.375 TL üzerinde kalıcı kapanış veya Fed'in sıkılaşma beklentisini belirgin geri çekmesi"
+  },
+  "uzun": {
+   "yon": "yatay",
+   "guven": 40,
+   "yorum": "Teknik tablo aşağıyı gösterse de merkez bankası alımları ve yüksek banka hedefleri destek veriyor; görüş değişmedi. Fon çıkışları ve faiz yolundaki belirsizlik yukarı görüşe geçmeyi engelliyor.",
+   "hedef": "Geniş bant: yaklaşık 5.580-7.355 TL",
+   "iptal": "5.580 TL altında kalıcı kırılma (aşağı) veya 7.355 TL üzeri (yukarı)"
+  }
+ },
+ "ana_senaryo": "Gram akşamki Fed kararına kadar dar bantta kalır; ardından 2027 faiz projeksiyonları ve Fed Başkanı Warsh'ın tonu yönü belirler. Beklenenden sert bir tablo gelirse 6.196 TL, ardından 6.095 ve 5.940 TL denenebilir.",
+ "alternatif_senaryo": "Piyasa 2027 için yaklaşık iki artış daha fiyatlıyor; Fed bundan daha az artış ima ederse dolar zayıflayabilir. ABD enflasyonu da yukarı sürpriz yapmazsa gram 6.335 TL'yi aşıp 6.535 TL direncine yönelebilir.",
+ "haberler": [
+  {
+   "baslik": "Altın Fed kararı öncesi sakin ve hafif aşağıda",
+   "etki": "notr",
+   "kaynak": "Business Recorder (9 Aralık)",
+   "url": "https://www.brecorder.com/news/40452763/gold-subdued-as-us-fed-rate-decision-looms",
+   "yorum": "Spot ons 3.756 dolar civarında; piyasa 25 baz puan artışa %95, 50 baz puana %5 olasılık veriyor. Beklenen artışın kendisi gramda büyük hareket yaratmayabilir."
+  },
+  {
+   "baslik": "Dolar 21 ayın zirvesine yakın",
+   "etki": "negatif",
+   "kaynak": "The Korea Times (8 Aralık)",
+   "url": "https://www.koreatimes.co.kr/world/20261209/us-dollar-holds-near-21-month-high-as-markets-await-fed-decision",
+   "yorum": "Dolar endeksi 104,69; geçen cuma 105,31 ile Mart 2025'ten beri en yükseği görmüştü ve piyasa 25 baz puan artışa neredeyse kesin gözüyle bakıyor. Güçlü dolar onsu, dolayısıyla gramı baskılıyor."
+  },
+  {
+   "baslik": "Büyük fonlar altında satış yönlü pozisyonu artırdı",
+   "etki": "negatif",
+   "kaynak": "CFTC (1 Aralık haftası)",
+   "url": "https://www.cftc.gov/files/dea/cotarchives/2026/futures/deacmxsf120126.htm",
+   "yorum": "Spekülatif alış kontratı 205.002 (+2.295), satış kontratı 53.764 (+8.406); net alış yaklaşık 151 bine geriledi. İştah zayıflıyor, ancak net pozisyon hâlâ alış tarafında."
+  },
+  {
+   "baslik": "Altın fonlarından kasımda 1,6 milyar dolar çıkış",
+   "etki": "negatif",
+   "kaynak": "KuCoin News (Dünya Altın Konseyi verisi, 8 Aralık)",
+   "url": "https://www.kucoin.com/news/flash/global-gold-etfs-see-1-6b-outflow-in-november-ending-continuous-net-inflows",
+   "yorum": "Fonlardaki altın 21 ton azalarak 4.254 tona indi. Yatırım talebindeki zayıflama ons ve gramın yukarı hareketini sınırlıyor."
+  },
+  {
+   "baslik": "Çin 25. ayda da altın aldı",
+   "etki": "pozitif",
+   "kaynak": "Kitco (7 Aralık)",
+   "url": "https://www.kitco.com/news/article/2026-12-07/china-extends-gold-buying-streak-25-months-central-bank-demand-remains",
+   "yorum": "Merkez bankası kasımda yaklaşık 20 ton ekleyerek rezervini 2.455 tona çıkardı. Ons için orta-uzun vadeli destek."
+  },
+  {
+   "baslik": "Hürmüz çevresinde gemi saldırıları sürüyor",
+   "etki": "notr",
+   "kaynak": "gCaptain (Bloomberg, 8 Aralık)",
+   "url": "https://gcaptain.com/261812-2/",
+   "yorum": "İran neredeyse her gün füze ve İHA saldırısı düzenliyor; Brent 90 dolar civarında. Gerilim güvenli liman talebini artırabilir, ama pahalı petrol faiz baskısını da yükseltir."
+  },
+  {
+   "baslik": "TCMB'de gözler faizden çok repo ihalelerinde",
+   "etki": "notr",
+   "kaynak": "Investing.com Türkiye (7 Aralık)",
+   "url": "https://tr.investing.com/analysis/fed-faiz-artrrsa-tcmb-bekler-mi-mevduat-altn-ve-borsa-200507439",
+   "yorum": "Politika faizinin %36'da kalması bekleniyor; durdurulan haftalık repo ihalelerinin yeniden açılıp açılmayacağı izlenecek. Dolar/TL 51,08 civarında sakin, kurdan grama şimdilik sınırlı etki var."
+  }
+ ],
+ "trader_gorusleri": [
+  {
+   "kim": "Edward Meir (Marex, 9 Aralık)",
+   "gorus": "Piyasalar fiyata net yön veremeyecek kadar dengesiz olduğu için aralığa girerken altında nötr olduklarını söylüyor.",
+   "kaynak": "https://www.brecorder.com/news/40452763/gold-subdued-as-us-fed-rate-decision-looms"
+  },
+  {
+   "kim": "Rhona O'Connell (StoneX, 7 Aralık)",
+   "gorus": "Dip oluşumu işaretleri görüyor; altın görüşünü olumsuzdan nötre çevirdi. Cuma yükselişinin bir kısmını açık pozisyon kapatmaya bağlıyor.",
+   "kaynak": "https://www.stonex.com/en/insights/precious-metals-stonex-bullion-weekly-round-up-120726-crypto-led-rout-boosts-gold-for-now/"
+  },
+  {
+   "kim": "Ross Maxwell (VT Markets, 8 Aralık)",
+   "gorus": "Onsta direnç 3.850, destek 3.700 dolar. Fed 2027 için daha sert bir yol gösterirse 3.600 dolara doğru baskı olabilir.",
+   "kaynak": "https://www.brecorder.com/news/40452596/gold-holds-steady-as-markets-await-fed-decision"
+  },
+  {
+   "kim": "İslam Memiş (7 Aralık)",
+   "gorus": "Onsta 3.700 dolar destek, 4.000 dolar direnç; gramda 6.000-6.650 TL aralığının izlenebileceğini söylüyor.",
+   "kaynak": "https://www.yatirimx.com.tr/piyasa/islam-memisten-altin-uyarisi-3700-ve-4000-dolar-detayi/29342"
+  },
+  {
+   "kim": "Bank of America",
+   "gorus": "2027 altın hedefini düşürdü; ortalama 4.438 dolar bekliyor, 5.000 dolara dönüş için Fed artışlarının bitmesini şart görüyor.",
+   "kaynak": "https://www.thestreet.com/investing/bank-of-america-cuts-gold-price-target-for-2027"
+  },
+  {
+   "kim": "UBS (1 Aralık)",
+   "gorus": "2026 yıl sonu hedefini 4.500'den 4.250 dolara, 2027 ortalamasını 4.800'den 4.600 dolara indirdi; 2027 yıl sonu hedefi 5.000 dolar. Yüksek reel faiz ve dolar gücünü gerekçe gösteriyor, ETF girişlerini henüz erken buluyor.",
+   "kaynak": "https://www.kitco.com/news/article/2026-12-01/golds-disappointing-year-prompts-ubs-cut-year-end-price-forecast-4250oz"
+  }
+ ],
+ "takvim": [
+  {
+   "zaman": "Çar 9 Ara 22:00",
+   "olay": "Fed faiz kararı ve projeksiyonlar (25 baz puan artış bekleniyor)",
+   "onem": "yuksek"
+  },
+  {
+   "zaman": "Çar 9 Ara 22:30",
+   "olay": "Fed Başkanı Warsh basın toplantısı",
+   "onem": "yuksek"
+  },
+  {
+   "zaman": "Per 10 Ara 14:00",
+   "olay": "TCMB faiz kararı (AA anketi: %36'da sabit)",
+   "onem": "yuksek"
+  },
+  {
+   "zaman": "Per 10 Ara 16:30",
+   "olay": "ABD Kasım TÜFE (WSJ anketi: aylık manşet -%0,1, çekirdek +%0,3)",
+   "onem": "yuksek"
+  },
+  {
+   "zaman": "Cum 11 Ara 10:00",
+   "olay": "Türkiye cari işlemler dengesi ve TCMB Piyasa Katılımcıları Anketi",
+   "onem": "orta"
+  }
+ ],
+ "riskler": [
+  "Fed'in 50 baz puan artırması ya da beklenenden sert veya yumuşak ton kullanması",
+  "Hürmüz ve Körfez'de saldırıların büyümesi veya sürpriz diplomatik adımla petrol ve altında ani hareket",
+  "TCMB rezervlerindeki erimenin kurda ani hareket doğurması",
+  "Grafik fiyatı (vadeli ons) spot fiyattan yüksek seyrettiği için ekrandaki TL seviyeleri Kapalıçarşı'dan sapabilir"
+ ]
+}

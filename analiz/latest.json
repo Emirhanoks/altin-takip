@@ -1,18 +1,18 @@
 {
- "olusturma": "2026-12-09T06:53:28+00:00",
- "ozet": "Gram altın bu akşamki Fed kararı öncesinde grafik fiyatıyla yaklaşık 6.235 TL'de, dar bantta ve kısa ortalamaların hemen üzerinde; spot ons 3.756 dolar civarında seyrediyor. Güçlü dolar ve %5 üzerindeki ABD faizi baskı yapıyor; Fed'in 2027 faiz sinyali, TCMB ve ABD enflasyonu görülmeden net yön beklenmiyor.",
+ "olusturma": "2026-12-09T09:53:06+00:00",
+ "ozet": "Gram altın bu akşamki Fed kararı öncesinde yaklaşık 6.205 TL'de (grafik verisi), kısa ortalamaların hemen altında ve dar bantta; son 24 saatte %0,75 geriledi. Güçlü dolar ve %5 civarındaki ABD faizi baskı yapıyor; Fed'in 2027 faiz sinyali, perşembe günkü TCMB kararı ve ABD enflasyonu görülmeden net yön beklenmiyor.",
  "vadeler": {
   "kisa": {
    "yon": "yatay",
-   "guven": 35,
-   "yorum": "Fiyat 6.220-6.209 TL'deki kısa ortalamaların biraz üzerinde, teknik tablo hafif yukarı; ancak Fed kararı öncesi hareket sınırlı. 25 baz puanlık artış neredeyse tamamen fiyatlandığı için yönü Fed'in 2027 faiz sinyali belirleyecek.",
-   "hedef": "6.195-6.310 TL bandı (yakın destek 6.222 ve 6.196, direnç 6.272 ve 6.309 TL)",
+   "guven": 40,
+   "yorum": "Fiyat 6.220 ve 6.210 TL'deki kısa ortalamaların biraz altına inmiş, teknik tablo aşağı yönlü ama Fed kararı öncesi hareket sınırlı. 25 baz puanlık artış büyük ölçüde fiyatlandığı için yönü Fed'in 2027 faiz sinyali belirleyecek; bu yüzden yatay görüş korunuyor, güven düşük.",
+   "hedef": "6.195-6.310 TL bandı (destek 6.196 ve 6.094, direnç 6.222 ve 6.272 TL)",
    "iptal": "6.055 TL altında kalıcı kapanış (aşağı) veya 6.335 TL üzerinde kalıcı kapanış (yukarı)"
   },
   "orta": {
    "yon": "asagi",
    "guven": 45,
-   "yorum": "Fiyat orta vadeli ortalamaların (yaklaşık 6.315 ve 6.370 TL) altında; güçlü dolar, yüksek faiz ve fon çıkışları baskıyı destekliyor. Merkez bankası alımları, hafiflemiş fon pozisyonları ve bu vadedeki zayıf tahmin karnesi (8'de 2) güveni sınırlıyor.",
+   "yorum": "Fiyat orta vadeli ortalamaların (yaklaşık 6.313 ve 6.368 TL) altında; güçlü dolar, yüksek faiz ve fon çıkışları baskıyı destekliyor. Merkez bankası alımları, hafiflemiş fon pozisyonları ve bu vadedeki zayıf tahmin karnesi (9'da 2) güveni sınırlıyor.",
    "hedef": "5.940 TL; kırılırsa yıl içi dip ~5.580 TL",
    "iptal": "6.375 TL üzerinde kalıcı kapanış veya Fed'in sıkılaşma beklentisini belirgin geri çekmesi"
   },
@@ -104,9 +104,9 @@
    "kaynak": "https://www.thestreet.com/investing/bank-of-america-cuts-gold-price-target-for-2027"
   },
   {
-   "kim": "UBS ve Goldman Sachs (19 Kasım tarihli haber)",
-   "gorus": "2027 için UBS 5.000 dolar öngörüyor, Goldman hedefini 4.650 dolara indirdi.",
-   "kaynak": "https://www.exchangerates.org.uk/news/47814/2026-11-19-2027-gold-price-forecast-ubs-sees-5-000-goldman-cuts-to-4-650.html"
+   "kim": "UBS (1 Aralık)",
+   "gorus": "2026 yıl sonu hedefini 4.500'den 4.250 dolara, 2027 ortalamasını 4.800'den 4.600 dolara indirdi; 2027 yıl sonu hedefi 5.000 dolar. Yüksek reel faiz ve dolar gücünü gerekçe gösteriyor, ETF girişlerini henüz erken buluyor.",
+   "kaynak": "https://www.kitco.com/news/article/2026-12-01/golds-disappointing-year-prompts-ubs-cut-year-end-price-forecast-4250oz"
   }
  ],
  "takvim": [
