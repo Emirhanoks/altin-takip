@@ -1,12 +1,12 @@
 {
- "olusturma": "2026-12-10T16:03:41+00:00",
- "ozet": "Fed'in 25 baz puanlık artışı ve 2027 için en az iki artış sinyali sonrası ons sert geriledi (15:35 UTC itibarıyla spot 3.740 doların altında); gram altın yaklaşık 6.140 TL (spot ons ve 51,09 kurla hesap). TCMB faizi %36'da tuttu, ABD enflasyonu beklentiye paralel geldi. 6.196 TL desteği aşağı kırıldığı için kısa vadeli görüş yataydan aşağıya döndü.",
+ "olusturma": "2026-12-10T18:50:38+00:00",
+ "ozet": "Fed'in faiz artışı ve 2027 için yeni artış sinyali sonrası satış sürdü: spot ons 18:50 UTC'de yaklaşık 3.736 dolar (günlük -%2,7), gram altın 51,09 kurla hesapla yaklaşık 6.135 TL. Fiyat 6.140 TL desteğinde; görüş bir önceki analizle aynı: kısa ve orta vade aşağı, uzun vade yatay.",
  "vadeler": {
   "kisa": {
    "yon": "asagi",
    "guven": 52,
-   "yorum": "Fed sonrası satış, güçlü dolar ve %5'e yakın ABD faizi teknik tablonun aşağı sinyaliyle aynı yönde. Düşüş çok hızlı olduğu için tepki yükselişi olasılığı var, güven bu yüzden sınırlı.",
-   "hedef": "6.140 TL altı kalıcılaşırsa 6.000-6.100 TL bölgesi",
+   "yorum": "Güçlü dolar, %5'e yakın ABD faizi ve teknik tablo aşağıyı gösteriyor. Düşüş hızlı olduğu ve fiyat 3.735-3.750 dolarlık destekte bulunduğu için tepki yükselişi olasılığı da var.",
+   "hedef": "6.140 TL altı kalıcılaşırsa 6.040-6.095 TL bölgesi",
    "iptal": "6.270 TL üzerinde kalıcı kapanış (onsta yaklaşık 3.820 dolar üstü)"
   },
   "orta": {
@@ -24,8 +24,8 @@
    "iptal": "5.580 TL altında kalıcı kırılma (aşağı) veya 7.355 TL üzeri (yukarı)"
   }
  },
- "ana_senaryo": "Gram, Fed sonrası baskıyla 6.200 TL altında zayıf seyreder. Onsta 3.735 doların altı kalıcılaşır, dolar ve ABD faizi yüksek kalırsa 3.680-3.695 dolar, yani gramda kabaca 6.050-6.070 TL denenebilir.",
- "alternatif_senaryo": "Satış aşırıya kaçtıysa ve ons 3.800-3.820 doların üzerinde kapanırsa gram 6.270-6.310 TL'ye tepki verebilir. ABD faizlerinde geri çekilme veya Körfez'de gerilimin sıçraması tetikleyici olabilir.",
+ "ana_senaryo": "Gram, Fed sonrası baskıyla 6.200 TL altında zayıf seyreder. Onsta 3.735 dolar kalıcı kırılır ve dolar güçlü kalırsa 3.680-3.695 dolar, yani gramda kabaca 6.045-6.070 TL denenebilir.",
+ "alternatif_senaryo": "3.735 dolar civarı tutunur ve ons 3.800-3.820 doların üzerine dönerse gram 6.240-6.275 TL'ye tepki verebilir. Zayıf ABD verisi, faizlerde geri çekilme veya Körfez'de gerilimin sıçraması tetikleyici olabilir.",
  "haberler": [
   {
    "baslik": "Fed faizi %4,00-4,25'e çıkardı, 2027 için yeni artışlar işaret edildi",
@@ -35,11 +35,11 @@
    "yorum": "2027 sonu medyan faiz tahmini %4,6, yani en az iki artış daha. Ons karar sonrası 3.850 dolara çıkıp geri döndü; faiz getirisi olmayan altın için baskı."
   },
   {
-   "baslik": "Ons gün içinde 100 dolardan fazla düştü",
+   "baslik": "Ons altında günlük kayıp %2,7'ye ulaştı",
    "etki": "negatif",
-   "kaynak": "PANews (10 Aralık, 15:35 UTC)",
-   "url": "https://panews.io/articles/01a26098-16c9-718d-be88-8d8b07614543",
-   "yorum": "Spot ons 3.740 doların altına indi (günlük -%2,45), gümüş %6 geriledi. Kur yataya yakınsa düşüş grama neredeyse aynen yansır."
+   "kaynak": "JM Bullion (10 Aralık, 18:50 UTC)",
+   "url": "https://www.jmbullion.com/charts/gold-price/",
+   "yorum": "Spot ons yaklaşık 3.736 dolar, günlük kayıp 105 dolar. Kur yatay olduğu için düşüş grama büyük ölçüde yansıyor."
   },
   {
    "baslik": "ABD TÜFE beklentiye paralel: yıllık %3,7, çekirdek %2,9",
@@ -56,11 +56,11 @@
    "yorum": "Karar beklentiyle uyumlu; enflasyon bozulursa ek sıkılaşma mesajı verildi. Gramda belirleyici yine ons."
   },
   {
-   "baslik": "TCMB brüt rezervi 140,2 milyar dolara yükseldi",
-   "etki": "notr",
-   "kaynak": "Politikam (TCMB verisi, 10 Aralık)",
-   "url": "https://www.politikam.com/merkez-bankasi-rezervleri-10-aralik-2026-tcmb-altin-doviz-rezervleri",
-   "yorum": "4 Aralık haftasında yaklaşık 3,5 milyar dolar artış var; altın rezervi %0,6 azaldı. Kurda ani sıçrama riskini bir miktar azaltır."
+   "baslik": "Altın ETF'lerinde kasımda 1,6 milyar dolar çıkış",
+   "etki": "negatif",
+   "kaynak": "Dünya Altın Konseyi",
+   "url": "https://www.gold.org/goldhub/research/gold-etfs-holdings-and-flows/2026/12",
+   "yorum": "Dört aylık giriş serisi bitti, varlıklar 21 ton azaldı. Yılbaşından beri giriş hâlâ 40 milyar dolar, yani uzun vadeli talep tamamen dönmüş değil."
   },
   {
    "baslik": "Hürmüz'de gerilim ve çifte abluka sürüyor",
@@ -79,9 +79,14 @@
  ],
  "trader_gorusleri": [
   {
+   "kim": "UBS",
+   "gorus": "2027 sonu ons hedefi 5.000 dolar; merkez bankası alımları, yüksek kamu borcu ve jeopolitik belirsizliği gerekçe gösteriyor, yüksek faiz ve güçlü doları risk sayıyor (25 Kasım).",
+   "kaynak": "https://investinglive.com/commodities/ubs-sees-gold-at-5-000-by-end-2027-well-above-goldman-s-4-650-call/"
+  },
+  {
    "kim": "Goldman Sachs",
-   "gorus": "2027 sonu ons hedefini 4.650 dolara indirdi (önce 5.400); merkez bankası alımlarının sürmesini varsayıyor. Aynı habere göre UBS 5.000, Morgan Stanley 5.250 dolar bekliyor.",
-   "kaynak": "https://en.cryptonomist.ch/2026/12/10/goldman-sachs-gold-price-2/"
+   "gorus": "2027 sonu ons hedefi 4.650 dolar; kısa vadede yüksek faiz beklentisinin baskı yaptığını, zamanla merkez bankası alımlarının ağır basacağını düşünüyor.",
+   "kaynak": "https://investinglive.com/commodities/ubs-sees-gold-at-5-000-by-end-2027-well-above-goldman-s-4-650-call/"
   },
   {
    "kim": "ANZ",
@@ -99,9 +104,9 @@
    "kaynak": "https://www.mitrade.com/insights/commodity-analysis/gold/gold-whipsaws-after-fed-rate-hike"
   },
   {
-   "kim": "İslam Memiş (Fed kararı öncesi sözleri)",
-   "gorus": "Gramda 6.000-6.650 TL aralığını, onsta 3.700 dolar destek ve 4.000 dolar direncini izliyor.",
-   "kaynak": "https://www.haberkenti.com/islam-memisten-fed-sonrasi-altin-degerlendirmesi-gram-altinda-6-bin-650-tl-detayi"
+   "kim": "İslam Memiş",
+   "gorus": "Fed artışının büyük ölçüde fiyatlandığını söylüyor; onsta 3.700 dolar desteğini izliyor, 3.500 dolara kadar satış olasılığını dışlamıyor ve küçük yatırımcıyı kısa vadeli işlemlere karşı uyarıyor.",
+   "kaynak": "https://dokuzeylul.com/islam-memisten-fed-faizi-sonrasi-yatirimcilara-kritik-uyari-aman-dikkat"
   }
  ],
  "takvim": [
@@ -119,12 +124,27 @@
    "zaman": "Çar 16 Ara 16:30",
    "olay": "ABD Kasım perakende satışlar",
    "onem": "orta"
+  },
+  {
+   "zaman": "Per 17 Ara 15:00",
+   "olay": "İngiltere Merkez Bankası faiz kararı",
+   "onem": "orta"
+  },
+  {
+   "zaman": "Per 17 Ara 16:15",
+   "olay": "Avrupa Merkez Bankası faiz kararı",
+   "onem": "yuksek"
+  },
+  {
+   "zaman": "Cum 18 Ara sabah",
+   "olay": "Japonya Merkez Bankası faiz kararı",
+   "onem": "orta"
   }
  ],
  "riskler": [
   "Sert düşüşün ardından tepki alımı veya açık pozisyon kapatma",
   "Hürmüz ve Körfez'de çatışmanın büyümesi ya da sürpriz diplomatik adımla petrol ve altında ani hareket",
-  "Gelecek hafta beklenen Avrupa, İngiltere ve Japonya merkez bankası kararlarının dolar üzerinden altını oynatması",
-  "Grafik fiyatı (vadeli ons) spot fiyattan yüksek olduğu için ekrandaki TL seviyeleri Kapalıçarşı'dan sapabilir"
+  "Gelecek haftaki Avrupa, İngiltere ve Japonya merkez bankası kararlarının dolar üzerinden altını oynatması",
+  "Buradaki TL seviyeleri hesaplanan değerdir; Kapalıçarşı fiyatı sapabilir"
  ]
 }
