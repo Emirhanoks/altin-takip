@@ -1,52 +1,56 @@
 {
-  "zaman": "2026-12-10T18:51:05+00:00",
-  "gram": 6147.17,
-  "ons": 3742.1,
-  "kur": 51.0939,
-  "son_veri_zamani": "2026-12-10T18:00:00+00:00",
+  "zaman": "2026-12-10T21:56:36+00:00",
+  "gram": 6091.41,
+  "ons": 3705.2,
+  "kur": 51.1346,
+  "son_veri_zamani": "2026-12-10T21:00:00+00:00",
   "piyasa_kapali": false,
   "degisim": {
-    "3s": -0.42,
-    "24s": -1.65,
-    "7g": -0.6,
-    "30g": -5.52,
-    "1y": 6.36
+    "3s": -0.74,
+    "24s": -3.81,
+    "7g": -0.92,
+    "30g": -6.38,
+    "1y": 5.4
   },
   "yil_ici_zirve": 7795.97,
   "yil_ici_dip": 5579.58,
   "baglam": {
     "dolar_endeksi": {
-      "son": 105.506,
-      "gunluk_degisim_yuzde": 0.82,
-      "aylik_degisim_yuzde": 3.2
+      "son": 105.705,
+      "gunluk_degisim_yuzde": 1.01,
+      "aylik_degisim_yuzde": 3.4
     },
     "abd_10y_faiz": {
-      "son": 4.919,
-      "gunluk_degisim_yuzde": -0.36,
-      "aylik_degisim_yuzde": -1.28
+      "son": 4.929,
+      "gunluk_degisim_yuzde": -0.16,
+      "aylik_degisim_yuzde": -1.08
     },
     "gumus_ons": {
-      "son": 44.22,
-      "gunluk_degisim_yuzde": -2.74,
-      "aylik_degisim_yuzde": -13.47
+      "son": 43.35,
+      "gunluk_degisim_yuzde": -4.66,
+      "aylik_degisim_yuzde": -15.17
     },
     "brent": {
-      "son": 89.86,
-      "gunluk_degisim_yuzde": 0.18,
-      "aylik_degisim_yuzde": -1.78
+      "son": 89.58,
+      "gunluk_degisim_yuzde": -0.13,
+      "aylik_degisim_yuzde": -2.09
     },
     "sp500": {
-      "son": 7078.71,
-      "gunluk_degisim_yuzde": -2.47,
-      "aylik_degisim_yuzde": -5.88
+      "son": 7046.5698,
+      "gunluk_degisim_yuzde": -2.91,
+      "aylik_degisim_yuzde": -6.31
     },
     "vix": {
-      "son": 26.34,
-      "gunluk_degisim_yuzde": 27.06,
-      "aylik_degisim_yuzde": 50.6
+      "son": 26.23,
+      "gunluk_degisim_yuzde": 26.53,
+      "aylik_degisim_yuzde": 49.97
     }
   },
-  "kapalicarsi": null,
+  "kapalicarsi": {
+    "alis": 6055.28,
+    "satis": 6056.32,
+    "kaynak": "finans.truncgil.com"
+  },
   "teknik": {
     "kisa": {
       "yon": "asagi",
@@ -59,21 +63,21 @@
         "kısa ortalama düşüyor",
         "MACD negatif"
       ],
-      "rsi": 35.4,
-      "macd_hist": -11.572,
-      "ema20": 6217.57,
-      "ema50": 6228.4,
+      "rsi": 29.1,
+      "macd_hist": -15.229,
+      "ema20": 6186.75,
+      "ema50": 6213.74,
       "seviyeler": {
         "destek": [
-          6093.89,
-          6056.73
+          6056.73,
+          5992.17
         ],
         "direnc": [
-          6198.03,
-          6267.63
+          6139.9,
+          6198.03
         ],
         "direnc_projeksiyon": false,
-        "atr": 45.6
+        "atr": 42.24
       }
     },
     "orta": {
@@ -87,10 +91,10 @@
         "kısa ortalama düşüyor",
         "MACD pozitif"
       ],
-      "rsi": 48.1,
-      "macd_hist": 46.708,
-      "ema50": 6307.6,
-      "ema200": 6366.39,
+      "rsi": 45.8,
+      "macd_hist": 43.149,
+      "ema50": 6305.42,
+      "ema200": 6365.84,
       "seviyeler": {
         "destek": [
           5940.96,
@@ -101,7 +105,7 @@
           6534.76
         ],
         "direnc_projeksiyon": false,
-        "atr": 184.73
+        "atr": 188.81
       }
     },
     "uzun": {
@@ -115,10 +119,10 @@
         "kısa ortalama düşüyor",
         "MACD negatif"
       ],
-      "rsi": 44.7,
-      "macd_hist": -76.727,
-      "ema20": 6393.87,
-      "ema50": 6267.21,
+      "rsi": 43.8,
+      "macd_hist": -80.286,
+      "ema20": 6388.56,
+      "ema50": 6265.02,
       "seviyeler": {
         "destek": [
           5900.11
@@ -128,22 +132,22 @@
           7795.97
         ],
         "direnc_projeksiyon": false,
-        "atr": 361.7
+        "atr": 365.43
       }
     }
   },
   "karne": {
     "kisa": {
-      "toplam": 164,
+      "toplam": 165,
       "dogru": 75,
-      "son_20_dogru": 14,
+      "son_20_dogru": 13,
       "son_20_toplam": 20
     },
     "orta": {
-      "toplam": 10,
+      "toplam": 11,
       "dogru": 2,
       "son_20_dogru": 2,
-      "son_20_toplam": 10
+      "son_20_toplam": 11
     },
     "uzun": {
       "toplam": 0,
