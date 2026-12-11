@@ -1,83 +1,83 @@
 {
-  "zaman": "2026-12-11T15:51:17+00:00",
-  "gram": 6124.51,
-  "ons": 3720.4,
-  "kur": 51.2024,
-  "son_veri_zamani": "2026-12-11T15:00:00+00:00",
+  "zaman": "2026-12-11T18:55:02+00:00",
+  "gram": 6170.82,
+  "ons": 3748.6,
+  "kur": 51.2015,
+  "son_veri_zamani": "2026-12-11T18:00:00+00:00",
   "piyasa_kapali": false,
   "degisim": {
-    "3s": -0.46,
-    "24s": -0.79,
-    "7g": -0.56,
-    "30g": -5.16,
-    "1y": 3.65
+    "3s": 0.88,
+    "24s": 0.55,
+    "7g": -0.71,
+    "30g": -4.45,
+    "1y": 4.43
   },
   "yil_ici_zirve": 7795.97,
   "yil_ici_dip": 5579.58,
   "baglam": {
     "dolar_endeksi": {
-      "son": 105.426,
-      "gunluk_degisim_yuzde": -0.23,
-      "aylik_degisim_yuzde": 2.44
+      "son": 105.527,
+      "gunluk_degisim_yuzde": -0.14,
+      "aylik_degisim_yuzde": 2.54
     },
     "abd_10y_faiz": {
-      "son": 4.861,
-      "gunluk_degisim_yuzde": -1.38,
-      "aylik_degisim_yuzde": -2.74
+      "son": 4.887,
+      "gunluk_degisim_yuzde": -0.85,
+      "aylik_degisim_yuzde": -2.22
     },
     "gumus_ons": {
-      "son": 43.015,
-      "gunluk_degisim_yuzde": -2.02,
-      "aylik_degisim_yuzde": -17.09
+      "son": 43.8,
+      "gunluk_degisim_yuzde": -0.23,
+      "aylik_degisim_yuzde": -15.58
     },
     "brent": {
-      "son": 82.7,
-      "gunluk_degisim_yuzde": -8.29,
-      "aylik_degisim_yuzde": -10.85
+      "son": 83.32,
+      "gunluk_degisim_yuzde": -7.61,
+      "aylik_degisim_yuzde": -10.18
     },
     "sp500": {
-      "son": 7081.4302,
-      "gunluk_degisim_yuzde": 0.49,
-      "aylik_degisim_yuzde": -7.06
+      "son": 7105.1001,
+      "gunluk_degisim_yuzde": 0.83,
+      "aylik_degisim_yuzde": -6.75
     },
     "vix": {
-      "son": 24.38,
-      "gunluk_degisim_yuzde": -7.05,
-      "aylik_degisim_yuzde": 30.37
+      "son": 22.83,
+      "gunluk_degisim_yuzde": -12.96,
+      "aylik_degisim_yuzde": 22.09
     }
   },
   "kapalicarsi": {
-    "alis": 6078.88,
-    "satis": 6079.94,
+    "alis": 6129.6,
+    "satis": 6130.49,
     "kaynak": "finans.truncgil.com"
   },
   "teknik": {
     "kisa": {
-      "yon": "asagi",
-      "puan": -40,
-      "guven": 55,
+      "yon": "yukari",
+      "puan": 60,
+      "guven": 65,
       "nedenler": [
-        "fiyat EMA20 altında",
-        "fiyat EMA50 altında",
+        "fiyat EMA20 üstünde",
+        "fiyat EMA50 üstünde",
         "EMA20 < EMA50",
         "kısa ortalama yükseliyor",
         "MACD pozitif"
       ],
-      "rsi": 47.0,
-      "macd_hist": 9.142,
-      "ema20": 6134.02,
-      "ema50": 6163.81,
+      "rsi": 54.7,
+      "macd_hist": 9.767,
+      "ema20": 6141.35,
+      "ema50": 6163.58,
       "seviyeler": {
         "destek": [
-          6093.89,
-          6056.73
+          6139.9,
+          6093.89
         ],
         "direnc": [
-          6139.9,
-          6198.03
+          6197.57,
+          6267.63
         ],
         "direnc_projeksiyon": false,
-        "atr": 40.65
+        "atr": 38.01
       }
     },
     "orta": {
@@ -91,10 +91,10 @@
         "kısa ortalama düşüyor",
         "MACD pozitif"
       ],
-      "rsi": 47.1,
-      "macd_hist": 40.005,
-      "ema50": 6300.24,
-      "ema200": 6363.94,
+      "rsi": 49.2,
+      "macd_hist": 42.96,
+      "ema50": 6302.05,
+      "ema200": 6364.4,
       "seviyeler": {
         "destek": [
           5940.96,
@@ -119,10 +119,10 @@
         "kısa ortalama düşüyor",
         "MACD negatif"
       ],
-      "rsi": 44.3,
-      "macd_hist": -78.173,
-      "ema20": 6391.71,
-      "ema50": 6266.32,
+      "rsi": 45.1,
+      "macd_hist": -75.218,
+      "ema20": 6396.12,
+      "ema50": 6268.14,
       "seviyeler": {
         "destek": [
           5900.11
@@ -132,15 +132,15 @@
           7795.97
         ],
         "direnc_projeksiyon": false,
-        "atr": 369.59
+        "atr": 369.6
       }
     }
   },
   "karne": {
     "kisa": {
-      "toplam": 167,
-      "dogru": 76,
-      "son_20_dogru": 12,
+      "toplam": 169,
+      "dogru": 77,
+      "son_20_dogru": 11,
       "son_20_toplam": 20
     },
     "orta": {
