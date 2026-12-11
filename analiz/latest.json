@@ -1,11 +1,11 @@
 {
- "olusturma": "2026-12-11T15:50:50+00:00",
- "ozet": "Perşembeki sert düşüşten sonraki tepki öğleden sonra hız kesti: ons yaklaşık 3.720 dolar, gram altın 51,21 kurla kabaca 6.120 TL (İstanbul 18:30). Petroldeki sert düşüş destek verse de güçlü dolar ve Fed'in sıkılaşma beklentisi baskıyı sürdürüyor; kısa vadede dalgalı yatay seyir bekliyoruz.",
+ "olusturma": "2026-12-11T18:54:32+00:00",
+ "ozet": "Haftanın son işlem gününde altın baskı altında: ons yaklaşık 3.720 dolar, gram altın 51,20 kurla yaklaşık 6.125 TL (son veri 15:00 UTC). Güçlü dolar ve Fed'in sıkılaşma beklentisi yükselişi sınırlarken, petroldeki sert düşüş ve ABD faizindeki gerileme düşüşü frenliyor; kısa vadede 6.095-6.270 TL bandında dalgalı seyir bekliyoruz.",
  "vadeler": {
   "kisa": {
    "yon": "yatay",
    "guven": 40,
-   "yorum": "Görüşümüz değişmedi: fiyat 6.095-6.270 TL bandında, ancak alt sınıra yakın. Teknik tablo kararsız, temel baskı aşağı yönde; petrol ve ABD faizindeki gerileme ise düşüşü frenliyor.",
+   "yorum": "Görüşümüz değişmedi: fiyat 6.095-6.270 TL bandında ve alt sınıra yakın. Teknik tablo kısa vadede hafif aşağı, temel görünüm karışık; hafta sonu jeopolitik haber akışı Pazartesi açılışını belirleyebilir.",
    "hedef": "6.095-6.270 TL bandı (51,2 kurla onsta yaklaşık 3.700-3.810 dolar)",
    "iptal": "6.095 TL altında kalıcılık (aşağı) veya 6.270 TL üzerinde kalıcılık (yukarı)"
   },
