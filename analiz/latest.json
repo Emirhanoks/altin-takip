@@ -1,118 +1,106 @@
 {
- "olusturma": "2026-12-11T03:51:03+00:00",
- "ozet": "Fed'in 2027 için daha fazla faiz artışı sinyali ve güçlü dolarla satış sürüyor: ons 3.655-3.675 dolar, gram altın 51,2 kurla hesapla 6.015-6.045 TL civarında. Gram ilk hedef olan 5.990-6.000 TL'ye yaklaştı. Kısa ve orta vade aşağı, uzun vade yatay; aşırı satış nedeniyle tepki yükselişi riski yüksek.",
+ "olusturma": "2026-12-11T07:06:57+00:00",
+ "ozet": "Fed'in 2027 için faiz artışı sinyali ve 21 ayın zirvesindeki dolar baskısıyla satış sürüyor: ons yaklaşık 3.655 dolar, gram altın 51,2 kurla 6.000-6.020 TL; ilk hedef olan 5.990-6.000 TL'nin hemen üzerinde. Kısa ve orta vade aşağı, uzun vade yatay; aşırı satış nedeniyle tepki yükselişi riski yüksek.",
  "vadeler": {
   "kisa": {
    "yon": "asagi",
    "guven": 50,
-   "yorum": "Güçlü dolar, %4,9 civarındaki ABD 10 yıllık faizi ve teknik tablo baskıyı sürdürüyor. RSI (alım-satım gücü göstergesi) 27 ile aşırı satış bölgesinde olduğu için güven yüksek değil.",
+   "yorum": "Güçlü dolar, yüksek ABD faizi ve teknik tablo baskıyı sürdürüyor. RSI (alım-satım gücü göstergesi) 28 ile aşırı satış bölgesinde olduğu için güven yüksek değil.",
    "hedef": "5.990 TL, altında 5.935-5.970 TL (onsta yaklaşık 3.605-3.625 dolar)",
-   "iptal": "6.140 TL üzerinde kalıcı tutunma (51,2 kurla onsta yaklaşık 3.730 dolar); fiyat gerilediği için seviye 6.200'den çekildi"
+   "iptal": "6.140 TL üzerinde kalıcı tutunma (51,2 kurla onsta yaklaşık 3.730 dolar)"
   },
   "orta": {
    "yon": "asagi",
    "guven": 50,
-   "yorum": "Fiyat orta vadeli ortalamaların altında ve piyasa 2027'de yeni artışları fiyatlıyor. Merkez bankası alımları destek veriyor; bu vadedeki zayıf tahmin karnesi (11'de 2) güveni sınırlıyor.",
+   "yorum": "Fiyat orta vadeli ortalamaların altında ve piyasa Fed'den yeni artış bekliyor. Merkez bankası alımları destek veriyor; bu vadedeki zayıf tahmin karnesi (11'de 2) güveni sınırlıyor.",
    "hedef": "5.940 TL; kırılırsa yıl içi dip ~5.580 TL",
    "iptal": "6.375 TL üzerinde kalıcı kapanış veya Fed'in sıkılaşma beklentisini belirgin geri çekmesi"
   },
   "uzun": {
    "yon": "yatay",
    "guven": 40,
-   "yorum": "Teknik tablo aşağıyı gösterse de merkez bankası alımları ve yüksek 2027 banka hedefleri destek veriyor; görüş değişmedi. Faiz artışı beklentisi sürerken yukarı görüşe geçmek için erken.",
+   "yorum": "Dünya Altın Konseyi 2027 için ana senaryoda mevcut seviyelerin ±%5 bandını öngörüyor; bazı banka hedefleri ise belirgin daha yüksek. Teknik tablo aşağı olduğu için görüş yatay kalıyor.",
    "hedef": "Geniş bant: yaklaşık 5.580-7.355 TL",
    "iptal": "5.580 TL altında kalıcı kırılma (aşağı) veya 7.355 TL üzeri (yukarı)"
   }
  },
- "ana_senaryo": "Gram 6.095-6.140 TL altında zayıf seyreder. Ons 3.700 dolar altında kalır ve dolar güçlü kalırsa 3.625-3.600 dolar, yani gramda kabaca 5.925-5.970 TL gündeme gelir.",
+ "ana_senaryo": "Gram 6.095-6.140 TL altında zayıf seyreder. Ons 3.700 dolar altında kalır ve dolar güçlü kalırsa 3.625-3.600 dolar, yani gramda kabaca 5.940-5.970 TL, hatta biraz altı gündeme gelir.",
  "alternatif_senaryo": "Aşırı satışın ardından ons 3.700 doların üzerine döner ve 3.750'ye yürürse gram 6.150-6.170 TL'ye tepki verebilir. Tetikleyici dolarda ve ABD faizlerinde geri çekilme ya da hisse satışının güvenli liman talebine dönmesi olabilir.",
  "haberler": [
   {
-   "baslik": "Ons altın 3.700 doların altına sarktı",
+   "baslik": "Ons altın haftayı sert kayıpla kapatmaya gidiyor",
    "etki": "negatif",
-   "kaynak": "Trading Economics (11 Aralık)",
-   "url": "https://tradingeconomics.com/commodity/gold",
-   "yorum": "Ons 3.655 dolar civarında ve haftayı kayıpla kapatmaya gidiyor. Gram altını doğrudan aşağı çekiyor."
+   "kaynak": "Reuters / Business Recorder (11 Aralık)",
+   "url": "https://www.brecorder.com/news/40453148/gold-heads-for-weekly-loss-on-firm-dollar-fed-tightening-outlook",
+   "yorum": "Güçlü dolar ve Fed'den yeni artış beklentisi onsu aşağı itiyor; piyasa ocakta artışa %77 olasılık veriyor. Gram altın için doğrudan olumsuz."
   },
   {
-   "baslik": "Fed sonrası dolar 21 ayın zirvesinde, ABD borsaları sert düştü",
+   "baslik": "Dolar endeksi 105,6; ABD borsalarında ve Asya'da sert satış",
    "etki": "negatif",
-   "kaynak": "Reuters / Investing.com",
-   "url": "https://www.investing.com/news/economy-news/trading-day-stocks-sink-dollar-in-the-pink-5080572",
-   "yorum": "Piyasa 2027'de Fed'in açıkladığından fazla artış yapmasından endişeli. Güçlü dolar gram için olumsuz; hisse satışı şimdilik altına destek olmadı."
+   "kaynak": "24 TV (11 Aralık)",
+   "url": "https://yirmidort.tv/ekonomi/11-aralik-cuma-kuresel-piyasalar-negatif-seyrediyor-303395",
+   "yorum": "Dolar Mart 2025'ten beri en yüksek bölgede, ABD 10 yıllık faizi %4,89. Hisse satışı şimdilik altına güvenli liman talebi getirmiyor."
   },
   {
-   "baslik": "ABD enflasyonu beklentiye paralel: yıllık %3,7",
-   "etki": "negatif",
-   "kaynak": "USAGOLD (10 Aralık)",
-   "url": "https://www.usagold.com/daily-precious-metals-market-report-december-10-2026/",
-   "yorum": "Çekirdek enflasyon %2,9. Hedefin üzerindeki enflasyon faiz artışı beklentisini canlı tutuyor."
+   "baslik": "TCMB anketi: yıl sonu dolar/TL beklentisi 51,68",
+   "etki": "notr",
+   "kaynak": "Foreks (11 Aralık)",
+   "url": "https://www.foreks.com/haber/detay/6b1b9fd802cc4f6e734a101c/PICNEWS/tr/piyasanin-enflasyon-ve-dolar-beklentileri-belli-oldu-2027-sonunda-dolar-tl-61-89-11-12-26/",
+   "yorum": "Beklenti yıl sonuna kadar kurda sınırlı artışa işaret ediyor (şu an ~51,2). Kurun gram altına kısa vadede vereceği destek küçük kalabilir."
+  },
+  {
+   "baslik": "Dünya Altın Konseyi 2027 görünümü: ana senaryo yatay",
+   "etki": "notr",
+   "kaynak": "Dünya Altın Konseyi (10 Aralık)",
+   "url": "https://www.gold.org/news-and-events/press-releases/golds-2027-outlook-upside-potential-outweighs-downside-risks",
+   "yorum": "Ana senaryo ±%5; inatçı enflasyon ve güçlü dolarda %10 daha düşüş, ekonomide yavaşlamada %10-20 yükseliş olasılığı anlatılıyor. Merkez bankası alımlarının güçlü kalması bekleniyor."
+  },
+  {
+   "baslik": "Petrolde Orta Doğu belirsizliği sürüyor",
+   "etki": "notr",
+   "kaynak": "Reuters / Global Banking and Finance (11 Aralık)",
+   "url": "https://www.globalbankingandfinance.com/oil-falls-us-house-vote-curb-iran-war-netanyahu-ouster/",
+   "yorum": "ABD Temsilciler Meclisi'nin İran savaşını sınırlayan oylaması ve İsrail'de hükümet değişikliği petrolü aşağı çekti. Barış garanti değil; gerilim yeniden tırmanırsa fiyatlar sert tepki verebilir."
   },
   {
    "baslik": "TCMB politika faizini %36'da tuttu",
    "etki": "notr",
-   "kaynak": "GZT (10 Aralık)",
-   "url": "https://www.gzt.com/ekonomi/tcmb-aralik-2026-faiz-karari-aciklandi-politika-faizi-yuzde-36da-4288108",
+   "kaynak": "Dokuz Eylül (10 Aralık)",
+   "url": "https://dokuzeylul.com/altin-icin-kritik-cuma",
    "yorum": "Sıkı duruş kurda sakinliği destekliyor; gramın yönünü şimdilik ağırlıkla ons belirliyor."
-  },
-  {
-   "baslik": "TCMB brüt rezervi 140,25 milyar dolara çıktı",
-   "etki": "notr",
-   "kaynak": "Paratic (TCMB verisi, 4 Aralık haftası)",
-   "url": "https://paratic.com/uc-haftalik-dususun-ardindan-tcmb-rezervlerinde-toparlanma/",
-   "yorum": "Üç haftalık düşüş sona erdi. Kur tarafında oynaklık riskini azaltan bir gelişme."
-  },
-  {
-   "baslik": "Altın ETF'lerinde kasımda 1,6 milyar dolar çıkış",
-   "etki": "negatif",
-   "kaynak": "Dünya Altın Konseyi",
-   "url": "https://www.gold.org/goldhub/research/gold-etfs-holdings-and-flows/2026/12",
-   "yorum": "Yatırım fonlarından çıkış ons ve gram üzerinde baskı demek."
-  },
-  {
-   "baslik": "Çin 25. ayda da altın aldı",
-   "etki": "pozitif",
-   "kaynak": "Kitco (7 Aralık)",
-   "url": "https://www.kitco.com/news/article/2026-12-07/china-extends-gold-buying-streak-25-months-central-bank-demand-remains",
-   "yorum": "Merkez bankası talebi orta-uzun vadeli destek."
   }
  ],
  "trader_gorusleri": [
   {
-   "kim": "Bart Melek (TD Securities)",
-   "gorus": "Piyasanın iki faiz artışını daha fiyatladığını söylüyor; faizler gevşemeye başlarsa 2027 sonunda onsta 5.000 dolara dönüş olasılığını görüyor.",
-   "kaynak": "https://www.nationthailand.com/business/trading-investment/40074503"
+   "kim": "TD Securities",
+   "gorus": "Onsta 3.200-3.300 doları uzun vadeli destek bölgesi olarak gösteriyor ama ana senaryosu saymıyor.",
+   "kaynak": "https://istanbulticaretgazetesi.com/son-dakika-gram-altin-neden-dusuyor-6-bin-tlye-inen-altin-fiyati-2-gunde-sert-geriledi-yuzde-10-ihtimali-tedirgin-etti"
+  },
+  {
+   "kim": "OCBC",
+   "gorus": "Fed sıkılaşma riskinin 2027'nin ikinci çeyreği başında zirve yapmasının ardından koşulların altın lehine dönebileceğini düşünüyor.",
+   "kaynak": "https://istanbulticaretgazetesi.com/son-dakika-gram-altin-neden-dusuyor-6-bin-tlye-inen-altin-fiyati-2-gunde-sert-geriledi-yuzde-10-ihtimali-tedirgin-etti"
   },
   {
    "kim": "Mitrade analizi (11 Aralık)",
-   "gorus": "Onsta 3.625-3.640 ilk destek, altında 3.565-3.582 dolar; direnç 3.690-3.700 ve 3.800-3.820 dolar.",
+   "gorus": "Onsta 3.625-3.640 ilk destek, altında 3.565-3.582 dolar; 3.690-3.700 geri alınmadıkça kısa vade zayıf.",
    "kaynak": "https://www.mitrade.com/insights/commodity-analysis/gold/gold-breaks-trendline-sticky-us-cpi"
   },
   {
-   "kim": "İslam Memiş (Fed öncesi, 10 Aralık)",
-   "gorus": "Gram altında 6.000-6.650 TL bandı, onsta 3.700 dolar destek ve 4.000 dolar direnç. Onsta destek o tarihten sonra aşıldı.",
-   "kaynak": "https://www.haberkenti.com/islam-memisten-fed-sonrasi-altin-degerlendirmesi-gram-altinda-6-bin-650-tl-detayi"
+   "kim": "İslam Memiş (10 Aralık)",
+   "gorus": "Kısa vadeli işlemlerden uzak durulmasını söylüyor; onsta 3.700 desteği ve olası satışta 3.500 dolar. 3.700 o tarihten sonra aşıldı.",
+   "kaynak": "https://dokuzeylul.com/islam-memisten-fed-faizi-sonrasi-yatirimcilara-kritik-uyari-aman-dikkat"
   },
   {
-   "kim": "Fawad Razaqzada (FOREX.com, 2 Aralık)",
-   "gorus": "3.500 doları kritik destek sayıyor; bu seviye kırılırsa 3.000 doların hemen üzerindeki bölgenin gündeme gelebileceğini söylüyor.",
-   "kaynak": "https://www.indexbox.io/blog/gold-holds-key-support-but-faces-headwinds-into-year-end/"
-  },
-  {
-   "kim": "Metals Focus",
-   "gorus": "Altının 3-6 ay zorlanabileceğini, uzun vadeli destekleyici nedenlerin ise yerinde durduğunu düşünüyor.",
-   "kaynak": "https://www.kitco.com/news/article/2026-12-08/gold-price-could-struggle-another-3-6-months-fed-tightening-weighs-demand"
-  },
-  {
-   "kim": "Goldman Sachs ve UBS",
-   "gorus": "Goldman 2027 sonu için 4.650, UBS Aralık 2027 için 5.000 dolar hedefliyor.",
+   "kim": "Goldman Sachs, UBS, Morgan Stanley",
+   "gorus": "2027 hedefleri: Goldman yıl sonu 4.650, UBS Aralık 2027 için 5.000, Morgan Stanley 4. çeyrek için 5.250 dolar.",
    "kaynak": "https://www.roic.ai/news/gold-tumbles-over-3-as-hawkish-fed-strong-dollar-weigh-12-10-2026"
   }
  ],
  "takvim": [
   {
-   "zaman": "Cum 11 Ara 10:00",
-   "olay": "Türkiye ekim ödemeler dengesi (beklenti: 1,17 milyar dolar fazla)",
+   "zaman": "Cum 11 Ara 22:00",
+   "olay": "Fed üyesi Waller konuşuyor",
    "onem": "orta"
   },
   {
@@ -143,8 +131,8 @@
  ],
  "riskler": [
   "Sert düşüşün ardından tepki alımı veya açık pozisyon kapatma",
-  "ABD borsalarındaki satışın büyümesi altında ya güvenli liman talebi ya da nakit ihtiyacıyla ek satış yaratabilir",
-  "Jeopolitik gelişmelerde ani sıçrama veya yumuşama",
+  "Hisse satışının büyümesi altında ya güvenli liman talebi ya da nakit ihtiyacıyla ek satış yaratabilir",
+  "Orta Doğu'da gerilimin tırmanması veya yumuşaması",
   "Buradaki TL seviyeleri hesaplanan değerdir; Kapalıçarşı fiyatı sapabilir"
  ]
 }
