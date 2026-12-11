@@ -1,18 +1,18 @@
 {
- "olusturma": "2026-12-11T18:54:32+00:00",
- "ozet": "Haftanın son işlem gününde altın baskı altında: ons yaklaşık 3.720 dolar, gram altın 51,20 kurla yaklaşık 6.125 TL (son veri 15:00 UTC). Güçlü dolar ve Fed'in sıkılaşma beklentisi yükselişi sınırlarken, petroldeki sert düşüş ve ABD faizindeki gerileme düşüşü frenliyor; kısa vadede 6.095-6.270 TL bandında dalgalı seyir bekliyoruz.",
+ "olusturma": "2026-12-11T21:54:45+00:00",
+ "ozet": "Haftanın kapanışına yakın altın baskı altında ama 3.700 dolar desteğinde tutunuyor: ons yaklaşık 3.750 dolar, gram altın 51,20 kurla yaklaşık 6.170 TL. Güçlü dolar toparlanmanın önündeki en büyük engel; petroldeki sert düşüş ve ABD faizindeki gerileme ise düşüşü sınırlıyor. Hafta sonu haber akışı olmadan 6.095-6.270 TL bandında dalgalı seyir bekliyoruz.",
  "vadeler": {
   "kisa": {
    "yon": "yatay",
    "guven": 40,
-   "yorum": "Görüşümüz değişmedi: fiyat 6.095-6.270 TL bandında ve alt sınıra yakın. Teknik tablo kısa vadede hafif aşağı, temel görünüm karışık; hafta sonu jeopolitik haber akışı Pazartesi açılışını belirleyebilir.",
+   "yorum": "Görüşümüz değişmedi: fiyat 6.095-6.270 TL bandının orta-üst kısmına döndü, teknik tablo kısa vadede hafif yukarı (EMA20 üstü) ama EMA50 ve 6.197 TL direnci aşılamadı. Hafta sonu jeopolitik haber akışı Pazartesi açılışını belirleyebilir.",
    "hedef": "6.095-6.270 TL bandı (51,2 kurla onsta yaklaşık 3.700-3.810 dolar)",
    "iptal": "6.095 TL altında kalıcılık (aşağı) veya 6.270 TL üzerinde kalıcılık (yukarı)"
   },
   "orta": {
    "yon": "asagi",
    "guven": 50,
-   "yorum": "Fiyat orta vadeli ortalamaların altında ve ING de 2027 tahminini indirdi. Merkez bankası alımları destek veriyor; bu vadedeki zayıf tahmin karnesi (11'de 2) güveni sınırlıyor.",
+   "yorum": "Fiyat orta vadeli ortalamaların (EMA50 ~6.302, EMA200 ~6.364 TL) altında ve ING 2027 tahminini indirdi. Merkez bankası alımları destek veriyor; bu vadedeki zayıf tahmin karnesi (11'de 2) güveni sınırlıyor.",
    "hedef": "5.940 TL; kırılırsa yıl içi dip ~5.580 TL",
    "iptal": "6.375 TL üzerinde kalıcı kapanış veya Fed'in sıkılaşma beklentisini belirgin geri çekmesi"
   },
@@ -24,7 +24,7 @@
    "iptal": "5.580 TL altında kalıcı kırılma (aşağı) veya 7.355 TL üzeri (yukarı)"
   }
  },
- "ana_senaryo": "Ons 3.700 dolar çevresinde tutunmaya çalışır, gram 6.095-6.270 TL arasında dalgalanır; haftaya ABD üretici enflasyonu ve perakende satışları yönü belirler. Veriler güçlü gelip dolar yeniden yükselirse 5.940 TL gündeme gelir.",
+ "ana_senaryo": "Ons 3.700 dolar desteği üzerinde tutunur, gram 6.095-6.270 TL arasında dalgalanır; haftaya ABD üretici enflasyonu ve perakende satışları yönü belirler. Veriler güçlü gelip dolar yeniden yükselirse 6.095 TL altı ve ardından 5.940 TL gündeme gelir.",
  "alternatif_senaryo": "Petrol düşük kalır, dolar ve ABD faizleri geri çekilirse ons 3.720 doların üzerinde kalıcılık sağlayıp 3.840 dolara yönelebilir; bu da gramı 6.270 TL direncinin üzerine taşıyabilir.",
  "haberler": [
   {
