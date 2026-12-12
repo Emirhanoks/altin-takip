@@ -1,0 +1,145 @@
+{
+ "olusturma": "2026-12-12T12:52:58+00:00",
+ "ozet": "Hafta sonu piyasalar kapalı: hesaplanan gram yaklaşık 6.161 TL, Kapalıçarşı satışı 6.125 TL civarında. Ons, Fed'in faiz artırımı ve güçlü dolar baskısıyla haftayı kayıpla kapatsa da cuma günü toparlandı. Pazartesi açılışında Körfez'deki gerilim, hafta içinde ABD verileri ve merkez bankası kararları belirleyici olacak.",
+ "vadeler": {
+  "kisa": {
+   "yon": "yatay",
+   "guven": 40,
+   "yorum": "Görüş değişmedi: 6.198 TL direnci aşılmış, 6.096 TL desteği kırılmış değil. Kısa vadeli teknik tablo da yatay; yoğun veri haftası ve hafta sonu haberleri boşluklu açılış yaratabilir.",
+   "hedef": "6.095-6.270 TL bandı",
+   "iptal": "6.095 TL altında kalıcılık (aşağı) veya 6.270 TL üzerinde kalıcılık (yukarı)"
+  },
+  "orta": {
+   "yon": "asagi",
+   "guven": 48,
+   "yorum": "Fiyat orta vadeli ortalamaların (EMA50 ~6.302, EMA200 ~6.364 TL) altında ve yüksek ABD faizi baskı yapıyor. Bu vadedeki tahmin karnesi zayıf (12'de 2) olduğu için güven düşük tutuluyor.",
+   "hedef": "5.940 TL; kırılırsa yıl içi dip ~5.580 TL",
+   "iptal": "6.375 TL üzerinde kalıcı kapanış veya Fed'in sıkılaşma beklentisini belirgin geri çekmesi"
+  },
+  "uzun": {
+   "yon": "yatay",
+   "guven": 40,
+   "yorum": "Kurum hedeflerinin bir kısmı 2027 için bugünkü ons fiyatının belirgin üzerinde. Haftalık teknik tablo aşağı olduğu için görüş yatay kalıyor.",
+   "hedef": "Geniş bant: yaklaşık 5.580-7.355 TL",
+   "iptal": "5.580 TL altında kalıcı kırılma (aşağı) veya 7.355 TL üzeri (yukarı)"
+  }
+ },
+ "ana_senaryo": "Gram 6.095-6.270 TL arasında dalgalanır; salı ABD üretici enflasyonu ve çarşamba perakende satışlar yönü belirler. Veriler güçlü gelip dolar yeniden yükselirse önce 6.095 TL altı, ardından 5.940 TL gündeme gelir.",
+ "alternatif_senaryo": "Dolar ve ABD tahvil faizi geri çekilirse veya Körfez gerilimi güvenli liman talebi yaratırsa gram 6.198 TL'yi aşıp 6.270 TL direncine yönelebilir.",
+ "haberler": [
+  {
+   "baslik": "Riyad'a atılan iki füze engellendi",
+   "etki": "notr",
+   "kaynak": "Malay Mail (12 Aralık)",
+   "url": "https://www.malaymail.com/news/world/2026/12/12/saudi-led-coalition-shoots-down-two-houthi-missiles-targeting-riyadh/246894",
+   "yorum": "Husilerin Riyad ve Cidde için tahliye uyarısının ardından gerilim sürüyor. Güvenli liman talebi gramı destekleyebilir; petrol yükselirse faiz kaygısı ters yönde etki eder."
+  },
+  {
+   "baslik": "Kitco anketi: gelecek hafta görünümü bölünmüş",
+   "etki": "notr",
+   "kaynak": "Kitco (11 Aralık)",
+   "url": "https://www.kitco.com/news/article/2026-12-11/wall-street-still-split-golds-near-term-trajectory-after-hawkish-fed-main",
+   "yorum": "14 analistin 6'sı yükseliş, 3'ü düşüş, 5'i yatay bekliyor; 112 katılımlı bireysel ankette yükseliş diyenler %55. Güçlü bir yön sinyali yok."
+  },
+  {
+   "baslik": "Fed artırımı onsu haftalık kayba sürükledi",
+   "etki": "negatif",
+   "kaynak": "Business Recorder (11 Aralık)",
+   "url": "https://www.brecorder.com/news/40453148/gold-heads-for-weekly-loss-on-firm-dollar-fed-tightening-outlook",
+   "yorum": "Fed çeyrek puan artırdı ve 2027 için ek adım sinyali verdi; dolar 21 ayın zirvesine yakın. Yüksek faiz gramı ons üzerinden baskılıyor."
+  },
+  {
+   "baslik": "Altın ETF'lerinden kasımda 1,6 milyar dolar çıkış",
+   "etki": "negatif",
+   "kaynak": "Dünya Altın Konseyi",
+   "url": "https://www.gold.org/goldhub/research/gold-etfs-holdings-and-flows/2026/12",
+   "yorum": "Varlıklar 21 ton azalarak 4.254 tona indi ve dört aylık giriş serisi bitti. Yatırımcı talebindeki zayıflama ons üzerinden gramı baskılıyor."
+  },
+  {
+   "baslik": "TCMB rezervi 140,2 milyar dolara çıktı",
+   "etki": "notr",
+   "kaynak": "Habertürk (10 Aralık)",
+   "url": "https://www.haberturk.com/ekonomi/tcmb-rezervlerinde-artis-3933979",
+   "yorum": "4 Aralık haftasında brüt döviz rezervi 4,1 milyar dolar arttı, altın rezervi 536 milyon dolar geriledi. Güçlü döviz rezervi kurda ani hareket olasılığını azaltır."
+  },
+  {
+   "baslik": "TCMB politika faizini %36'da tuttu",
+   "etki": "notr",
+   "kaynak": "GZT (10 Aralık)",
+   "url": "https://www.gzt.com/ekonomi/tcmb-aralik-2026-faiz-karari-aciklandi-politika-faizi-yuzde-36da-4288108",
+   "yorum": "Sıkı duruşun sürmesi kurda hızlı hareket beklentisini zayıflatıyor; gramda belirleyici ağırlık onsta."
+  },
+  {
+   "baslik": "Büyük spekülatörler uzun pozisyon azalttı",
+   "etki": "negatif",
+   "kaynak": "FXStreet, COT (4 Aralık raporu)",
+   "url": "https://www.fxstreet.com/analysis/cot-report-december-4-2026-202612061817",
+   "yorum": "Net uzun pozisyon 6.111 kontrat azalarak 151.238 oldu; hâlâ 26 haftanın en yüksek bölgesinde. Düşüşte pozisyon çözülmesi baskıyı artırabilir."
+  }
+ ],
+ "trader_gorusleri": [
+  {
+   "kim": "Marc Chandler (Bannockburn)",
+   "gorus": "Onsta 3.870-3.872 dolar bölgesinin yeniden sınanmasını bekliyor; aşılırsa 4.000 dolar test edilebilir.",
+   "kaynak": "https://www.kitco.com/news/article/2026-12-11/wall-street-still-split-golds-near-term-trajectory-after-hawkish-fed-main"
+  },
+  {
+   "kim": "Alex Kuptsikevich (FxPro)",
+   "gorus": "Ilımlı düşüş bekliyor: ocağa kadar 3.425 dolar civarı, ayı senaryosu hedefi 3.350 dolar.",
+   "kaynak": "https://www.kitco.com/news/article/2026-12-11/wall-street-still-split-golds-near-term-trajectory-after-hawkish-fed-main"
+  },
+  {
+   "kim": "İslam Memiş (12 Aralık)",
+   "gorus": "Gram altında 7.250 TL'nin yaza kadar yeniden gündeme gelebileceğini, onsta 2027 sonuna kadar 4.500-4.600 doların izlenebileceğini söylüyor; 2027 ilk yarısı için baskı uyarısı yapıyor.",
+   "kaynak": "https://www.yeniasir.com.tr/ekonomi/2026/12/12/islam-memis-2027-altin-tahminini-acikladi-altinda-yeni-rekor-kapida-mi-dengeler-degisecek-mesaji"
+  },
+  {
+   "kim": "Goldman Sachs",
+   "gorus": "2027 sonu ons hedefi 4.650 dolar.",
+   "kaynak": "https://discoveryalert.com/analysis/gold-price-outlook-2027-december-2026/"
+  },
+  {
+   "kim": "J.P. Morgan Global Research",
+   "gorus": "2027 ilk çeyrek ortalaması yaklaşık 3.750 dolar, yıl sonu yaklaşık 4.500 dolar.",
+   "kaynak": "https://discoveryalert.com/analysis/gold-price-outlook-2027-december-2026/"
+  }
+ ],
+ "takvim": [
+  {
+   "zaman": "Sal 15 Ara 16:30",
+   "olay": "ABD üretici enflasyonu (ÜFE)",
+   "onem": "orta"
+  },
+  {
+   "zaman": "Çar 16 Ara 16:30",
+   "olay": "ABD perakende satışlar",
+   "onem": "yuksek"
+  },
+  {
+   "zaman": "Çar 16 Ara 17:45",
+   "olay": "ABD öncü PMI verileri",
+   "onem": "orta"
+  },
+  {
+   "zaman": "Per 17 Ara 15:00",
+   "olay": "İngiltere Merkez Bankası faiz kararı",
+   "onem": "orta"
+  },
+  {
+   "zaman": "Per 17 Ara 16:15",
+   "olay": "Avrupa Merkez Bankası faiz kararı",
+   "onem": "yuksek"
+  },
+  {
+   "zaman": "Cum 18 Ara sabah",
+   "olay": "Japonya Merkez Bankası faiz kararı",
+   "onem": "orta"
+  }
+ ],
+ "riskler": [
+  "Dolar ve ABD tahvil faizinin yeniden yükselmesi",
+  "Körfez'de gerilimin tırmanmasıyla petrol ve altında boşluklu açılış",
+  "Teknoloji hisselerinde satışın teminat ihtiyacıyla altın satışına yol açması",
+  "TL seviyeleri hesaplanan değerdir; Kapalıçarşı ve spot fiyata göre onlarca TL sapabilir"
+ ]
+}

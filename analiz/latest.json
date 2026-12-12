@@ -1,45 +1,45 @@
 {
- "olusturma": "2026-12-12T09:55:36+00:00",
- "ozet": "Hafta sonu piyasalar kapalı: hesaplanan gram yaklaşık 6.177 TL, Kapalıçarşı satışı 6.125 TL civarında. Ons, güçlü dolar ve Fed'in faiz artırımı sonrası haftayı kayıpla kapattı ama cuma günü toparlandı. Pazartesi açılışında Husi-Suudi gerilimi, hafta içinde ABD verileri ve merkez bankası kararları izlenmeli.",
+ "olusturma": "2026-12-12T12:52:58+00:00",
+ "ozet": "Hafta sonu piyasalar kapalı: hesaplanan gram yaklaşık 6.161 TL, Kapalıçarşı satışı 6.125 TL civarında. Ons, Fed'in faiz artırımı ve güçlü dolar baskısıyla haftayı kayıpla kapatsa da cuma günü toparlandı. Pazartesi açılışında Körfez'deki gerilim, hafta içinde ABD verileri ve merkez bankası kararları belirleyici olacak.",
  "vadeler": {
   "kisa": {
    "yon": "yatay",
    "guven": 40,
-   "yorum": "Görüş değişmedi: 6.197 TL direnci aşılmış değil. Kısa vadeli teknik tablo hafif yukarı, ancak güçlü dolar ve yoğun veri haftası güveni sınırlıyor; hafta sonu haberleri boşluklu açılış yaratabilir.",
+   "yorum": "Görüş değişmedi: 6.198 TL direnci aşılmış, 6.096 TL desteği kırılmış değil. Kısa vadeli teknik tablo da yatay; yoğun veri haftası ve hafta sonu haberleri boşluklu açılış yaratabilir.",
    "hedef": "6.095-6.270 TL bandı",
    "iptal": "6.095 TL altında kalıcılık (aşağı) veya 6.270 TL üzerinde kalıcılık (yukarı)"
   },
   "orta": {
    "yon": "asagi",
    "guven": 48,
-   "yorum": "Fiyat orta vadeli ortalamaların (EMA50 ~6.302, EMA200 ~6.364 TL) altında ve Fed yeni artırım sinyali verdi. Bu vadedeki tahmin karnesi zayıf (12'de 2) olduğu için güven bir miktar indirildi.",
+   "yorum": "Fiyat orta vadeli ortalamaların (EMA50 ~6.302, EMA200 ~6.364 TL) altında ve yüksek ABD faizi baskı yapıyor. Bu vadedeki tahmin karnesi zayıf (12'de 2) olduğu için güven düşük tutuluyor.",
    "hedef": "5.940 TL; kırılırsa yıl içi dip ~5.580 TL",
    "iptal": "6.375 TL üzerinde kalıcı kapanış veya Fed'in sıkılaşma beklentisini belirgin geri çekmesi"
   },
   "uzun": {
    "yon": "yatay",
    "guven": 40,
-   "yorum": "Kurumlar tahmin indirse de 2027 beklentilerinin çoğu bugünkü fiyatın üzerinde. Haftalık teknik tablo aşağı olduğu için görüş yatay kalıyor.",
+   "yorum": "Kurum hedeflerinin bir kısmı 2027 için bugünkü ons fiyatının belirgin üzerinde. Haftalık teknik tablo aşağı olduğu için görüş yatay kalıyor.",
    "hedef": "Geniş bant: yaklaşık 5.580-7.355 TL",
    "iptal": "5.580 TL altında kalıcı kırılma (aşağı) veya 7.355 TL üzeri (yukarı)"
   }
  },
  "ana_senaryo": "Gram 6.095-6.270 TL arasında dalgalanır; salı ABD üretici enflasyonu ve çarşamba perakende satışlar yönü belirler. Veriler güçlü gelip dolar yeniden yükselirse önce 6.095 TL altı, ardından 5.940 TL gündeme gelir.",
- "alternatif_senaryo": "Dolar ve ABD tahvil faizi geri çekilirse veya Körfez gerilimi güvenli liman talebi yaratırsa gram 6.197 TL'yi aşıp 6.270 TL direncine yönelebilir.",
+ "alternatif_senaryo": "Dolar ve ABD tahvil faizi geri çekilirse veya Körfez gerilimi güvenli liman talebi yaratırsa gram 6.198 TL'yi aşıp 6.270 TL direncine yönelebilir.",
  "haberler": [
   {
-   "baslik": "Husilerden Riyad ve Cidde için tehdit",
+   "baslik": "Riyad'a atılan iki füze engellendi",
    "etki": "notr",
-   "kaynak": "Al-Monitor (11-12 Aralık)",
-   "url": "https://www.al-monitor.com/originals/2026/12/yemens-houthis-threaten-attacks-riyadh-financial-district-jeddah-port",
-   "yorum": "Husiler tahliye uyarısı yaptı; koalisyon Riyad'a atılan iki füzeyi engellediğini açıkladı. Güvenli liman talebi gramı destekleyebilir, petrol yükselirse faiz kaygısı ters yönde etki eder."
+   "kaynak": "Malay Mail (12 Aralık)",
+   "url": "https://www.malaymail.com/news/world/2026/12/12/saudi-led-coalition-shoots-down-two-houthi-missiles-targeting-riyadh/246894",
+   "yorum": "Husilerin Riyad ve Cidde için tahliye uyarısının ardından gerilim sürüyor. Güvenli liman talebi gramı destekleyebilir; petrol yükselirse faiz kaygısı ters yönde etki eder."
   },
   {
-   "baslik": "Ons cuma günü dipten döndü",
-   "etki": "pozitif",
-   "kaynak": "Nation Thailand (11 Aralık)",
-   "url": "https://www.nationthailand.com/business/trading-investment/40074540",
-   "yorum": "Dolar ve 10 yıllık ABD faizi gerileyince ons 3.641 dolardan toparlanıp gün içinde 3.727 dolar civarını gördü. Yine de haftalık kayıp sürdü."
+   "baslik": "Kitco anketi: gelecek hafta görünümü bölünmüş",
+   "etki": "notr",
+   "kaynak": "Kitco (11 Aralık)",
+   "url": "https://www.kitco.com/news/article/2026-12-11/wall-street-still-split-golds-near-term-trajectory-after-hawkish-fed-main",
+   "yorum": "14 analistin 6'sı yükseliş, 3'ü düşüş, 5'i yatay bekliyor; 112 katılımlı bireysel ankette yükseliş diyenler %55. Güçlü bir yön sinyali yok."
   },
   {
    "baslik": "Fed artırımı onsu haftalık kayba sürükledi",
@@ -49,6 +49,20 @@
    "yorum": "Fed çeyrek puan artırdı ve 2027 için ek adım sinyali verdi; dolar 21 ayın zirvesine yakın. Yüksek faiz gramı ons üzerinden baskılıyor."
   },
   {
+   "baslik": "Altın ETF'lerinden kasımda 1,6 milyar dolar çıkış",
+   "etki": "negatif",
+   "kaynak": "Dünya Altın Konseyi",
+   "url": "https://www.gold.org/goldhub/research/gold-etfs-holdings-and-flows/2026/12",
+   "yorum": "Varlıklar 21 ton azalarak 4.254 tona indi ve dört aylık giriş serisi bitti. Yatırımcı talebindeki zayıflama ons üzerinden gramı baskılıyor."
+  },
+  {
+   "baslik": "TCMB rezervi 140,2 milyar dolara çıktı",
+   "etki": "notr",
+   "kaynak": "Habertürk (10 Aralık)",
+   "url": "https://www.haberturk.com/ekonomi/tcmb-rezervlerinde-artis-3933979",
+   "yorum": "4 Aralık haftasında brüt döviz rezervi 4,1 milyar dolar arttı, altın rezervi 536 milyon dolar geriledi. Güçlü döviz rezervi kurda ani hareket olasılığını azaltır."
+  },
+  {
    "baslik": "TCMB politika faizini %36'da tuttu",
    "etki": "notr",
    "kaynak": "GZT (10 Aralık)",
@@ -56,57 +70,38 @@
    "yorum": "Sıkı duruşun sürmesi kurda hızlı hareket beklentisini zayıflatıyor; gramda belirleyici ağırlık onsta."
   },
   {
-   "baslik": "Piyasa anketinde yıl sonu dolar 51,68 TL",
-   "etki": "notr",
-   "kaynak": "A Haber / TCMB anketi (11 Aralık)",
-   "url": "https://www.ahaber.com.tr/ekonomi/2026/12/11/tcmb-aralik-ayi-piyasa-katilimcilari-anketi-sonuclarini-acikladi",
-   "yorum": "12 ay sonrası kur beklentisi 61,89 TL. Kurdaki kademeli artış beklentisi uzun vadede gramı destekler."
-  },
-  {
    "baslik": "Büyük spekülatörler uzun pozisyon azalttı",
    "etki": "negatif",
    "kaynak": "FXStreet, COT (4 Aralık raporu)",
    "url": "https://www.fxstreet.com/analysis/cot-report-december-4-2026-202612061817",
    "yorum": "Net uzun pozisyon 6.111 kontrat azalarak 151.238 oldu; hâlâ 26 haftanın en yüksek bölgesinde. Düşüşte pozisyon çözülmesi baskıyı artırabilir."
-  },
-  {
-   "baslik": "Yastık altı altının değeri eridi",
-   "etki": "notr",
-   "kaynak": "Habertürk (11 Aralık)",
-   "url": "https://www.haberturk.com/ekonomi/yastikalti-altin-degeri-225-milyar-dolar-eridi-3934049",
-   "yorum": "Hesaplamaya göre yastık altındaki 3.917 tonun değeri Ekim 2025'ten bu yana 225 milyar dolar azaldı. Fiyata doğrudan etkisi sınırlı."
   }
  ],
  "trader_gorusleri": [
   {
-   "kim": "UBS",
-   "gorus": "2027 ortalama tahminini 4.800'den 4.600 dolara indirdi; yıl sonu hedefi 5.000 dolar.",
-   "kaynak": "https://turkinform.com.tr/8-kurumdan-2027-altin-tahmini-gram-altinda-tavan-8600-lira"
+   "kim": "Marc Chandler (Bannockburn)",
+   "gorus": "Onsta 3.870-3.872 dolar bölgesinin yeniden sınanmasını bekliyor; aşılırsa 4.000 dolar test edilebilir.",
+   "kaynak": "https://www.kitco.com/news/article/2026-12-11/wall-street-still-split-golds-near-term-trajectory-after-hawkish-fed-main"
   },
   {
-   "kim": "ING",
-   "gorus": "2027 ortalaması 4.200 dolar; ilk çeyrek 3.900, son çeyrek 4.500 dolar.",
-   "kaynak": "https://turkinform.com.tr/8-kurumdan-2027-altin-tahmini-gram-altinda-tavan-8600-lira"
+   "kim": "Alex Kuptsikevich (FxPro)",
+   "gorus": "Ilımlı düşüş bekliyor: ocağa kadar 3.425 dolar civarı, ayı senaryosu hedefi 3.350 dolar.",
+   "kaynak": "https://www.kitco.com/news/article/2026-12-11/wall-street-still-split-golds-near-term-trajectory-after-hawkish-fed-main"
   },
   {
-   "kim": "TD Securities",
-   "gorus": "Kısa vadede 3.200-3.300 dolara iniş riski, 2027 ikinci yarısında 5.000 dolara doğru yükseliş görüyor.",
-   "kaynak": "https://turkinform.com.tr/8-kurumdan-2027-altin-tahmini-gram-altinda-tavan-8600-lira"
+   "kim": "İslam Memiş (12 Aralık)",
+   "gorus": "Gram altında 7.250 TL'nin yaza kadar yeniden gündeme gelebileceğini, onsta 2027 sonuna kadar 4.500-4.600 doların izlenebileceğini söylüyor; 2027 ilk yarısı için baskı uyarısı yapıyor.",
+   "kaynak": "https://www.yeniasir.com.tr/ekonomi/2026/12/12/islam-memis-2027-altin-tahminini-acikladi-altinda-yeni-rekor-kapida-mi-dengeler-degisecek-mesaji"
   },
   {
-   "kim": "State Street",
-   "gorus": "12 aylık ana senaryosu (%60) 4.500-5.250 dolar; düşüş senaryosu (%35) 3.750-4.500 dolar.",
-   "kaynak": "https://turkinform.com.tr/8-kurumdan-2027-altin-tahmini-gram-altinda-tavan-8600-lira"
+   "kim": "Goldman Sachs",
+   "gorus": "2027 sonu ons hedefi 4.650 dolar.",
+   "kaynak": "https://discoveryalert.com/analysis/gold-price-outlook-2027-december-2026/"
   },
   {
-   "kim": "Mert Avcı (Kare Portföy, 6 Aralık, Fed öncesi)",
-   "gorus": "İlk altı ayda 3.300 dolara gerileme olasılığı; Fed gevşerse 2027 ikinci yarısında yükseliş.",
-   "kaynak": "https://www.milligazete.com.tr/altin-icin-7-uzmandan-2027-tahmini-gram-altinda-5-bin-800-lira-hesabi"
-  },
-  {
-   "kim": "Cüneyt Paksoy (stratejist, 6 Aralık, Fed öncesi)",
-   "gorus": "Düşüşte 3.000-3.200 doları gündeme getirdi; güçlenme için 3.850-4.000 dolar bandı aşılmalı.",
-   "kaynak": "https://www.milligazete.com.tr/altin-icin-7-uzmandan-2027-tahmini-gram-altinda-5-bin-800-lira-hesabi"
+   "kim": "J.P. Morgan Global Research",
+   "gorus": "2027 ilk çeyrek ortalaması yaklaşık 3.750 dolar, yıl sonu yaklaşık 4.500 dolar.",
+   "kaynak": "https://discoveryalert.com/analysis/gold-price-outlook-2027-december-2026/"
   }
  ],
  "takvim": [
@@ -119,6 +114,11 @@
    "zaman": "Çar 16 Ara 16:30",
    "olay": "ABD perakende satışlar",
    "onem": "yuksek"
+  },
+  {
+   "zaman": "Çar 16 Ara 17:45",
+   "olay": "ABD öncü PMI verileri",
+   "onem": "orta"
   },
   {
    "zaman": "Per 17 Ara 15:00",
