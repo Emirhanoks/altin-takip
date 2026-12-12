@@ -1,11 +1,11 @@
 {
- "olusturma": "2026-12-12T00:49:47+00:00",
- "ozet": "Piyasalar hafta sonu kapalı; yeni bir fiyat oluşmadı. Ons yaklaşık 3.750 dolar, gram altın 51,20 kurla yaklaşık 6.175 TL ile haftayı yaklaşık %3,7 kayıpla kapatıyor; güçlü dolar ve Fed sıkılaşma beklentisi baskı, petroldeki düşüş ve ABD faizindeki gerileme destek veriyor. Pazartesi açılışını hafta sonu jeopolitik haber akışı belirler; 6.095-6.270 TL bandı korunuyor.",
+ "olusturma": "2026-12-12T03:49:33+00:00",
+ "ozet": "Piyasalar hafta sonu kapalı; son analizden bu yana yeni fiyat veya doğrulanmış yeni haber yok. Gram altın yaklaşık 6.177 TL, ons yaklaşık 3.753 dolar, kur 51,19; hafta güçlü dolar ve Fed sıkılaşma beklentisiyle kayıpla kapandı. Pazartesi açılışını hafta sonu jeopolitik haber akışı belirler; 6.095-6.270 TL bandı geçerli.",
  "vadeler": {
   "kisa": {
    "yon": "yatay",
    "guven": 40,
-   "yorum": "Görüşümüz değişmedi: hafta sonu piyasa kapalı olduğu için yeni veri yok. Fiyat 6.095-6.270 TL bandında, EMA20 üstünde ama 6.197 TL direncini aşamadı; Pazartesi açılış boşluğu riski var.",
+   "yorum": "Görüşümüz değişmedi: hafta sonu yeni veri yok. Teknik tablo kısa vadede hafif yukarı (fiyat EMA20 üstünde) ama 6.197 TL direnci aşılamadı; Pazartesi açılış boşluğu riski var.",
    "hedef": "6.095-6.270 TL bandı (51,2 kurla onsta yaklaşık 3.700-3.810 dolar)",
    "iptal": "6.095 TL altında kalıcılık (aşağı) veya 6.270 TL üzerinde kalıcılık (yukarı)"
   },
