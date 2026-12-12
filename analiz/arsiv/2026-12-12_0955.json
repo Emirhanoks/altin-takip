@@ -1,0 +1,145 @@
+{
+ "olusturma": "2026-12-12T09:55:36+00:00",
+ "ozet": "Hafta sonu piyasalar kapalı: hesaplanan gram yaklaşık 6.177 TL, Kapalıçarşı satışı 6.125 TL civarında. Ons, güçlü dolar ve Fed'in faiz artırımı sonrası haftayı kayıpla kapattı ama cuma günü toparlandı. Pazartesi açılışında Husi-Suudi gerilimi, hafta içinde ABD verileri ve merkez bankası kararları izlenmeli.",
+ "vadeler": {
+  "kisa": {
+   "yon": "yatay",
+   "guven": 40,
+   "yorum": "Görüş değişmedi: 6.197 TL direnci aşılmış değil. Kısa vadeli teknik tablo hafif yukarı, ancak güçlü dolar ve yoğun veri haftası güveni sınırlıyor; hafta sonu haberleri boşluklu açılış yaratabilir.",
+   "hedef": "6.095-6.270 TL bandı",
+   "iptal": "6.095 TL altında kalıcılık (aşağı) veya 6.270 TL üzerinde kalıcılık (yukarı)"
+  },
+  "orta": {
+   "yon": "asagi",
+   "guven": 48,
+   "yorum": "Fiyat orta vadeli ortalamaların (EMA50 ~6.302, EMA200 ~6.364 TL) altında ve Fed yeni artırım sinyali verdi. Bu vadedeki tahmin karnesi zayıf (12'de 2) olduğu için güven bir miktar indirildi.",
+   "hedef": "5.940 TL; kırılırsa yıl içi dip ~5.580 TL",
+   "iptal": "6.375 TL üzerinde kalıcı kapanış veya Fed'in sıkılaşma beklentisini belirgin geri çekmesi"
+  },
+  "uzun": {
+   "yon": "yatay",
+   "guven": 40,
+   "yorum": "Kurumlar tahmin indirse de 2027 beklentilerinin çoğu bugünkü fiyatın üzerinde. Haftalık teknik tablo aşağı olduğu için görüş yatay kalıyor.",
+   "hedef": "Geniş bant: yaklaşık 5.580-7.355 TL",
+   "iptal": "5.580 TL altında kalıcı kırılma (aşağı) veya 7.355 TL üzeri (yukarı)"
+  }
+ },
+ "ana_senaryo": "Gram 6.095-6.270 TL arasında dalgalanır; salı ABD üretici enflasyonu ve çarşamba perakende satışlar yönü belirler. Veriler güçlü gelip dolar yeniden yükselirse önce 6.095 TL altı, ardından 5.940 TL gündeme gelir.",
+ "alternatif_senaryo": "Dolar ve ABD tahvil faizi geri çekilirse veya Körfez gerilimi güvenli liman talebi yaratırsa gram 6.197 TL'yi aşıp 6.270 TL direncine yönelebilir.",
+ "haberler": [
+  {
+   "baslik": "Husilerden Riyad ve Cidde için tehdit",
+   "etki": "notr",
+   "kaynak": "Al-Monitor (11-12 Aralık)",
+   "url": "https://www.al-monitor.com/originals/2026/12/yemens-houthis-threaten-attacks-riyadh-financial-district-jeddah-port",
+   "yorum": "Husiler tahliye uyarısı yaptı; koalisyon Riyad'a atılan iki füzeyi engellediğini açıkladı. Güvenli liman talebi gramı destekleyebilir, petrol yükselirse faiz kaygısı ters yönde etki eder."
+  },
+  {
+   "baslik": "Ons cuma günü dipten döndü",
+   "etki": "pozitif",
+   "kaynak": "Nation Thailand (11 Aralık)",
+   "url": "https://www.nationthailand.com/business/trading-investment/40074540",
+   "yorum": "Dolar ve 10 yıllık ABD faizi gerileyince ons 3.641 dolardan toparlanıp gün içinde 3.727 dolar civarını gördü. Yine de haftalık kayıp sürdü."
+  },
+  {
+   "baslik": "Fed artırımı onsu haftalık kayba sürükledi",
+   "etki": "negatif",
+   "kaynak": "Business Recorder (11 Aralık)",
+   "url": "https://www.brecorder.com/news/40453148/gold-heads-for-weekly-loss-on-firm-dollar-fed-tightening-outlook",
+   "yorum": "Fed çeyrek puan artırdı ve 2027 için ek adım sinyali verdi; dolar 21 ayın zirvesine yakın. Yüksek faiz gramı ons üzerinden baskılıyor."
+  },
+  {
+   "baslik": "TCMB politika faizini %36'da tuttu",
+   "etki": "notr",
+   "kaynak": "GZT (10 Aralık)",
+   "url": "https://www.gzt.com/ekonomi/tcmb-aralik-2026-faiz-karari-aciklandi-politika-faizi-yuzde-36da-4288108",
+   "yorum": "Sıkı duruşun sürmesi kurda hızlı hareket beklentisini zayıflatıyor; gramda belirleyici ağırlık onsta."
+  },
+  {
+   "baslik": "Piyasa anketinde yıl sonu dolar 51,68 TL",
+   "etki": "notr",
+   "kaynak": "A Haber / TCMB anketi (11 Aralık)",
+   "url": "https://www.ahaber.com.tr/ekonomi/2026/12/11/tcmb-aralik-ayi-piyasa-katilimcilari-anketi-sonuclarini-acikladi",
+   "yorum": "12 ay sonrası kur beklentisi 61,89 TL. Kurdaki kademeli artış beklentisi uzun vadede gramı destekler."
+  },
+  {
+   "baslik": "Büyük spekülatörler uzun pozisyon azalttı",
+   "etki": "negatif",
+   "kaynak": "FXStreet, COT (4 Aralık raporu)",
+   "url": "https://www.fxstreet.com/analysis/cot-report-december-4-2026-202612061817",
+   "yorum": "Net uzun pozisyon 6.111 kontrat azalarak 151.238 oldu; hâlâ 26 haftanın en yüksek bölgesinde. Düşüşte pozisyon çözülmesi baskıyı artırabilir."
+  },
+  {
+   "baslik": "Yastık altı altının değeri eridi",
+   "etki": "notr",
+   "kaynak": "Habertürk (11 Aralık)",
+   "url": "https://www.haberturk.com/ekonomi/yastikalti-altin-degeri-225-milyar-dolar-eridi-3934049",
+   "yorum": "Hesaplamaya göre yastık altındaki 3.917 tonun değeri Ekim 2025'ten bu yana 225 milyar dolar azaldı. Fiyata doğrudan etkisi sınırlı."
+  }
+ ],
+ "trader_gorusleri": [
+  {
+   "kim": "UBS",
+   "gorus": "2027 ortalama tahminini 4.800'den 4.600 dolara indirdi; yıl sonu hedefi 5.000 dolar.",
+   "kaynak": "https://turkinform.com.tr/8-kurumdan-2027-altin-tahmini-gram-altinda-tavan-8600-lira"
+  },
+  {
+   "kim": "ING",
+   "gorus": "2027 ortalaması 4.200 dolar; ilk çeyrek 3.900, son çeyrek 4.500 dolar.",
+   "kaynak": "https://turkinform.com.tr/8-kurumdan-2027-altin-tahmini-gram-altinda-tavan-8600-lira"
+  },
+  {
+   "kim": "TD Securities",
+   "gorus": "Kısa vadede 3.200-3.300 dolara iniş riski, 2027 ikinci yarısında 5.000 dolara doğru yükseliş görüyor.",
+   "kaynak": "https://turkinform.com.tr/8-kurumdan-2027-altin-tahmini-gram-altinda-tavan-8600-lira"
+  },
+  {
+   "kim": "State Street",
+   "gorus": "12 aylık ana senaryosu (%60) 4.500-5.250 dolar; düşüş senaryosu (%35) 3.750-4.500 dolar.",
+   "kaynak": "https://turkinform.com.tr/8-kurumdan-2027-altin-tahmini-gram-altinda-tavan-8600-lira"
+  },
+  {
+   "kim": "Mert Avcı (Kare Portföy, 6 Aralık, Fed öncesi)",
+   "gorus": "İlk altı ayda 3.300 dolara gerileme olasılığı; Fed gevşerse 2027 ikinci yarısında yükseliş.",
+   "kaynak": "https://www.milligazete.com.tr/altin-icin-7-uzmandan-2027-tahmini-gram-altinda-5-bin-800-lira-hesabi"
+  },
+  {
+   "kim": "Cüneyt Paksoy (stratejist, 6 Aralık, Fed öncesi)",
+   "gorus": "Düşüşte 3.000-3.200 doları gündeme getirdi; güçlenme için 3.850-4.000 dolar bandı aşılmalı.",
+   "kaynak": "https://www.milligazete.com.tr/altin-icin-7-uzmandan-2027-tahmini-gram-altinda-5-bin-800-lira-hesabi"
+  }
+ ],
+ "takvim": [
+  {
+   "zaman": "Sal 15 Ara 16:30",
+   "olay": "ABD üretici enflasyonu (ÜFE)",
+   "onem": "orta"
+  },
+  {
+   "zaman": "Çar 16 Ara 16:30",
+   "olay": "ABD perakende satışlar",
+   "onem": "yuksek"
+  },
+  {
+   "zaman": "Per 17 Ara 15:00",
+   "olay": "İngiltere Merkez Bankası faiz kararı",
+   "onem": "orta"
+  },
+  {
+   "zaman": "Per 17 Ara 16:15",
+   "olay": "Avrupa Merkez Bankası faiz kararı",
+   "onem": "yuksek"
+  },
+  {
+   "zaman": "Cum 18 Ara sabah",
+   "olay": "Japonya Merkez Bankası faiz kararı",
+   "onem": "orta"
+  }
+ ],
+ "riskler": [
+  "Dolar ve ABD tahvil faizinin yeniden yükselmesi",
+  "Körfez'de gerilimin tırmanmasıyla petrol ve altında boşluklu açılış",
+  "Teknoloji hisselerinde satışın teminat ihtiyacıyla altın satışına yol açması",
+  "TL seviyeleri hesaplanan değerdir; Kapalıçarşı ve spot fiyata göre onlarca TL sapabilir"
+ ]
+}
