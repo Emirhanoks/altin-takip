@@ -1,16 +1,16 @@
 {
-  "zaman": "2026-12-12T00:50:16+00:00",
-  "gram": 6177.08,
-  "ons": 3753.4,
+  "zaman": "2026-12-12T03:50:02+00:00",
+  "gram": 6161.12,
+  "ons": 3743.7,
   "kur": 51.1879,
   "son_veri_zamani": "2026-12-11T21:00:00+00:00",
   "piyasa_kapali": true,
   "degisim": {
-    "3s": 0.09,
-    "24s": 1.42,
-    "7g": -0.33,
-    "30g": -1.6,
-    "1y": 4.12
+    "3s": -0.17,
+    "24s": 1.15,
+    "7g": -0.59,
+    "30g": -1.85,
+    "1y": 3.85
   },
   "yil_ici_zirve": 7795.97,
   "yil_ici_dip": 5579.58,
@@ -26,14 +26,14 @@
       "aylik_degisim_yuzde": -2.3
     },
     "gumus_ons": {
-      "son": 43.885,
-      "gunluk_degisim_yuzde": -0.04,
-      "aylik_degisim_yuzde": -15.41
+      "son": 43.682,
+      "gunluk_degisim_yuzde": -0.5,
+      "aylik_degisim_yuzde": -15.8
     },
     "brent": {
-      "son": 82.74,
-      "gunluk_degisim_yuzde": -8.25,
-      "aylik_degisim_yuzde": -10.8
+      "son": 83.04,
+      "gunluk_degisim_yuzde": -7.92,
+      "aylik_degisim_yuzde": -10.48
     },
     "sp500": {
       "son": 7066.1699,
@@ -53,20 +53,20 @@
   },
   "teknik": {
     "kisa": {
-      "yon": "yukari",
-      "puan": 60,
-      "guven": 65,
+      "yon": "yatay",
+      "puan": 10,
+      "guven": 40,
       "nedenler": [
         "fiyat EMA20 üstünde",
-        "fiyat EMA50 üstünde",
+        "fiyat EMA50 altında",
         "EMA20 < EMA50",
         "kısa ortalama yükseliyor",
         "MACD pozitif"
       ],
-      "rsi": 55.7,
-      "macd_hist": 8.134,
-      "ema20": 6148.18,
-      "ema50": 6164.02,
+      "rsi": 52.8,
+      "macd_hist": 7.115,
+      "ema20": 6146.66,
+      "ema50": 6163.39,
       "seviyeler": {
         "destek": [
           6139.9,
@@ -91,10 +91,10 @@
         "kısa ortalama düşüyor",
         "MACD pozitif"
       ],
-      "rsi": 49.5,
-      "macd_hist": 43.36,
-      "ema50": 6302.3,
-      "ema200": 6364.46,
+      "rsi": 48.8,
+      "macd_hist": 42.341,
+      "ema50": 6301.67,
+      "ema200": 6364.3,
       "seviyeler": {
         "destek": [
           5940.96,
@@ -119,10 +119,10 @@
         "kısa ortalama düşüyor",
         "MACD negatif"
       ],
-      "rsi": 45.2,
-      "macd_hist": -74.818,
-      "ema20": 6396.72,
-      "ema50": 6268.38,
+      "rsi": 44.9,
+      "macd_hist": -75.837,
+      "ema20": 6395.2,
+      "ema50": 6267.76,
       "seviyeler": {
         "destek": [
           5900.11
@@ -138,9 +138,9 @@
   },
   "karne": {
     "kisa": {
-      "toplam": 170,
+      "toplam": 171,
       "dogru": 77,
-      "son_20_dogru": 10,
+      "son_20_dogru": 9,
       "son_20_toplam": 20
     },
     "orta": {
