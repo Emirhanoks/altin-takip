@@ -1,18 +1,18 @@
 {
- "olusturma": "2026-12-12T03:49:33+00:00",
- "ozet": "Piyasalar hafta sonu kapalı; son analizden bu yana yeni fiyat veya doğrulanmış yeni haber yok. Gram altın yaklaşık 6.177 TL, ons yaklaşık 3.753 dolar, kur 51,19; hafta güçlü dolar ve Fed sıkılaşma beklentisiyle kayıpla kapandı. Pazartesi açılışını hafta sonu jeopolitik haber akışı belirler; 6.095-6.270 TL bandı geçerli.",
+ "olusturma": "2026-12-12T06:50:14+00:00",
+ "ozet": "Piyasalar hafta sonu kapalı, fiyat değişmedi: gram yaklaşık 6.177 TL, ons 3.753 dolar, kur 51,19. Ons güçlü dolar ve Fed'in faiz artırımı sonrası haftayı kayıpla kapattı ama 3.700 doların üzerinde tutundu. Pazartesi açılışında Hürmüz kaynaklı petrol haberleri, hafta içinde ABD verileri ve merkez bankası kararları izlenmeli.",
  "vadeler": {
   "kisa": {
    "yon": "yatay",
    "guven": 40,
-   "yorum": "Görüşümüz değişmedi: hafta sonu yeni veri yok. Teknik tablo kısa vadede hafif yukarı (fiyat EMA20 üstünde) ama 6.197 TL direnci aşılamadı; Pazartesi açılış boşluğu riski var.",
+   "yorum": "Görüş değişmedi: fiyat yatay, 6.197 TL direnci aşılmış değil. Kısa vadeli teknik tablo hafif yukarı, ancak güçlü dolar ve yoğun veri takvimi nedeniyle güven düşük; pazartesi boşluklu açılış olabilir.",
    "hedef": "6.095-6.270 TL bandı (51,2 kurla onsta yaklaşık 3.700-3.810 dolar)",
    "iptal": "6.095 TL altında kalıcılık (aşağı) veya 6.270 TL üzerinde kalıcılık (yukarı)"
   },
   "orta": {
    "yon": "asagi",
    "guven": 50,
-   "yorum": "Fiyat orta vadeli ortalamaların (EMA50 ~6.302, EMA200 ~6.364 TL) altında ve ING 2027 tahminini indirdi. Merkez bankası alımları destek veriyor; bu vadedeki zayıf tahmin karnesi (11'de 2) güveni sınırlıyor.",
+   "yorum": "Fiyat orta vadeli ortalamaların (EMA50 ~6.302, EMA200 ~6.364 TL) altında; Fed 2027 için de sıkılaşma işareti verdi ve ING tahminini indirdi. Merkez bankası alımları destek; bu vadedeki zayıf tahmin karnesi (12'de 2) güveni sınırlıyor.",
    "hedef": "5.940 TL; kırılırsa yıl içi dip ~5.580 TL",
    "iptal": "6.375 TL üzerinde kalıcı kapanış veya Fed'in sıkılaşma beklentisini belirgin geri çekmesi"
   },
@@ -28,18 +28,18 @@
  "alternatif_senaryo": "Petrol düşük kalır, dolar ve ABD faizleri geri çekilirse ons 3.720 doların üzerinde kalıcılık sağlayıp 3.840 dolara yönelebilir; bu da gramı 6.270 TL direncinin üzerine taşıyabilir.",
  "haberler": [
   {
-   "baslik": "Tepki yükselişi hız kesti",
-   "etki": "notr",
-   "kaynak": "Bloomberg HT (11 Aralık, 18:30)",
-   "url": "https://www.bloomberght.com/piyasa-ozeti-11-aralik-2026-borsa-doviz-altin-ve-kripto-piyasalarindaki-son-durum-pkh-3797497",
-   "yorum": "Ons 3.719 dolar, dolar/TL 51,21. Gramın yönünü şu an kurdan çok ons belirliyor."
+   "baslik": "Fed faiz artırdı, ons 3.700 doları korudu",
+   "etki": "negatif",
+   "kaynak": "NAI500 (11 Aralık)",
+   "url": "https://nai500.com/blog/2026/12/weekly-market-recap-december-12-gold-holds-3700-threshold/",
+   "yorum": "Fed faizi çeyrek puan artırıp %4,00-4,25'e çıkardı ve 2027 için ek sıkılaşma öngördü. Yüksek faiz ve güçlü dolar gramı ons üzerinden baskılıyor."
   },
   {
-   "baslik": "Altın haftayı kayıpla kapatmaya gidiyor",
-   "etki": "negatif",
-   "kaynak": "Yahoo Finance (11 Aralık)",
-   "url": "https://finance.yahoo.com/markets/commodities/articles/gold-heads-weekly-loss-3-100619734.html",
-   "yorum": "Cuma sabahı haftalık kayıp yaklaşık %3,7 idi; dolar endeksi 21 ayın zirvesine yakındı. Güçlü dolar ons üzerinden gramı baskılıyor."
+   "baslik": "Hürmüz'de tankere yeni saldırı",
+   "etki": "notr",
+   "kaynak": "Jerusalem Post (12 Aralık)",
+   "url": "https://www.jpost.com/middle-east/article-917911",
+   "yorum": "Cuma günü bir tanker daha kimliği belirsiz bir cisimle vuruldu; mürettebat güvende. Petrol yeniden yükselirse enflasyon ve faiz kaygısı ile güvenli liman talebi zıt yönde etki edebilir."
   },
   {
    "baslik": "Petrol sert düştü",
@@ -47,13 +47,6 @@
    "kaynak": "Yahoo Finance (11 Aralık)",
    "url": "https://finance.yahoo.com/markets/article/oil-prices-tank-5-to-lowest-level-since-august-153606999.html",
    "yorum": "İran savaşında yatışma umuduyla Brent %6'dan fazla geriledi. Enflasyon ve faiz kaygısını azaltması altına destek; gerilim yeniden artarsa etki tersine dönebilir."
-  },
-  {
-   "baslik": "Borsada satış, tahvile kaçış",
-   "etki": "notr",
-   "kaynak": "Oninvest (11 Aralık)",
-   "url": "https://en.oninvest.com/article/morning-in-new-york-investors-are-shying-away-from-risk",
-   "yorum": "Perşembe S&P 500 %2,9 düştü, 10 yıllık ABD faizi geriledi, dolar yükseldi. Faizdeki düşüş altına destek, güçlü dolar ise baskı."
   },
   {
    "baslik": "TCMB brüt rezervi arttı",
@@ -79,24 +72,29 @@
  ],
  "trader_gorusleri": [
   {
+   "kim": "Kitco haftalık anketi (11 Aralık)",
+   "gorus": "14 Wall Street analistinin %43'ü yükseliş, %21'i düşüş, %36'sı yatay bekliyor; küçük yatırımcıların %55'i yükseliş bekliyor.",
+   "kaynak": "https://www.kitco.com/news/article/2026-12-11/wall-street-still-split-golds-near-term-trajectory-after-hawkish-fed-main"
+  },
+  {
+   "kim": "Marc Chandler (Bannockburn)",
+   "gorus": "3.870-3.872 dolar bölgesinin yeniden denenmesini bekliyor; üzeri 4.000 doları gündeme getirebilir.",
+   "kaynak": "https://www.kitco.com/news/article/2026-12-11/wall-street-still-split-golds-near-term-trajectory-after-hawkish-fed-main"
+  },
+  {
+   "kim": "Alex Kuptsikevich (FxPro)",
+   "gorus": "Gelecek hafta ılımlı düşüş bekliyor; ocak ayına kadar 3.425 dolara yakın dipler olası.",
+   "kaynak": "https://www.kitco.com/news/article/2026-12-11/wall-street-still-split-golds-near-term-trajectory-after-hawkish-fed-main"
+  },
+  {
    "kim": "ING (11 Aralık)",
    "gorus": "2027 ortalama altın tahminini 4.375'ten 4.200 dolara indirdi; yılın ilk yarısı için 4.000, son çeyreği için 4.500 dolar bekliyor.",
    "kaynak": "https://turkinform.com.tr/ing-altin-tahminini-dusurdu-toparlanmanin-tarihini-verdi"
   },
   {
-   "kim": "David Scutt (StoneX, 11 Aralık)",
-   "gorus": "3.720 doların kırılması kısa vadeli yükselişi bitirdi; destek 3.631 ve 3.572 dolar, 3.720 üzerine dönüş 3.840 doları gündeme getirir.",
-   "kaynak": "https://paratic.com/altin-ve-gumuste-kasim-dipleri-yeniden-gorulebilir-stonex-acikladi/"
-  },
-  {
    "kim": "Zafer Ergezen (emtia uzmanı, 11 Aralık)",
    "gorus": "2027 ilk yarısında düşüş riski sürebilir, ikinci yarı için yükseliş bekliyor; gramda 5.900-6.000 TL destek, 6.500-6.700 TL direnç.",
    "kaynak": "https://www.tgrthaber.com/ekonomi/gram-altin-icin-5600-tl-alarmi-zafer-ergezen-canli-yayinda-once-dusus-sonra-yukseli-3376559"
-  },
-  {
-   "kim": "Bank of America (Michael Widmer, 7 Aralık)",
-   "gorus": "2027 ortalama tahminini 4.813'ten 4.438 dolara indirdi; Fed artışları bitmeden güçlü yükseliş zor.",
-   "kaynak": "https://finance.yahoo.com/markets/commodities/articles/bank-america-resets-gold-price-010300173.html"
   },
   {
    "kim": "İslam Memiş (7 Aralık, Fed öncesi)",
@@ -139,7 +137,7 @@
  "riskler": [
   "Dolar ve ABD tahvil faizinin yeniden yükselmesi tepkiyi hızla silebilir",
   "Hisse satışı büyürse güvenli liman talebi ya da nakit ihtiyacıyla altında sert hareket olabilir",
-  "Orta Doğu'da hafta sonu gerilim artarsa pazartesi petrol ve altında boşluklu açılış olabilir",
+  "Hürmüz Boğazı'nda gerilim artarsa pazartesi petrol ve altında boşluklu açılış olabilir",
   "TL seviyeleri hesaplanan değerdir; Kapalıçarşı ve spot fiyata göre birkaç on TL sapabilir"
  ]
 }

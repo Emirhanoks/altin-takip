@@ -1,0 +1,143 @@
+{
+ "olusturma": "2026-12-12T06:50:14+00:00",
+ "ozet": "Piyasalar hafta sonu kapalı, fiyat değişmedi: gram yaklaşık 6.177 TL, ons 3.753 dolar, kur 51,19. Ons güçlü dolar ve Fed'in faiz artırımı sonrası haftayı kayıpla kapattı ama 3.700 doların üzerinde tutundu. Pazartesi açılışında Hürmüz kaynaklı petrol haberleri, hafta içinde ABD verileri ve merkez bankası kararları izlenmeli.",
+ "vadeler": {
+  "kisa": {
+   "yon": "yatay",
+   "guven": 40,
+   "yorum": "Görüş değişmedi: fiyat yatay, 6.197 TL direnci aşılmış değil. Kısa vadeli teknik tablo hafif yukarı, ancak güçlü dolar ve yoğun veri takvimi nedeniyle güven düşük; pazartesi boşluklu açılış olabilir.",
+   "hedef": "6.095-6.270 TL bandı (51,2 kurla onsta yaklaşık 3.700-3.810 dolar)",
+   "iptal": "6.095 TL altında kalıcılık (aşağı) veya 6.270 TL üzerinde kalıcılık (yukarı)"
+  },
+  "orta": {
+   "yon": "asagi",
+   "guven": 50,
+   "yorum": "Fiyat orta vadeli ortalamaların (EMA50 ~6.302, EMA200 ~6.364 TL) altında; Fed 2027 için de sıkılaşma işareti verdi ve ING tahminini indirdi. Merkez bankası alımları destek; bu vadedeki zayıf tahmin karnesi (12'de 2) güveni sınırlıyor.",
+   "hedef": "5.940 TL; kırılırsa yıl içi dip ~5.580 TL",
+   "iptal": "6.375 TL üzerinde kalıcı kapanış veya Fed'in sıkılaşma beklentisini belirgin geri çekmesi"
+  },
+  "uzun": {
+   "yon": "yatay",
+   "guven": 40,
+   "yorum": "Bankalar tahminlerini indirse de 2027 beklentileri çoğunlukla bugünkü fiyatın üzerinde. Teknik tablo aşağı olduğu için görüş yatay kalıyor.",
+   "hedef": "Geniş bant: yaklaşık 5.580-7.355 TL",
+   "iptal": "5.580 TL altında kalıcı kırılma (aşağı) veya 7.355 TL üzeri (yukarı)"
+  }
+ },
+ "ana_senaryo": "Ons 3.700 dolar desteği üzerinde tutunur, gram 6.095-6.270 TL arasında dalgalanır; haftaya ABD üretici enflasyonu ve perakende satışları yönü belirler. Veriler güçlü gelip dolar yeniden yükselirse 6.095 TL altı ve ardından 5.940 TL gündeme gelir.",
+ "alternatif_senaryo": "Petrol düşük kalır, dolar ve ABD faizleri geri çekilirse ons 3.720 doların üzerinde kalıcılık sağlayıp 3.840 dolara yönelebilir; bu da gramı 6.270 TL direncinin üzerine taşıyabilir.",
+ "haberler": [
+  {
+   "baslik": "Fed faiz artırdı, ons 3.700 doları korudu",
+   "etki": "negatif",
+   "kaynak": "NAI500 (11 Aralık)",
+   "url": "https://nai500.com/blog/2026/12/weekly-market-recap-december-12-gold-holds-3700-threshold/",
+   "yorum": "Fed faizi çeyrek puan artırıp %4,00-4,25'e çıkardı ve 2027 için ek sıkılaşma öngördü. Yüksek faiz ve güçlü dolar gramı ons üzerinden baskılıyor."
+  },
+  {
+   "baslik": "Hürmüz'de tankere yeni saldırı",
+   "etki": "notr",
+   "kaynak": "Jerusalem Post (12 Aralık)",
+   "url": "https://www.jpost.com/middle-east/article-917911",
+   "yorum": "Cuma günü bir tanker daha kimliği belirsiz bir cisimle vuruldu; mürettebat güvende. Petrol yeniden yükselirse enflasyon ve faiz kaygısı ile güvenli liman talebi zıt yönde etki edebilir."
+  },
+  {
+   "baslik": "Petrol sert düştü",
+   "etki": "pozitif",
+   "kaynak": "Yahoo Finance (11 Aralık)",
+   "url": "https://finance.yahoo.com/markets/article/oil-prices-tank-5-to-lowest-level-since-august-153606999.html",
+   "yorum": "İran savaşında yatışma umuduyla Brent %6'dan fazla geriledi. Enflasyon ve faiz kaygısını azaltması altına destek; gerilim yeniden artarsa etki tersine dönebilir."
+  },
+  {
+   "baslik": "TCMB brüt rezervi arttı",
+   "etki": "notr",
+   "kaynak": "CNBC-e (10 Aralık)",
+   "url": "https://www.cnbce.com/veriler/tcmb-toplam-brut-rezervlerinde-toparlanma-3-hafta-sonra-yukselise-gecti-h43737",
+   "yorum": "4 Aralık haftasında brüt rezerv 140,2 milyar dolara çıktı. Kurda istikrarı destekliyor; gramda kur kaynaklı hızlı hareket beklentisi zayıf."
+  },
+  {
+   "baslik": "Altın fonlarından Kasım'da çıkış",
+   "etki": "negatif",
+   "kaynak": "Dünya Altın Konseyi",
+   "url": "https://www.gold.org/goldhub/research/gold-etfs-holdings-and-flows/2026/12",
+   "yorum": "Borsada işlem gören altın fonlarından 1,6 milyar dolar (21 ton) çıkış oldu, dört aylık giriş serisi bitti. Yatırımcı talebi zayıflıyor."
+  },
+  {
+   "baslik": "Çin 25. ayda da altın aldı",
+   "etki": "pozitif",
+   "kaynak": "Kitco (7 Aralık)",
+   "url": "https://www.kitco.com/news/article/2026-12-07/china-extends-gold-buying-streak-25-months-central-bank-demand-remains",
+   "yorum": "Çin Merkez Bankası Kasım'da yaklaşık 20 ton aldı. Resmi talep düşüşlerde ons ve gram için destek."
+  }
+ ],
+ "trader_gorusleri": [
+  {
+   "kim": "Kitco haftalık anketi (11 Aralık)",
+   "gorus": "14 Wall Street analistinin %43'ü yükseliş, %21'i düşüş, %36'sı yatay bekliyor; küçük yatırımcıların %55'i yükseliş bekliyor.",
+   "kaynak": "https://www.kitco.com/news/article/2026-12-11/wall-street-still-split-golds-near-term-trajectory-after-hawkish-fed-main"
+  },
+  {
+   "kim": "Marc Chandler (Bannockburn)",
+   "gorus": "3.870-3.872 dolar bölgesinin yeniden denenmesini bekliyor; üzeri 4.000 doları gündeme getirebilir.",
+   "kaynak": "https://www.kitco.com/news/article/2026-12-11/wall-street-still-split-golds-near-term-trajectory-after-hawkish-fed-main"
+  },
+  {
+   "kim": "Alex Kuptsikevich (FxPro)",
+   "gorus": "Gelecek hafta ılımlı düşüş bekliyor; ocak ayına kadar 3.425 dolara yakın dipler olası.",
+   "kaynak": "https://www.kitco.com/news/article/2026-12-11/wall-street-still-split-golds-near-term-trajectory-after-hawkish-fed-main"
+  },
+  {
+   "kim": "ING (11 Aralık)",
+   "gorus": "2027 ortalama altın tahminini 4.375'ten 4.200 dolara indirdi; yılın ilk yarısı için 4.000, son çeyreği için 4.500 dolar bekliyor.",
+   "kaynak": "https://turkinform.com.tr/ing-altin-tahminini-dusurdu-toparlanmanin-tarihini-verdi"
+  },
+  {
+   "kim": "Zafer Ergezen (emtia uzmanı, 11 Aralık)",
+   "gorus": "2027 ilk yarısında düşüş riski sürebilir, ikinci yarı için yükseliş bekliyor; gramda 5.900-6.000 TL destek, 6.500-6.700 TL direnç.",
+   "kaynak": "https://www.tgrthaber.com/ekonomi/gram-altin-icin-5600-tl-alarmi-zafer-ergezen-canli-yayinda-once-dusus-sonra-yukseli-3376559"
+  },
+  {
+   "kim": "İslam Memiş (7 Aralık, Fed öncesi)",
+   "gorus": "Onsta 3.700 doları kritik destek, 4.000 doları ana direnç olarak gösterdi.",
+   "kaynak": "https://www.sondakika.com/ekonomi/haber-islam-memisten-altin-icin-iki-senaryo-tum-20498844/"
+  }
+ ],
+ "takvim": [
+  {
+   "zaman": "Sal 15 Ara 16:30",
+   "olay": "ABD üretici enflasyonu (ÜFE)",
+   "onem": "orta"
+  },
+  {
+   "zaman": "Çar 16 Ara 16:30",
+   "olay": "ABD perakende satışlar",
+   "onem": "orta"
+  },
+  {
+   "zaman": "Çar 16 Ara 17:45",
+   "olay": "ABD imalat ve hizmet PMI (öncü)",
+   "onem": "orta"
+  },
+  {
+   "zaman": "Per 17 Ara 15:00",
+   "olay": "İngiltere Merkez Bankası faiz kararı",
+   "onem": "orta"
+  },
+  {
+   "zaman": "Per 17 Ara 16:15",
+   "olay": "Avrupa Merkez Bankası faiz kararı",
+   "onem": "yuksek"
+  },
+  {
+   "zaman": "Cum 18 Ara sabah",
+   "olay": "Japonya Merkez Bankası faiz kararı",
+   "onem": "orta"
+  }
+ ],
+ "riskler": [
+  "Dolar ve ABD tahvil faizinin yeniden yükselmesi tepkiyi hızla silebilir",
+  "Hisse satışı büyürse güvenli liman talebi ya da nakit ihtiyacıyla altında sert hareket olabilir",
+  "Hürmüz Boğazı'nda gerilim artarsa pazartesi petrol ve altında boşluklu açılış olabilir",
+  "TL seviyeleri hesaplanan değerdir; Kapalıçarşı ve spot fiyata göre birkaç on TL sapabilir"
+ ]
+}
