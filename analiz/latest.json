@@ -1,18 +1,18 @@
 {
- "olusturma": "2026-12-12T15:50:09+00:00",
- "ozet": "Hafta sonu piyasalar kapalı: hesaplanan gram yaklaşık 6.161 TL, Kapalıçarşı satışı 6.125 TL civarında. Ons, Fed'in faiz artırımı ve güçlü dolar baskısıyla haftayı kayıpla kapattı; petrol ise İran'da yumuşama umuduyla sert geriledi. Pazartesi açılışında Körfez haberleri, hafta içinde ABD verileri ve merkez bankası kararları belirleyici olacak.",
+ "olusturma": "2026-12-12T18:55:25+00:00",
+ "ozet": "Hafta sonu piyasalar kapalı: hesaplanan gram yaklaşık 6.161 TL, serbest piyasa satışı 6.125 TL civarında. Ons, Fed'in faiz artırımı ve güçlü dolar nedeniyle haftayı kayıpla kapattı, cuma günü ise petroldeki sert düşüşle yaklaşık %1,2 toparlandı. Pazartesi açılışında Körfez haberleri, hafta içinde ABD verileri ve üç merkez bankası kararı belirleyici olacak.",
  "vadeler": {
   "kisa": {
    "yon": "yatay",
    "guven": 40,
-   "yorum": "Görüş değişmedi: 6.198 TL direnci aşılmış, 6.096 TL desteği kırılmış değil. Kısa vadeli teknik tablo da yatay; yoğun veri haftası ve hafta sonu haberleri boşluklu açılış yaratabilir.",
+   "yorum": "Görüş değişmedi: piyasalar kapalı, gram 6.096 TL desteğinin üstünde ve 6.198 TL direncinin altında. Kısa vadeli teknik tablo da yatay; yoğun veri haftası ve hafta sonu Körfez haberleri boşluklu açılış yaratabilir.",
    "hedef": "6.095-6.270 TL bandı",
    "iptal": "6.095 TL altında kalıcılık (aşağı) veya 6.270 TL üzerinde kalıcılık (yukarı)"
   },
   "orta": {
    "yon": "asagi",
    "guven": 48,
-   "yorum": "Fiyat orta vadeli ortalamaların (EMA50 ~6.302, EMA200 ~6.364 TL) altında ve yüksek ABD faizi baskı yapıyor. Çin'in alımlarını sürdürmesi destek olsa da bu vadedeki tahmin karnesi zayıf (12'de 2) olduğundan güven düşük.",
+   "yorum": "Fiyat orta vadeli ortalamaların (EMA50 ~6.302, EMA200 ~6.364 TL) altında ve yüksek ABD faizi baskı yapıyor. Çin'in alımları destek olsa da bu vadedeki tahmin karnesi zayıf (12'de 2) olduğundan güven düşük.",
    "hedef": "5.940 TL; kırılırsa yıl içi dip ~5.580 TL",
    "iptal": "6.375 TL üzerinde kalıcı kapanış veya Fed'in sıkılaşma beklentisini belirgin geri çekmesi"
   },
@@ -28,11 +28,11 @@
  "alternatif_senaryo": "Dolar ve ABD tahvil faizi geri çekilirse veya Körfez gerilimi güvenli liman talebi yaratırsa gram 6.198 TL'yi aşıp 6.270 TL direncine yönelebilir.",
  "haberler": [
   {
-   "baslik": "Riyad'a yönelik füze ve İHA'lar engellendi",
+   "baslik": "Körfez'de gerilim: Husilerden Riyad ve Cidde için tahliye uyarısı",
    "etki": "notr",
-   "kaynak": "Al Arabiya (12 Aralık)",
-   "url": "https://english.alarabiya.net/News/middle-east/2026/12/12/saudi-air-defenses-intercept-two-houthi-ballistic-missiles-two-drones",
-   "yorum": "Husilerin attığı iki balistik füze ve iki İHA düşürüldü. Gerilim güvenli liman talebiyle gramı destekleyebilir; petrol yükselirse faiz kaygısı ters yönde etki eder."
+   "kaynak": "Gulf News (12 Aralık)",
+   "url": "https://gulfnews.com/world/mena/middle-east-conflict-saudi-air-defences-down-houthi-drones-targeting-riyadh-rubio-pledges-unwavering-us-support-as-eisenkots-new-israeli-government-takes-shape-1.500779570",
+   "yorum": "Suudi hava savunması bir İHA'yı düşürdü, ABD bölgedeki vatandaşlarını uyardı. Güvenli liman talebi gramı destekleyebilir; petrol sıçrarsa faiz kaygısı ters yönde etki eder."
   },
   {
    "baslik": "Petrol İran'da yumuşama umuduyla sert düştü",
@@ -42,11 +42,25 @@
    "yorum": "ABD Temsilciler Meclisi'nin savaşı sınırlayan oylaması ve İsrail'de başbakan değişikliği sonrası Brent 85 doların altına indi. Enflasyon kaygısı azalırsa altını destekler, güvenli liman talebini ise zayıflatır."
   },
   {
-   "baslik": "Fed artırımı onsu haftalık kayba sürükledi",
+   "baslik": "Ons cuma günü toparlandı ama haftayı kayıpla kapattı",
    "etki": "negatif",
-   "kaynak": "Business Recorder (11 Aralık)",
-   "url": "https://www.brecorder.com/news/40453148/gold-heads-for-weekly-loss-on-firm-dollar-fed-tightening-outlook",
-   "yorum": "Fed çeyrek puan artırdı ve 2027 için ek adım sinyali verdi; dolar 21 ayın zirvesine yakın. Yüksek faiz gramı ons üzerinden baskılıyor."
+   "kaynak": "Eastern Herald (12 Aralık)",
+   "url": "https://easternherald.com/market/gold-price-today-december-12-2026/",
+   "yorum": "Fed faizi %4,00-4,25'e çıkarıp ek sıkılaşma sinyali verdi; ons cuma %1,24 yükselse de haftalık yaklaşık %1,7 kayıpta. Yüksek faiz ve güçlü dolar gramı ons üzerinden baskılıyor."
+  },
+  {
+   "baslik": "TCMB politika faizini %36'da sabit tuttu",
+   "etki": "notr",
+   "kaynak": "NTV (10 Aralık)",
+   "url": "https://www.ntv.com.tr/ntvpara/merkez-bankasi-yilin-son-faiz-kararini-acikladi-1754874",
+   "yorum": "Karar beklentiye büyük ölçüde uygundu ve banka sıkı duruş mesajı verdi. Kurda ani hareket beklentisi yaratmadığı için gramda yönü daha çok ons belirliyor."
+  },
+  {
+   "baslik": "Kapalıçarşı'da fiziki gram için daha yüksek fiyat bildirildi",
+   "etki": "notr",
+   "kaynak": "Gazete Kritik (12 Aralık)",
+   "url": "https://www.gazetekritik.com/ekonomi/12-aralik-2026-guncel-altin-fiyatlari-gram-altin-6125-tl-ceyrek-altin-10-bin-tl-sinirinin-uzerinde/417603",
+   "yorum": "Habere göre serbest piyasada gram satışı 6.125 TL iken Kapalıçarşı'da 6.300 TL. Tek kaynaklı bir veri; fiziki alımda makas ekran fiyatından belirgin yüksek olabilir."
   },
   {
    "baslik": "Çin kasımda yaklaşık 20 ton altın aldı",
@@ -61,20 +75,6 @@
    "kaynak": "Dünya Altın Konseyi",
    "url": "https://www.gold.org/goldhub/research/gold-etfs-holdings-and-flows/2026/12",
    "yorum": "Varlıklar 21 ton azalarak 4.254 tona indi ve dört aylık giriş serisi bitti. Yatırımcı talebindeki zayıflama ons üzerinden gramı baskılıyor."
-  },
-  {
-   "baslik": "TCMB rezervi 140,2 milyar dolara çıktı",
-   "etki": "notr",
-   "kaynak": "Habertürk (10 Aralık)",
-   "url": "https://www.haberturk.com/ekonomi/tcmb-rezervlerinde-artis-3933979",
-   "yorum": "4 Aralık haftasında brüt döviz rezervi 4,1 milyar dolar arttı, altın rezervi 536 milyon dolar geriledi. Güçlü döviz rezervi kurda ani hareket olasılığını azaltır."
-  },
-  {
-   "baslik": "Kitco anketi: gelecek hafta görünümü bölünmüş",
-   "etki": "notr",
-   "kaynak": "Kitco (11 Aralık)",
-   "url": "https://www.kitco.com/news/article/2026-12-11/wall-street-still-split-golds-near-term-trajectory-after-hawkish-fed-main",
-   "yorum": "14 analistin 6'sı yükseliş, 3'ü düşüş, 5'i yatay bekliyor; 112 katılımlı bireysel ankette yükseliş diyenler %55. Güçlü bir yön sinyali yok."
   }
  ],
  "trader_gorusleri": [
@@ -89,9 +89,9 @@
    "kaynak": "https://www.kitco.com/news/article/2026-12-11/wall-street-still-split-golds-near-term-trajectory-after-hawkish-fed-main"
   },
   {
-   "kim": "İslam Memiş (12 Aralık)",
-   "gorus": "Gram altında 7.250 TL'nin yaza kadar yeniden gündeme gelebileceğini, onsta 2027 sonuna kadar 4.500-4.600 doların izlenebileceğini söylüyor; 2027 ilk yarısı için baskı uyarısı yapıyor.",
-   "kaynak": "https://www.yeniasir.com.tr/ekonomi/2026/12/12/islam-memis-2027-altin-tahminini-acikladi-altinda-yeni-rekor-kapida-mi-dengeler-degisecek-mesaji"
+   "kim": "İslam Memiş (4 Aralık)",
+   "gorus": "Onsta 3.500 doları güçlü destek, 3.750 doları önemli direnç görüyor; direnç kırılırsa 3.900 dolar. 2027 için 4.500-4.800 dolar aralığı bekliyor.",
+   "kaynak": "https://www.cnbce.com/altin/islam-memisten-ons-altinda-2027-tahmini-iki-kritik-seviyeye-dikkat-cekti-g43296"
   },
   {
    "kim": "Goldman Sachs",
@@ -121,23 +121,18 @@
    "onem": "yuksek"
   },
   {
-   "zaman": "Çar 16 Ara 17:45",
-   "olay": "ABD öncü PMI verileri",
-   "onem": "orta"
-  },
-  {
    "zaman": "Per 17 Ara 15:00",
-   "olay": "İngiltere Merkez Bankası faiz kararı",
+   "olay": "İngiltere Merkez Bankası faiz kararı (artırım bekleniyor)",
    "onem": "orta"
   },
   {
    "zaman": "Per 17 Ara 16:15",
-   "olay": "Avrupa Merkez Bankası faiz kararı",
+   "olay": "Avrupa Merkez Bankası faiz kararı (artırım bekleniyor)",
    "onem": "yuksek"
   },
   {
    "zaman": "Cum 18 Ara sabah",
-   "olay": "Japonya Merkez Bankası faiz kararı",
+   "olay": "Japonya Merkez Bankası faiz kararı (artırım bekleniyor)",
    "onem": "orta"
   }
  ],
