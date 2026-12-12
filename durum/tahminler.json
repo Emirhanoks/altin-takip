@@ -1981,7 +1981,9 @@
     "yon": "asagi",
     "kaynak": "analiz",
     "fiyat": 6060.43,
-    "sonuc": null
+    "sonuc": "yanlis",
+    "gerceklesen_yuzde": 1.66,
+    "degerlendirme": "2026-12-12T09:58:10+00:00"
   },
   {
     "zaman": "2026-12-11T09:56:54+00:00",
@@ -1989,7 +1991,9 @@
     "yon": "asagi",
     "kaynak": "analiz",
     "fiyat": 6174.06,
-    "sonuc": null
+    "sonuc": "dogru",
+    "gerceklesen_yuzde": -0.21,
+    "degerlendirme": "2026-12-12T09:58:10+00:00"
   },
   {
     "zaman": "2026-12-11T12:59:15+00:00",
@@ -2053,6 +2057,14 @@
     "yon": "yatay",
     "kaynak": "analiz",
     "fiyat": 6177.08,
+    "sonuc": null
+  },
+  {
+    "zaman": "2026-12-12T09:58:10+00:00",
+    "vade": "kisa",
+    "yon": "yatay",
+    "kaynak": "analiz",
+    "fiyat": 6161.12,
     "sonuc": null
   }
 ]
