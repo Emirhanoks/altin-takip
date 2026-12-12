@@ -1,11 +1,11 @@
 {
- "olusturma": "2026-12-11T21:54:45+00:00",
- "ozet": "Haftanın kapanışına yakın altın baskı altında ama 3.700 dolar desteğinde tutunuyor: ons yaklaşık 3.750 dolar, gram altın 51,20 kurla yaklaşık 6.170 TL. Güçlü dolar toparlanmanın önündeki en büyük engel; petroldeki sert düşüş ve ABD faizindeki gerileme ise düşüşü sınırlıyor. Hafta sonu haber akışı olmadan 6.095-6.270 TL bandında dalgalı seyir bekliyoruz.",
+ "olusturma": "2026-12-12T00:49:47+00:00",
+ "ozet": "Piyasalar hafta sonu kapalı; yeni bir fiyat oluşmadı. Ons yaklaşık 3.750 dolar, gram altın 51,20 kurla yaklaşık 6.175 TL ile haftayı yaklaşık %3,7 kayıpla kapatıyor; güçlü dolar ve Fed sıkılaşma beklentisi baskı, petroldeki düşüş ve ABD faizindeki gerileme destek veriyor. Pazartesi açılışını hafta sonu jeopolitik haber akışı belirler; 6.095-6.270 TL bandı korunuyor.",
  "vadeler": {
   "kisa": {
    "yon": "yatay",
    "guven": 40,
-   "yorum": "Görüşümüz değişmedi: fiyat 6.095-6.270 TL bandının orta-üst kısmına döndü, teknik tablo kısa vadede hafif yukarı (EMA20 üstü) ama EMA50 ve 6.197 TL direnci aşılamadı. Hafta sonu jeopolitik haber akışı Pazartesi açılışını belirleyebilir.",
+   "yorum": "Görüşümüz değişmedi: hafta sonu piyasa kapalı olduğu için yeni veri yok. Fiyat 6.095-6.270 TL bandında, EMA20 üstünde ama 6.197 TL direncini aşamadı; Pazartesi açılış boşluğu riski var.",
    "hedef": "6.095-6.270 TL bandı (51,2 kurla onsta yaklaşık 3.700-3.810 dolar)",
    "iptal": "6.095 TL altında kalıcılık (aşağı) veya 6.270 TL üzerinde kalıcılık (yukarı)"
   },
