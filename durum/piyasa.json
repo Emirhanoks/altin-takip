@@ -1,5 +1,5 @@
 {
-  "zaman": "2026-12-13T03:56:04+00:00",
+  "zaman": "2026-12-13T06:51:20+00:00",
   "gram": 6161.12,
   "ons": 3743.7,
   "kur": 51.1879,
@@ -26,14 +26,14 @@
       "aylik_degisim_yuzde": -2.3
     },
     "gumus_ons": {
-      "son": 43.292,
-      "gunluk_degisim_yuzde": -1.39,
-      "aylik_degisim_yuzde": -16.56
+      "son": 43.682,
+      "gunluk_degisim_yuzde": -0.5,
+      "aylik_degisim_yuzde": -15.8
     },
     "brent": {
-      "son": 84.77,
-      "gunluk_degisim_yuzde": -6.0,
-      "aylik_degisim_yuzde": -8.61
+      "son": 83.04,
+      "gunluk_degisim_yuzde": -7.92,
+      "aylik_degisim_yuzde": -10.48
     },
     "sp500": {
       "son": 7066.1699,
@@ -46,11 +46,7 @@
       "aylik_degisim_yuzde": 24.33
     }
   },
-  "kapalicarsi": {
-    "alis": 6123.95,
-    "satis": 6125.0,
-    "kaynak": "finans.truncgil.com"
-  },
+  "kapalicarsi": null,
   "teknik": {
     "kisa": {
       "yon": "yatay",
@@ -138,8 +134,8 @@
   },
   "karne": {
     "kisa": {
-      "toplam": 180,
-      "dogru": 84,
+      "toplam": 181,
+      "dogru": 85,
       "son_20_dogru": 10,
       "son_20_toplam": 20
     },
