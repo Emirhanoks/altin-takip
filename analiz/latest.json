@@ -1,6 +1,6 @@
 {
-  "olusturma": "2026-12-13T09:56:07+00:00",
-  "ozet": "Hafta sonu piyasalar kapalı; son kapanışa göre hesaplanan gram yaklaşık 6.161 TL, Kapalıçarşı'da 6.125 TL. İran Devrim Muhafızları Hürmüz'de üç tankerin mayına çarptığını öne sürüyor (doğrulanmadı), bu da pazartesi boşluklu (kapanıştan kopuk) açılış riskini artırıyor. Görüş değişmedi: kısa vadede yatay, orta vadede ABD faizi ve güçlü dolar baskısıyla aşağı.",
+  "olusturma": "2026-12-13T12:50:13+00:00",
+  "ozet": "Piyasalar hafta sonu kapalı; son kapanışa göre gram yaklaşık 6.161 TL, Kapalıçarşı'da sabah 6.125 TL. İran'ın Hürmüz'de üç tankerin mayına çarptığı iddiası hâlâ bağımsız olarak doğrulanmadı ve pazartesi açılışında oynaklık riski yaratıyor. Görüş değişmedi: kısa vadede yatay, orta vadede ABD faizi baskısıyla aşağı.",
   "vadeler": {
     "kisa": {
       "yon": "yatay",
@@ -24,7 +24,7 @@
       "iptal": "5.580 TL altında kalıcı kırılma (aşağı) veya 7.355 TL üzeri (yukarı)"
     }
   },
-  "ana_senaryo": "Pazartesi haber kaynaklı oynaklığın ardından gram 6.095-6.270 TL arasında kalır; salı ABD üretici enflasyonu ve çarşamba perakende satışlar yönü belirler. Veriler güçlü gelip dolar yükselirse önce 6.095 TL altı, ardından 5.940 TL gündeme gelir.",
+  "ana_senaryo": "Pazartesi açılışındaki haber kaynaklı oynaklığın ardından gram 6.095-6.270 TL arasında kalır; salı ABD üretici enflasyonu ve çarşamba perakende satışlar yönü belirler. Veriler beklentiden güçlü gelip dolar yükselirse önce 6.095 TL altı, ardından 5.940 TL gündeme gelir.",
   "alternatif_senaryo": "Hürmüz ve Suudi Arabistan kaynaklı gerilim tırmanıp güvenli liman talebi doğar ya da ABD verileri zayıf gelip dolar geri çekilirse gram 6.198 TL'yi aşıp 6.270 TL direncine yönelebilir.",
   "haberler": [
     {
@@ -35,11 +35,11 @@
       "yorum": "İddia bağımsız olarak doğrulanmadı. Gerilim gramı destekleyebilir; petrol sert yükselirse enflasyon ve faiz kaygısı ters yönde çalışır."
     },
     {
-      "baslik": "Husiler Suudi hedeflerini vurduklarını açıkladı",
+      "baslik": "Hürmüz ve Yemen'de gerilim sürüyor",
       "etki": "notr",
-      "kaynak": "Gulf News (13 Aralık)",
-      "url": "https://gulfnews.com/world/gulf/middle-east-conflict-irgc-warns-us-after-downing-another-drone-houthis-claim-saudi-attacks-1.500781835",
-      "yorum": "Riyad, Cidde limanı ve petrol hattı iddiaları doğrulanmış değil. Pazartesi açılışında ons ve petrolde oynaklık yaratabilir."
+      "kaynak": "AP (13 Aralık)",
+      "url": "https://www.clickondetroit.com/news/world/2026/12/13/houthis-say-saudi-strike-killed-6-children-and-other-mideast-news/",
+      "yorum": "AP tanker iddiasını doğrulayamadı; ABD Merkez Komutanlığı ilk anda yorum yapmadı. Riyad'a yönelen bir Husi İHA'sının düşürüldüğü de bildirildi; gerilim gramda iki yönlü oynaklık yaratabilir."
     },
     {
       "baslik": "Fed faiz artırdı, 2027 faiz beklentisi yükseldi",
@@ -117,17 +117,17 @@
     },
     {
       "zaman": "Sal 15 Ara 16:30",
-      "olay": "ABD üretici enflasyonu (ÜFE)",
+      "olay": "ABD üretici enflasyonu (ÜFE); tahmin: aylık -%0,2, çekirdek +%0,2",
       "onem": "orta"
     },
     {
       "zaman": "Çar 16 Ara 16:30",
-      "olay": "ABD perakende satışlar",
+      "olay": "ABD perakende satışlar; tahmin: aylık %0,0",
       "onem": "yuksek"
     },
     {
       "zaman": "Per 17 Ara 15:00",
-      "olay": "İngiltere Merkez Bankası faiz kararı (artırım ile sabit tutma ihtimali başa baş)",
+      "olay": "İngiltere Merkez Bankası faiz kararı",
       "onem": "orta"
     },
     {
