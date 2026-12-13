@@ -1,6 +1,6 @@
 {
-  "olusturma": "2026-12-13T15:55:26+00:00",
-  "ozet": "Piyasalar hafta sonu kapalı; son kapanışa göre gram yaklaşık 6.161 TL, Kapalıçarşı'da 6.125 TL. İran'ın Hürmüz'de üç tankerin mayına çarptığı iddiası doğrulanmadı ve gece petrol ile ons açılışında oynaklık yaratabilir. Görüş değişmedi: kısa vadede yatay, orta vadede ABD faizi baskısıyla aşağı.",
+  "olusturma": "2026-12-13T18:50:04+00:00",
+  "ozet": "Piyasalar açılış öncesi; son kapanışa göre gram yaklaşık 6.161 TL, Kapalıçarşı'da 6.125 TL. İran, Hürmüz'de mayına çarptığını öne sürdüğü tanker sayısını beşe çıkardı; iddia doğrulanmadı ve açılışta petrol ile onsta oynaklık yaratabilir. Görüş değişmedi: kısa vadede yatay, orta vadede ABD faizi baskısıyla aşağı.",
   "vadeler": {
     "kisa": {
       "yon": "yatay",
@@ -24,15 +24,15 @@
       "iptal": "5.580 TL altında kalıcı kırılma (aşağı) veya 7.355 TL üzeri (yukarı)"
     }
   },
-  "ana_senaryo": "Pazartesi açılışındaki haber kaynaklı oynaklığın ardından gram 6.095-6.270 TL arasında kalır; salı ABD üretici enflasyonu ve çarşamba perakende satışlar yönü belirler. Veriler güçlü gelip dolar yükselirse önce 6.095 TL altı, ardından 5.940 TL gündeme gelir.",
+  "ana_senaryo": "Açılıştaki haber kaynaklı oynaklığın ardından gram 6.095-6.270 TL arasında kalır; salı ABD üretici enflasyonu ve çarşamba perakende satışlar yönü belirler. Veriler güçlü gelip dolar yükselirse önce 6.095 TL altı, ardından 5.940 TL gündeme gelir.",
   "alternatif_senaryo": "Körfez gerilimi tırmanıp güvenli liman talebi doğar ya da ABD verileri zayıf gelip dolar geri çekilirse gram 6.198 TL'yi aşıp 6.270 TL direncine yönelebilir.",
   "haberler": [
     {
-      "baslik": "İran: Hürmüz'de üç tanker mayına çarptı (doğrulanmadı)",
+      "baslik": "İran: Hürmüz'de beş tanker mayına çarptı (doğrulanmadı)",
       "etki": "notr",
-      "kaynak": "The Defense Post (13 Aralık)",
-      "url": "https://thedefensepost.com/2026/12/13/irans-guards-say-us-escorted-tankers-struck-sea-mines-in-hormuz/",
-      "yorum": "İddia bağımsız olarak doğrulanmadı; ABD Merkez Komutanlığı ilk anda yorum yapmadı. Gerilim gramı destekleyebilir, petrol sert yükselirse faiz kaygısı ters yönde çalışır."
+      "kaynak": "Al Jazeera (13 Aralık)",
+      "url": "https://aljazeera.com/news/liveblog/2026/12/13/iran-war-live-tehran-says-air-defences-rebuilt-israel-kills-9-in-gaza",
+      "yorum": "İddia bağımsız olarak doğrulanmadı; ABD ordusu 10 Aralık'ta boğazın mayından temiz olduğunu söylemişti. Gerilim gramı destekleyebilir, petrol sert yükselirse faiz kaygısı ters yönde çalışır."
     },
     {
       "baslik": "İran'ın iki günde Hürmüz'ü açma teklifi masada",
@@ -99,9 +99,9 @@
       "kaynak": "https://www.kitco.com/news/article/2026-12-11/wall-street-still-split-golds-near-term-trajectory-after-hawkish-fed-main"
     },
     {
-      "kim": "Eren Sengezer (FXStreet)",
-      "gorus": "Düşüş baskısı hafifliyor ama Fed tutumu yukarıyı sınırlıyor. Onsta direnç 3.835-3.859 dolar, destek 3.500 dolar.",
-      "kaynak": "https://www.fxstreet.com/analysis/gold-weekly-forecast-hawkish-fed-outlook-caps-precious-metals-upside-202612111505"
+      "kim": "RoboForex (11 Aralık, 14-18 Aralık haftası)",
+      "gorus": "Onsta düşüş bekliyor: 3.600 dolar kırılırsa 3.501 dolar hedef; 3.870 dolar üzeri kalıcılık bu görüşü bozar.",
+      "kaynak": "https://roboforex.com/beginners/analytics/forex-forecast/gold/xau-usd-gold-weekly-forecast-2026-12-11/"
     },
     {
       "kim": "Goldman Sachs ve UBS",
