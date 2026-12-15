@@ -1,11 +1,11 @@
 {
-  "olusturma": "2026-12-15T09:49:50+00:00",
-  "ozet": "Ons altın pazartesi dibi olan 3.654 dolardan toparlanıp 3.670-3.715 dolar bandında; gram yaklaşık 6.120 TL (kur ~51,25). Fed'in ocakta yeni faiz artırımı beklentisi ve güçlü dolar yükselişleri sınırlıyor, düşen ABD tahvil faizi ise destek veriyor. Bugün 16:30'daki ABD üretici enflasyonu (ÜFE) kısa vadeli yönü belirleyecek.",
+  "olusturma": "2026-12-15T12:54:53+00:00",
+  "ozet": "Ons altın 3.640-3.715 dolar bandında yatay; gram yaklaşık 6.120 TL civarında (son piyasa verisi 09:50 UTC, kur ~51,24). Fed'in Aralık'ta faizi artırıp 2027'de artış sinyali vermesi ve güçlü dolar yükselişleri sınırlıyor; düşen ABD tahvil faizi destek veriyor. Bugün 16:30 (İstanbul) ABD üretici enflasyonu (ÜFE) açıklanacak ve kısa vadeli yönü belirleyecek.",
   "vadeler": {
     "kisa": {
       "yon": "yatay",
       "guven": 45,
-      "yorum": "1-3 gün: Son 3 saatte fiyat neredeyse değişmedi; teknik tablo yatay (fiyat 20 günlük ortalamanın üstünde, 50 günlüğün altında). ÜFE sonrası yön netleşene kadar iki yönlü bant bekleniyor; kararsız olduğum için güveni düşük tutuyorum.",
+      "yorum": "1-3 gün: Son saatlerde fiyat neredeyse değişmedi; teknik tablo kısa vadede hafif olumlu (fiyat 20 ve 50 günlük ortalamaların üstünde) ama haber akışı ÜFE'ye kilitli. Veri öncesi iki yönlü bant bekliyorum; kararsız olduğum için güveni düşük tutuyorum.",
       "hedef": "Bant: ~6.050-6.160 TL (onsta ~3.640-3.750 dolar); kırılımda ~5.940 veya ~6.200 TL",
       "iptal": "Onsta 3.640 doların altında kalıcı kapanış (aşağı) veya 3.750 doların üzerinde kalıcılık (yukarı)"
     },
@@ -19,7 +19,7 @@
     "uzun": {
       "yon": "yatay",
       "guven": 40,
-      "yorum": "3-12 ay: Büyük bankalar 2027 için ons hedeflerini yüksek tutuyor (UBS 5.000, Goldman 4.650 dolar), ancak yüksek faiz ve güçlü dolar engel. Hedefler yüksek olsa da fiyat bunlardan uzak; bu yüzden yatay ve düşük güven.",
+      "yorum": "3-12 ay: Dünya Altın Konseyi (WGC) 2027'de altının, makro koşullar değişmezse mevcut seviyeler çevresinde (yaklaşık ±%5) kalabileceğini, aşağı senaryoda ~%10, yukarı senaryoda %10-20 hareket görülebileceğini söylüyor. Merkez bankası alımı güçlü sürüyor ama yüksek faiz ve güçlü dolar engel; bu yüzden yatay ve düşük güven.",
       "hedef": "Geniş bant: yaklaşık 5.580-7.355 TL",
       "iptal": "5.580 TL altında kalıcı kırılma (aşağı) veya 7.355 TL üzeri (yukarı)"
     }
@@ -49,6 +49,13 @@
       "yorum": "ABD hisseleri de sert düştü (S&P 500 %1,15). Faiz artışı beklentisi faiz getirmeyen altın için baskı kaynağı."
     },
     {
+      "baslik": "WGC: 2027'de altını makro koşullar belirleyecek; merkez bankası alımı sürüyor",
+      "etki": "notr",
+      "kaynak": "Kitco (10 Aralık)",
+      "url": "https://www.kitco.com/news/article/2026-12-10/macro-will-drive-gold-prices-2027-central-banks-china-and-india-will-play",
+      "yorum": "Resmi sektör 2026'nın ilk üç çeyreğinde 675 ton aldı; ABD 10 yıllık faizde her 50 baz puanlık kalıcı artışın altını yaklaşık %10 aşağı çekebileceği belirtiliyor. Uzun vadede destek var, kısa vadede faiz ve dolar belirleyici."
+    },
+    {
       "baslik": "TCMB politika faizini %36'da sabit tuttu",
       "etki": "notr",
       "kaynak": "Alomaliye (10 Aralık)",
@@ -57,6 +64,11 @@
     }
   ],
   "trader_gorusleri": [
+    {
+      "kim": "Dünya Altın Konseyi (WGC)",
+      "gorus": "2027'de altın makro koşullara bağlı; koşullar sürerse mevcut seviyeler çevresinde ±%5 bant, aşağı senaryoda %10-15 düşüş, yukarı senaryoda %10-20 toparlanma. Merkez bankalarının 2027 alımlarının 10 yıllık ortalama olan ~700 tonu aşmasını bekliyor.",
+      "kaynak": "https://www.kitco.com/news/article/2026-12-10/macro-will-drive-gold-prices-2027-central-banks-china-and-india-will-play"
+    },
     {
       "kim": "Axel Merk (Merk Investments)",
       "gorus": "Fed sıkılaşmada zirveye yaklaşıyor olabilir; altının baz oluşturması için faiz indirimine gerek yok. Satışı spekülatörlerin yaptığını, uzun vadeli alıcıların ve merkez bankalarının biriktirmeyi sürdürdüğünü söylüyor.",
