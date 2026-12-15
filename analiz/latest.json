@@ -1,19 +1,19 @@
 {
-  "olusturma": "2026-12-15T12:54:53+00:00",
-  "ozet": "Ons altın 3.640-3.715 dolar bandında yatay; gram yaklaşık 6.120 TL civarında (son piyasa verisi 09:50 UTC, kur ~51,24). Fed'in Aralık'ta faizi artırıp 2027'de artış sinyali vermesi ve güçlü dolar yükselişleri sınırlıyor; düşen ABD tahvil faizi destek veriyor. Bugün 16:30 (İstanbul) ABD üretici enflasyonu (ÜFE) açıklanacak ve kısa vadeli yönü belirleyecek.",
+  "olusturma": "2026-12-15T15:54:45+00:00",
+  "ozet": "Gram altın son piyasa verisinde (12:55 UTC) yaklaşık 6.145 TL, ons ~3.729 dolar, kur ~51,25; fiyat dar bantta yatay seyrediyor. Fed'in 9 Aralık'taki faiz artışı ve 2027 için sıkılaşma beklentisi, güçlü dolarla birlikte yükselişleri sınırlıyor; düşen ABD 10 yıllık faizi ise destek veriyor. Bugünkü ABD üretici enflasyonu (ÜFE) açıklandı ancak sonucunu doğrulayamadım; bu yüzden görüş temkinli.",
   "vadeler": {
     "kisa": {
       "yon": "yatay",
       "guven": 45,
-      "yorum": "1-3 gün: Son saatlerde fiyat neredeyse değişmedi; teknik tablo kısa vadede hafif olumlu (fiyat 20 ve 50 günlük ortalamaların üstünde) ama haber akışı ÜFE'ye kilitli. Veri öncesi iki yönlü bant bekliyorum; kararsız olduğum için güveni düşük tutuyorum.",
-      "hedef": "Bant: ~6.050-6.160 TL (onsta ~3.640-3.750 dolar); kırılımda ~5.940 veya ~6.200 TL",
-      "iptal": "Onsta 3.640 doların altında kalıcı kapanış (aşağı) veya 3.750 doların üzerinde kalıcılık (yukarı)"
+      "yorum": "1-3 gün: Teknik tablo kısa vadede hafif olumlu (fiyat 20 ve 50 günlük ortalamaların üstünde, RSI ~59) ama temel görünümde Fed artış beklentisi ve güçlü dolar var. ÜFE sonrası fiyatlama netleşene kadar iki yönlü bant bekliyorum; kararsız olduğum için güven düşük.",
+      "hedef": "Bant: ~6.050-6.200 TL; kırılımda ~6.000 veya ~6.205 TL",
+      "iptal": "Gramda 6.050 TL altında kalıcı kapanış (aşağı) veya 6.205 TL üzerinde kalıcılık (yukarı)"
     },
     "orta": {
       "yon": "asagi",
       "guven": 47,
-      "yorum": "2-6 hafta: Fiyat 50 ve 200 günlük ortalamaların altında ve piyasa Fed'den ocakta yeni artış fiyatlıyor. Bu vadedeki geçmiş isabet düşük (15'te 2), bu yüzden güven düşük.",
-      "hedef": "5.940 TL; kırılırsa yıl içi dip ~5.580 TL",
+      "yorum": "2-6 hafta: Fiyat 50 ve 200 günlük ortalamaların altında; piyasa Fed'den ocakta yeni artış fiyatlıyor. Bu vadedeki geçmiş isabet düşük (15'te 2), bu yüzden güven düşük.",
+      "hedef": "~5.940 TL; kırılırsa yıl içi dip ~5.580 TL",
       "iptal": "6.365 TL üzerinde kalıcı kapanış veya Fed'in sıkılaşma beklentisini belirgin geri çekmesi"
     },
     "uzun": {
@@ -24,8 +24,8 @@
       "iptal": "5.580 TL altında kalıcı kırılma (aşağı) veya 7.355 TL üzeri (yukarı)"
     }
   },
-  "ana_senaryo": "ÜFE beklenti civarında gelir, ons 3.640-3.750 dolar bandında kalır; gram 6.050-6.160 TL arasında dalgalanır. Fed artış beklentisi sürdüğü sürece yükselişler satış bulur.",
-  "alternatif_senaryo": "ÜFE sıcak gelirse dolar ve faiz yükselir, ons 3.640 dolar desteğini kırıp 3.565-3.580 dolara (gramda ~5.900 TL) sarkabilir; zayıf gelirse 3.750-3.800 dolara tepki mümkün.",
+  "ana_senaryo": "ÜFE beklenti civarında kalır; ons ~3.640-3.750 dolar bandında, gram ~6.050-6.200 TL arasında dalgalanır. Fed artış beklentisi sürdüğü sürece yükselişler satış bulur.",
+  "alternatif_senaryo": "Veri/Fed söylemi sıkılaşma beklentisini artırırsa dolar ve faiz yükselir, ons 3.640 dolar desteğini kırıp 3.565-3.580 dolara (gramda ~5.900-5.950 TL) sarkabilir; yumuşak veri gelirse 3.750-3.800 dolara tepki mümkün.",
   "haberler": [
     {
       "baslik": "ABD tahvil faizi gerileyince altında tepki, güçlü dolar engel",
@@ -86,7 +86,7 @@
     },
     {
       "kim": "UBS ve Goldman Sachs (25 Kasım tarihli derleme)",
-      "gorus": "UBS 2027 sonu için ons altın 5.000 dolar, Goldman Sachs 4.650 dolar hedefliyor; CIBC 2027 için 5.200 dolar diyor.",
+      "gorus": "UBS 2027 sonu için ons altın 5.000 dolar, Goldman Sachs 4.650 dolar hedefliyor; UBS yakın vadede yüksek reel faiz, güçlü dolar ve likidite kaynaklı satışı baskı unsuru olarak kabul ediyor.",
       "kaynak": "https://investinglive.com/commodities/ubs-sees-gold-at-5-000-by-end-2027-well-above-goldman-s-4-650-call/"
     },
     {
@@ -96,11 +96,6 @@
     }
   ],
   "takvim": [
-    {
-      "zaman": "Sal 15 Ara 16:30",
-      "olay": "ABD üretici enflasyonu (ÜFE)",
-      "onem": "yuksek"
-    },
     {
       "zaman": "Çar 16 Ara 16:30",
       "olay": "ABD perakende satışlar",
@@ -118,7 +113,7 @@
     }
   ],
   "riskler": [
-    "Sıcak ÜFE ile Fed artış beklentisinin güçlenmesi, dolar ve faizde yeni sıçrama",
+    "ÜFE sonrası Fed artış beklentisinin güçlenmesi, dolar ve faizde yeni sıçrama",
     "3.640 dolar trend desteğinin kırılmasıyla satışın hızlanması",
     "Ortadoğu gerilimi veya hisse satışının sürmesiyle ani güvenli liman talebi (yukarı yönlü sürpriz)",
     "Grafikler vadeli ons kullandığı ve Kapalıçarşı'da ayrıca fiyat farkı olduğu için gördüğünüz fiyat buradaki seviyelerden farklı olabilir"
