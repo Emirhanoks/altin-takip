@@ -1,0 +1,97 @@
+{
+  "olusturma": "2026-12-15T21:54:57+00:00",
+  "ozet": "Spot altın ABD ÜFE sonrası ~3.700 dolara toparlandı (Pazartesi ~%2 düşmüştü); gram altın ~6.160 TL'de. Piyasa Ocak'ta Fed artışına ~%83-85 ihtimal veriyor, dolar endeksi 21 aylık zirveye yakın (~106). Yükselişler direnç buluyor; yarın ABD perakende satışları ve perşembe ECB/BoE kararları yön verebilir.",
+  "vadeler": {
+    "kisa": {
+      "yon": "yatay",
+      "guven": 45,
+      "yorum": "1-3 gün: Teknik puan kısa vadede hafif yukarı (RSI ~59, fiyat 20 ve 50 günlük ortalamaların üstünde) ama ortalamalar henüz dönmedi ve temel tablo (güçlü dolar, Fed artış beklentisi) çelişiyor. Bu yüzden yatay ve düşük güven.",
+      "hedef": "Bant ~6.100-6.270 TL; ons tarafında 3.654-3.747 dolar arası",
+      "iptal": "Gramda 6.098 TL altında kalıcılık (aşağı) veya 6.270 TL üzerinde kalıcılık (yukarı)"
+    },
+    "orta": {
+      "yon": "asagi",
+      "guven": 50,
+      "yorum": "2-6 hafta: Fiyat 50 ve 200 günlük ortalamaların altında; piyasa Ocak'ta yeni Fed artışı fiyatlıyor ve dolar güçlü. Bu vadedeki geçmiş isabet düşük (15'te 2), güven sınırlı tutuldu.",
+      "hedef": "~5.940 TL; kırılırsa yıl içi dip ~5.580 TL",
+      "iptal": "6.365 TL üzerinde kalıcı kapanış veya Fed'in sıkılaşma beklentisini belirgin geri çekmesi"
+    },
+    "uzun": {
+      "yon": "yatay",
+      "guven": 40,
+      "yorum": "3-12 ay: Büyük bankalar 2027 sonu için toparlanma görüyor (Goldman 4.650, UBS 5.000 dolar) ama BofA toparlanmayı 2027'nin ikinci yarısına bırakıyor ve Fed sıkılaşmasını engel sayıyor. Yatay, düşük güven.",
+      "hedef": "Geniş bant: yaklaşık 5.580-7.355 TL",
+      "iptal": "5.580 TL altında kalıcı kırılma (aşağı) veya 7.355 TL üzeri (yukarı)"
+    }
+  },
+  "ana_senaryo": "Fed Ocak artışı beklentisi sürer, ons ~3.650-3.750 dolar bandında kalır; gram ~6.100-6.270 TL arasında dalgalanır, yükselişler satış bulur.",
+  "alternatif_senaryo": "Perakende satışlar veya ECB/BoE sonrası dolar ve faiz gevşerse ons 3.740-3.750 dolar direncini aşıp 3.843 dolara uzanabilir; tersine 3.643 dolar desteği kırılırsa 3.588 dolar ve gramda ~5.940 TL gündeme gelir.",
+  "haberler": [
+    {
+      "baslik": "Altın ÜFE sonrası ~3.700 dolarda; Ocak artışı ihtimali ~%85",
+      "etki": "notr",
+      "kaynak": "Eastern Herald",
+      "url": "https://easternherald.com/market/gold-price-today-december-15-2026/",
+      "yorum": "Spot Pazartesi'deki düşüşün ardından ~%1 toparladı; Kasım ÜFE'sinde manşet beklentiden yumuşak, çekirdek aylık 0,4 (beklenti 0,2) geldi. Dolar endeksi ~106 ile ana baskı."
+    },
+    {
+      "baslik": "Altın 3.660 dolara gerilemişti: dolar 21 aylık zirvede, Fed 2027'de en az iki artış gösteriyor",
+      "etki": "negatif",
+      "kaynak": "FinScans",
+      "url": "https://finscans.com/news/2026/12/15/gold-slips-to-3660-as-hawkish-fed-signals-further-rate",
+      "yorum": "Fed geçen hafta 25 baz puan artırdı; CME FedWatch Ocak artışına %82,7 veriyor. Güçlü dolar ve faiz altına tavan çiziyor."
+    },
+    {
+      "baslik": "Büyük bankalar 2027 hedeflerini veriyor ama Fed'e bağlı",
+      "etki": "pozitif",
+      "kaynak": "InvestingLive",
+      "url": "https://investinglive.com/commodities/gold-s-road-back-to-5-000-four-big-banks-bet-on-recovery-but-the-fed-sets-the-pace/",
+      "yorum": "Uzun vadeli destek var; toparlanmanın zamanlaması Fed sıkılaşmasının bitişine bağlı, kısa vadeye etkisi sınırlı."
+    }
+  ],
+  "trader_gorusleri": [
+    {
+      "kim": "Goldman Sachs",
+      "gorus": "2027 sonu için ons altın 4.650 dolar (4.800'den indirildi); Fed'in artışlarının Batılı ETF talebini baskılayabileceğini belirtiyor.",
+      "kaynak": "https://investinglive.com/commodities/gold-s-road-back-to-5-000-four-big-banks-bet-on-recovery-but-the-fed-sets-the-pace/"
+    },
+    {
+      "kim": "UBS",
+      "gorus": "2027 sonu için 5.000 dolar, 2027 ortası için 4.600 dolar; 2026 sonu hedefi 4.500 dolar.",
+      "kaynak": "https://investinglive.com/commodities/gold-s-road-back-to-5-000-four-big-banks-bet-on-recovery-but-the-fed-sets-the-pace/"
+    },
+    {
+      "kim": "Bank of America",
+      "gorus": "Sayısal 2027 sonu hedefi yok; toparlanmanın 2027'nin ikinci yarısında başlamasını bekliyor, ilk yarıda Fed'den ek sıkılaşma görüyor.",
+      "kaynak": "https://investinglive.com/commodities/gold-s-road-back-to-5-000-four-big-banks-bet-on-recovery-but-the-fed-sets-the-pace/"
+    },
+    {
+      "kim": "Capital Street FX (teknik)",
+      "gorus": "Ons için destek 3.643-3.655 dolar, direnç 3.742-3.747 dolar; günlük kapanış üstte 3.843, altta 3.588 dolara işaret eder.",
+      "kaynak": "https://easternherald.com/market/gold-price-today-december-15-2026/"
+    }
+  ],
+  "takvim": [
+    {
+      "zaman": "Çar 16 Ara 16:30",
+      "olay": "ABD perakende satışlar",
+      "onem": "yuksek"
+    },
+    {
+      "zaman": "Per 17 Ara",
+      "olay": "Avrupa Merkez Bankası ve İngiltere Merkez Bankası faiz kararları",
+      "onem": "yuksek"
+    },
+    {
+      "zaman": "Cum 18 Ara",
+      "olay": "Japonya Merkez Bankası faiz kararı",
+      "onem": "orta"
+    }
+  ],
+  "riskler": [
+    "Ocak Fed artışı beklentisinin güçlenmesiyle dolar ve faizde yeni sıçrama",
+    "Ons 3.643 dolar desteğinin kırılması ve satışın hızlanması",
+    "Hisse satışı veya jeopolitik gerilimle ani güvenli liman talebi (yukarı yönlü sürpriz)",
+    "Grafikler vadeli ons kullandığı ve Kapalıçarşı'da ayrıca fiyat farkı olduğu için gördüğünüz fiyat buradaki seviyelerden farklı olabilir"
+  ]
+}
