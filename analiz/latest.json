@@ -1,11 +1,11 @@
 {
-  "olusturma": "2026-12-16T18:50:24+00:00",
-  "ozet": "Ons altın bugün yaklaşık %2 düşüp 3.620-3.640 dolar bandına, gram altın ise ~6.008 TL'ye geriledi; sebep güçlenen dolar (endeks ~106,5), %4,88-4,89'a çıkan 10 yıllık tahvil faizi ve Fed'in Ocak'ta yeni artış yapabileceği beklentisi. Teknik tablo kısa vadede aşırı satım (RSI ~30) bölgesinde olduğundan sert düşüş sonrası tepki yükselişi mümkün, ancak ana yön hâlâ aşağı. Perşembe ECB ve İngiltere Merkez Bankası kararları dolar tarafında yön verebilir.",
+  "olusturma": "2026-12-16T21:49:43+00:00",
+  "ozet": "Ons altın iki haftanın dibine yakın, 3.600-3.640 dolar bandında; gram altın ~6.005 TL. Sebep güçlü dolar (endeks 106 üzeri, döngü zirvesi), yükselen tahvil faizi ve Fed'in daha fazla sıkılaştırabileceği beklentisi. RSI aşırı satımda (~30) olduğundan kısa tepki mümkün, ancak ana yön aşağı; Perşembe ECB'nin 25 baz puan artırması bekleniyor, BoE kararı kıl payı.",
   "vadeler": {
     "kisa": {
       "yon": "asagi",
       "guven": 50,
-      "yorum": "1-3 gün: Gram altın 20 ve 50 günlük ortalamaların (~6.071 / ~6.099 TL) altında, teknik puan güçlü aşağı; ancak RSI 30 civarında olduğu için kısa bir tepki yükselişi ihtimali yüksek. Kısa vade tahminlerinin son 20'de yalnızca 6'sı tuttuğundan güven 50'de tutuldu.",
+      "yorum": "1-3 gün: Gram altın 20 ve 50 günlük ortalamaların (~6.059 / ~6.092 TL) altında, teknik puan güçlü aşağı; RSI ~30 olduğundan kısa tepki ihtimali yüksek. Kısa vade tahminleri son 20'de 6 doğru olduğu için güven 50'de.",
       "hedef": "Gramda 5.989 TL desteği, kırılırsa ~5.940 TL; ons tarafında 3.600 dolar (analistlerin ilk destek dediği seviye)",
       "iptal": "Gramda 6.054 TL üzerinde kalıcılık (ardından 6.100 TL); ons 3.700 dolar üzeri kapanış"
     },
@@ -28,6 +28,13 @@
   "alternatif_senaryo": "ECB/BoE sonrası dolar ve tahvil faizi gevşerse veya aşırı satım tepkisi gelirse ons 3.700 dolara, gram altın 6.100 TL civarına toparlanabilir. Tersine, ons 3.600 doların altında günlük kapanış 3.535-3.590 dolar bölgesini açabilir.",
   "haberler": [
     {
+      "baslik": "Altın iki haftanın dibine geriledi: dolar ve tahvil faizi yükseldi, Fed artış endişesi sürüyor",
+      "etki": "negatif",
+      "kaynak": "Kitco",
+      "url": "http://www.kitco.com/news/off-the-wire/2026-12-16/gold-dips-two-week-low-dollar-yields-rise-fed-hike-concerns-loom",
+      "yorum": "Güçlü dolar ve faiz, getirisi olmayan altını baskılıyor; gram altın TL bazında da zayıf."
+    },
+    {
       "baslik": "Altın %2'ye yakın düştü: ons 3.631 dolar, dolar güçlendi",
       "etki": "negatif",
       "kaynak": "IndexBox (Kitco'ya atıfla)",
@@ -42,18 +49,18 @@
       "yorum": "Haberde New York Fed Başkanı Williams'ın enflasyon risklerinin yukarı yönlü olduğunu ve 2027'de ilave sıkılaştırmanın uygun olabileceğini söylediği aktarılıyor; faiz getirisiz altını baskılıyor."
     },
     {
-      "baslik": "Altın Fed artış beklentisi ve güçlü dolar altında 3.700 dolar çevresinde tutunamıyor",
-      "etki": "negatif",
-      "kaynak": "FXStreet",
-      "url": "https://www.fxstreet.com/news/gold-rebounds-above-3-700-despite-fed-hike-bets-202612152328",
-      "yorum": "Dünkü kısa toparlanma kalıcı olmadı; 3.700 dolar çevresi direnç görevi görüyor."
-    },
-    {
       "baslik": "Gram altın bugün güne düşüşle başladı",
       "etki": "negatif",
       "kaynak": "BloombergHT",
       "url": "https://www.bloomberght.com/altin-fiyatlari-16-aralik-2026-carsamba-gram-altin-ne-kadar-oldu-ceyrek-altin-kac-tlden-satiliyor-pkh1-3797848",
       "yorum": "Sabah saatlerinde gram altın yaklaşık 6.073 TL idi; gün içindeki ek düşüş ons tarafındaki satıştan geldi (dolar/TL ~51,27)."
+    },
+    {
+      "baslik": "ECB'nin faizi 25 baz puan artırması bekleniyor, BoE kararı kıl payı; DXY döngü zirvesinde",
+      "etki": "notr",
+      "kaynak": "FXStreet",
+      "url": "https://www.fxstreet.com/news/forex-today-the-ecb-will-hike-rates-will-the-boe-202612161825",
+      "yorum": "ECB artışı büyük ölçüde fiyatlanmış; BoE sürprizi doları gevşetirse altına kısa destek olabilir."
     }
   ],
   "trader_gorusleri": [
@@ -84,8 +91,21 @@
     }
   ],
   "takvim": [
-    {"zaman": "Per 17 Ara (saat teyitsiz)", "olay": "ECB ve İngiltere Merkez Bankası faiz kararları", "onem": "yuksek"},
-    {"zaman": "Çar 27 Oca 2027", "olay": "Fed faiz kararı (piyasa yaklaşık %80 artış fiyatlıyor)", "onem": "yuksek"}
+    {
+      "zaman": "Per 17 Ara (saat teyitsiz)",
+      "olay": "ECB (beklenen +25 bp) ve İngiltere Merkez Bankası faiz kararları",
+      "onem": "yuksek"
+    },
+    {
+      "zaman": "Per 17 Ara (saat teyitsiz)",
+      "olay": "ABD haftalık işsizlik başvuruları ve Philly Fed endeksi",
+      "onem": "orta"
+    },
+    {
+      "zaman": "Çar 27 Oca 2027",
+      "olay": "Fed faiz kararı (piyasa yaklaşık %80 artış fiyatlıyor)",
+      "onem": "yuksek"
+    }
   ],
   "riskler": [
     "Fed'in Ocak'ta artış yapacağı beklentisinin güçlenmesiyle dolar ve tahvil faizinde yeni yükseliş",

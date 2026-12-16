@@ -1,0 +1,116 @@
+{
+  "olusturma": "2026-12-16T21:49:43+00:00",
+  "ozet": "Ons altın iki haftanın dibine yakın, 3.600-3.640 dolar bandında; gram altın ~6.005 TL. Sebep güçlü dolar (endeks 106 üzeri, döngü zirvesi), yükselen tahvil faizi ve Fed'in daha fazla sıkılaştırabileceği beklentisi. RSI aşırı satımda (~30) olduğundan kısa tepki mümkün, ancak ana yön aşağı; Perşembe ECB'nin 25 baz puan artırması bekleniyor, BoE kararı kıl payı.",
+  "vadeler": {
+    "kisa": {
+      "yon": "asagi",
+      "guven": 50,
+      "yorum": "1-3 gün: Gram altın 20 ve 50 günlük ortalamaların (~6.059 / ~6.092 TL) altında, teknik puan güçlü aşağı; RSI ~30 olduğundan kısa tepki ihtimali yüksek. Kısa vade tahminleri son 20'de 6 doğru olduğu için güven 50'de.",
+      "hedef": "Gramda 5.989 TL desteği, kırılırsa ~5.940 TL; ons tarafında 3.600 dolar (analistlerin ilk destek dediği seviye)",
+      "iptal": "Gramda 6.054 TL üzerinde kalıcılık (ardından 6.100 TL); ons 3.700 dolar üzeri kapanış"
+    },
+    "orta": {
+      "yon": "asagi",
+      "guven": 45,
+      "yorum": "2-6 hafta: Fiyat 50 günlük (~6.276) ve 200 günlük (~6.356) ortalamaların altında; Fed'in Ocak toplantısında (27 Ocak) artış ihtimalinin yaklaşık %80 fiyatlanması ve güçlü dolar baskı sürdürüyor. Bu vadede geçmiş isabet düşük (16 tahminde 2 doğru), bu yüzden güven 50'nin altında.",
+      "hedef": "~5.940 TL; kırılırsa yıl içi dip ~5.580 TL",
+      "iptal": "6.350 TL üzerinde kalıcı kapanış veya Fed'in sıkılaşma beklentisini belirgin geri çekmesi"
+    },
+    "uzun": {
+      "yon": "yatay",
+      "guven": 40,
+      "yorum": "3-12 ay: Analist görüşleri çok dağınık; bir kesim 3.426 dolar Kasım dibinin taban olduğunu söylüyor, bir kesim 3.000 doların altına bir kez daha sarkış bekliyor. Teknik görünüm zayıf, temel destek (merkez bankası alımları, faiz döngüsünün dönmesi) belirsiz; bu yüzden yatay ve düşük güven.",
+      "hedef": "Geniş bant: yaklaşık 5.580-7.355 TL",
+      "iptal": "5.580 TL altında kalıcı kırılma (aşağı) veya 7.355 TL üzeri (yukarı)"
+    }
+  },
+  "ana_senaryo": "Dolar güçlü, Fed Ocak artışı beklentisi canlı kalır; gram altın 5.940-6.054 TL bandında zayıf seyreder, 5.989 TL desteğinin kırılması 5.940 TL'yi gündeme getirir. Aşırı satım nedeniyle yükselişler 6.022-6.054 TL direncinde satış görebilir.",
+  "alternatif_senaryo": "ECB/BoE sonrası dolar ve tahvil faizi gevşerse veya aşırı satım tepkisi gelirse ons 3.700 dolara, gram altın 6.100 TL civarına toparlanabilir. Tersine, ons 3.600 doların altında günlük kapanış 3.535-3.590 dolar bölgesini açabilir.",
+  "haberler": [
+    {
+      "baslik": "Altın iki haftanın dibine geriledi: dolar ve tahvil faizi yükseldi, Fed artış endişesi sürüyor",
+      "etki": "negatif",
+      "kaynak": "Kitco",
+      "url": "http://www.kitco.com/news/off-the-wire/2026-12-16/gold-dips-two-week-low-dollar-yields-rise-fed-hike-concerns-loom",
+      "yorum": "Güçlü dolar ve faiz, getirisi olmayan altını baskılıyor; gram altın TL bazında da zayıf."
+    },
+    {
+      "baslik": "Altın %2'ye yakın düştü: ons 3.631 dolar, dolar güçlendi",
+      "etki": "negatif",
+      "kaynak": "IndexBox (Kitco'ya atıfla)",
+      "url": "https://www.indexbox.io/blog/gold-falls-nearly-2-as-us-retail-sales-remain-unchanged/",
+      "yorum": "ABD kasım perakende satışları manşette değişmedi (beklentiyle aynı); altın veriye az tepki verdi, düşüşü dolar gücü ve zayıf güvenli liman talebi sürükledi."
+    },
+    {
+      "baslik": "Ons iki haftanın dibinde; Fed Ocak artışı ihtimali ~%80, DXY 106,5 üzeri, 10 yıllık faiz %4,89",
+      "etki": "negatif",
+      "kaynak": "Politikam",
+      "url": "https://politikam.com/kuresel-piyasalarda-fed-ve-dolar-dalgasi-gram-altin-6-bin-tl-altina-indi",
+      "yorum": "Haberde New York Fed Başkanı Williams'ın enflasyon risklerinin yukarı yönlü olduğunu ve 2027'de ilave sıkılaştırmanın uygun olabileceğini söylediği aktarılıyor; faiz getirisiz altını baskılıyor."
+    },
+    {
+      "baslik": "Gram altın bugün güne düşüşle başladı",
+      "etki": "negatif",
+      "kaynak": "BloombergHT",
+      "url": "https://www.bloomberght.com/altin-fiyatlari-16-aralik-2026-carsamba-gram-altin-ne-kadar-oldu-ceyrek-altin-kac-tlden-satiliyor-pkh1-3797848",
+      "yorum": "Sabah saatlerinde gram altın yaklaşık 6.073 TL idi; gün içindeki ek düşüş ons tarafındaki satıştan geldi (dolar/TL ~51,27)."
+    },
+    {
+      "baslik": "ECB'nin faizi 25 baz puan artırması bekleniyor, BoE kararı kıl payı; DXY döngü zirvesinde",
+      "etki": "notr",
+      "kaynak": "FXStreet",
+      "url": "https://www.fxstreet.com/news/forex-today-the-ecb-will-hike-rates-will-the-boe-202612161825",
+      "yorum": "ECB artışı büyük ölçüde fiyatlanmış; BoE sürprizi doları gevşetirse altına kısa destek olabilir."
+    }
+  ],
+  "trader_gorusleri": [
+    {
+      "kim": "Dhwani Mehta (FXStreet)",
+      "gorus": "Düşüşte satış (sell-on-bounce) yaklaşımı: 21 günlük ortalama 3.691 dolar destek, direnç 3.812 ve 50 günlük ortalama ~3.907 dolar. Not: yazı 14 Aralık tarihli, fiyat o zamandan beri bu desteğin altına indi.",
+      "kaynak": "https://www.fxstreet.com/analysis/gold-analyst-sees-a-sell-on-bounce-trade-another-analyst-sees-the-case-for-a-bottom-202612141253"
+    },
+    {
+      "kim": "Anna Radomska (teknik analist)",
+      "gorus": "3.679 dolar altında günlük kapanış 3.600, sonra 3.535-3.590 dolar bölgesini açar; 3.745 dolar üzeri kapanış toparlanma ihtimalini artırır.",
+      "kaynak": "https://www.fxstreet.com/analysis/gold-analyst-sees-a-sell-on-bounce-trade-another-analyst-sees-the-case-for-a-bottom-202612141253"
+    },
+    {
+      "kim": "Phil Carr (Gold & Silver Club)",
+      "gorus": "Taban oluştuğunu savunuyor: Kasım dibi ~3.426 dolar; 3.854 dolar üzeri kırılım teyit olur.",
+      "kaynak": "https://www.fxstreet.com/analysis/gold-analyst-sees-a-sell-on-bounce-trade-another-analyst-sees-the-case-for-a-bottom-202612141253"
+    },
+    {
+      "kim": "Joshua Gibson (FXStreet)",
+      "gorus": "Fed artışlarının çoğu fiyatlandığı için Kasım dibinin tutmasını bekliyor; günlük kapanış 3.500 dolar altı görüşü bozar, 50 günlük ortalama (~3.900 dolar) üzeri kapanış 200 günlük ortalamaya (~4.150) yol açar.",
+      "kaynak": "https://www.fxstreet.com/analysis/gold-analyst-says-the-price-is-likely-to-hold-its-november-low-202612151102"
+    },
+    {
+      "kim": "Nadim Zidan (bağımsız analist)",
+      "gorus": "Uzun vadede yükselişçi, ama merkez bankası alımları dönmeden önce 3.000 dolar psikolojik seviyesinin altına bir sarkış görebileceğini söylüyor.",
+      "kaynak": "https://www.fxstreet.com/analysis/gold-analyst-says-the-price-is-likely-to-hold-its-november-low-202612151102"
+    }
+  ],
+  "takvim": [
+    {
+      "zaman": "Per 17 Ara (saat teyitsiz)",
+      "olay": "ECB (beklenen +25 bp) ve İngiltere Merkez Bankası faiz kararları",
+      "onem": "yuksek"
+    },
+    {
+      "zaman": "Per 17 Ara (saat teyitsiz)",
+      "olay": "ABD haftalık işsizlik başvuruları ve Philly Fed endeksi",
+      "onem": "orta"
+    },
+    {
+      "zaman": "Çar 27 Oca 2027",
+      "olay": "Fed faiz kararı (piyasa yaklaşık %80 artış fiyatlıyor)",
+      "onem": "yuksek"
+    }
+  ],
+  "riskler": [
+    "Fed'in Ocak'ta artış yapacağı beklentisinin güçlenmesiyle dolar ve tahvil faizinde yeni yükseliş",
+    "Ons 3.600 dolar desteğinin kırılıp 3.535-3.590 bölgesine, oradan 3.426 dolar Kasım dibine doğru satış",
+    "Aşırı satım bölgesinden sert tepki yükselişi (RSI ~30); düşüş yönlü pozisyonlar için ani geri dönüş riski",
+    "Orta Doğu kaynaklı ani haber akışı; ayrıca grafikler vadeli ons kullandığı ve Kapalıçarşı'da fiyat farkı (alış ~5.976 TL) olduğu için gördüğünüz fiyat buradaki seviyelerden farklı olabilir"
+  ]
+}
