@@ -1,116 +1,112 @@
 {
-  "olusturma": "2026-12-16T03:54:46+00:00",
-  "ozet": "Spot altın ~3.720 dolar, gram altın ~6.130 TL: Fed Aralık'ta faizi 4,00-4,25'e çıkardı, dolar güçlü ve Ocak'ta yeni artış ihtimali yüksek; petrol düşüşü ve gevşeyen tahvil faizi ise altını tutuyor. Teknik kısa vade yukarı, orta ve uzun vade aşağı; bu çelişki yüzünden kısa vadede yatay bekleniyor. Bugün ABD perakende satışları, perşembe ECB/BoE kararları yön verebilir.",
+  "olusturma": "2026-12-16T06:50:23+00:00",
+  "ozet": "Ons altın ~3.704 dolarda (gram ~6.105 TL), Fed'in Aralık'ta faizi 4,00-4,25'e çıkarması, Ocak'ta yeni artış ihtimalinin %80'in üzerinde fiyatlanması ve dolar endeksinin 21 ayın zirvesine yakın seyri altına baskı yapıyor. Hisse satışı ve oynaklık artışı (S&P 500 dün -%1,3, VIX ~25) güvenli liman talebi yaratmak yerine likidite satışı gibi davranıyor. Bugün ABD perakende satışları ve FOMC üyelerinin konuşmaları, perşembe ECB/BoE kararları yön verebilir.",
   "vadeler": {
     "kisa": {
-      "yon": "yatay",
-      "guven": 45,
-      "yorum": "1-3 gün: Gram 6.130 TL ile 20 ve 50 günlük ortalamaların (~6.129) tam üzerinde, RSI ~51; teknik puan yukarı ama temel tablo (güçlü dolar, Fed artışı) çelişiyor. Kısa vade isabet oranı son 20'de 11, bu yüzden yatay ve düşük güven.",
-      "hedef": "Bant ~6.090-6.190 TL (direnç 6.142 ve 6.189, destek 6.092 ve 6.054); ons tarafında yaklaşık 3.650-3.750 dolar",
-      "iptal": "Gramda 6.054 TL altında kalıcılık (aşağı) veya 6.222 TL üzerinde kalıcılık (yukarı)"
+      "yon": "asagi",
+      "guven": 50,
+      "yorum": "1-3 gün: Gram 6.105 TL ile 20 ve 50 günlük ortalamaların (~6.125) altında, teknik puan güçlü aşağı. Ons tarafında FXStreet 3.704 dolar (Fibonacci %38,2) altına sarkışa dikkat çekip 'en az direnç yolu aşağı' diyor. Kısa vade isabet oranı son 20'de 10 olduğundan güven sınırlı tutuldu.",
+      "hedef": "Gramda 6.054 TL desteği, kırılırsa ~5.940 TL; ons tarafında ~3.600 dolar (gram karşılığı yaklaşık 5.930 TL)",
+      "iptal": "Gramda 6.142 TL üzerinde kalıcılık, ardından 6.190 TL; ons ~3.790 dolar üzeri kapanış"
     },
     "orta": {
       "yon": "asagi",
       "guven": 45,
-      "yorum": "2-6 hafta: Fiyat 50 günlük (~6.286) ve 200 günlük (~6.359) ortalamaların altında; Fed artış döngüsü ve güçlü dolar baskı yapıyor. Bu vadedeki geçmiş isabet çok düşük (16'da 2), güven düşük tutuldu.",
+      "yorum": "2-6 hafta: Fiyat 50 günlük (~6.285) ve 200 günlük (~6.359) ortalamaların altında; Fed artış döngüsü (medyan 2027 sonu faiz tahmini %4,6) ve güçlü dolar baskı sürdürüyor. Bu vadede geçmiş isabet düşük (16 tahminde 2 doğru), bu yüzden güven 50'nin altında.",
       "hedef": "~5.940 TL; kırılırsa yıl içi dip ~5.580 TL",
       "iptal": "6.360 TL üzerinde kalıcı kapanış veya Fed'in sıkılaşma beklentisini belirgin geri çekmesi"
     },
     "uzun": {
       "yon": "yatay",
       "guven": 40,
-      "yorum": "3-12 ay: Büyük bankalar 2027 sonu için toparlanma görüyor (Goldman 4.650, UBS 5.000 dolar) ama BofA toparlanmayı 2027'nin ikinci yarısına bırakıyor. Teknik görünüm zayıf, temel destek var; yatay ve düşük güven.",
+      "yorum": "3-12 ay: Kurum hedefleri dağınık; Standard Chartered 12 ay için 4.300 dolar, UBS 2027 sonu için 5.000 dolar, Goldman 2027 sonu için 4.650 dolar veriyor. Teknik görünüm zayıf ama temel destek (merkez bankası alımları, olası Fed duruşu) sürüyor; yatay ve düşük güven.",
       "hedef": "Geniş bant: yaklaşık 5.580-7.355 TL",
       "iptal": "5.580 TL altında kalıcı kırılma (aşağı) veya 7.355 TL üzeri (yukarı)"
     }
   },
-  "ana_senaryo": "Fed Ocak artışı beklentisi sürer, ons yaklaşık 3.650-3.750 dolar bandında kalır; gram ~6.090-6.220 TL arasında dalgalanır, yükselişler satış bulur.",
-  "alternatif_senaryo": "Zayıf perakende satış veya ECB/BoE sonrası dolar ve faiz gevşerse ons ~3.750 dolar direncini aşıp ~3.850 dolara uzanabilir; tersine ~3.650 dolar desteği kırılırsa ~3.570 dolar ve gramda ~5.940 TL gündeme gelir.",
+  "ana_senaryo": "Ocak Fed artışı beklentisi ve güçlü dolar sürer; ons 3.700 dolar altında zayıf kalır, gram 6.054-6.142 TL bandında yükselişlerde satış görür ve 5.940 TL desteği test edilebilir.",
+  "alternatif_senaryo": "Zayıf perakende satış veya ECB/BoE sonrası dolar ve tahvil faizi gevşerse ons 3.704 dolar direncini geri alıp 3.790 dolara (gramda ~6.250 TL) uzanabilir. Tersine, hisse satışı sürerse likidite satışı altını da 3.600 dolar ve altına çekebilir.",
   "haberler": [
     {
-      "baslik": "Çekirdek ÜFE beklentinin iki katı geldi, altın yine de toparlandı",
-      "etki": "notr",
-      "kaynak": "Kitco",
-      "url": "https://www.kitco.com/news/article/2026-12-15/gold-and-silver-prices-rebound-despite-hotter-expected-core-ppi-kitco-am",
-      "yorum": "Kasım çekirdek ÜFE aylık %0,4 (beklenti %0,2); tahvil faizi yükseldi, altın erken kazancının bir kısmını geri verdi. Ocak artışı ihtimali ~%85, dolar endeksi ~106."
+      "baslik": "Çekirdek ÜFE beklentinin iki katı geldi; Ocak'ta Fed artışı ihtimali %80 üzerinde",
+      "etki": "negatif",
+      "kaynak": "FXStreet",
+      "url": "https://fxstreet.com/news/gold-drifts-lower-as-fed-hike-bets-and-geopolitical-risks-revive-usd-demand-202612160417",
+      "yorum": "Kasım çekirdek ÜFE aylık %0,4 (beklenti %0,2). Williams ve Musalem daha fazla sıkılaşmaya işaret etti; faiz getirisiz altın için olumsuz."
     },
     {
-      "baslik": "Avustralya Merkez Bankası'nın yaklaşık 36 ton altın sattığı bildirildi",
+      "baslik": "Orta Doğu gerilimi doları destekliyor",
       "etki": "negatif",
-      "kaynak": "Kitco",
-      "url": "https://www.kitco.com/news/article/2026-12-15/gold-and-silver-prices-rebound-despite-hotter-expected-core-ppi-kitco-am",
-      "yorum": "Resmi sektör satışı tekil bir haber ama merkez bankası talebinin zayıflayabileceği algısını besleyip ons fiyatına baskı yapabilir."
+      "kaynak": "FXStreet",
+      "url": "https://fxstreet.com/news/gold-drifts-lower-as-fed-hike-bets-and-geopolitical-risks-revive-usd-demand-202612160417",
+      "yorum": "Husilerin Suudi Arabistan saldırıları ve ABD-İran Hürmüz gerilimi dolara talep yaratıyor; bu kez güvenli liman akışı altından çok dolara gidiyor."
+    },
+    {
+      "baslik": "Fed faizi 4,00-4,25'e çıkardı, 2027 sonu faiz tahmini %4,6'ya yükseldi",
+      "etki": "negatif",
+      "kaynak": "VT Markets",
+      "url": "https://www.vtmarkets.com/learn/us-dollar-and-gold-outlook-2027-what-the-fed-rate-hike-and-cpi-reveal/",
+      "yorum": "9 Aralık'taki oy birliğiyle artış ve 2027'de yaklaşık iki artış daha ima eden tahmin dolar ve reel faizi destekliyor. Başkan Warsh enflasyonun kötüleştiğine dair kanıt görmediğini söyleyerek tonu yumuşattı."
+    },
+    {
+      "baslik": "Standard Chartered altın hedeflerini düşürdü: 3 ay 3.700, 12 ay 4.300 dolar",
+      "etki": "negatif",
+      "kaynak": "Dünya Gazetesi",
+      "url": "https://www.dunya.com/foto-galeri/ekonomi/altin-3700-dolarin-uzerinde-tutunamadi-dev-bankadan-2027-icin-iki-farkli-fiyat-hedefi-galeri-851127",
+      "yorum": "Banka altın için portföy önerisini nötre çekti; mevcut fiyatın 3 aylık hedefe çok yakın olması kısa vadede sınırlı yükseliş alanı anlamına geliyor."
+    },
+    {
+      "baslik": "Societe Generale: 3.570 dolar higher-low, 3.690-3.700 direnci aşılırsa 3.840",
+      "etki": "notr",
+      "kaynak": "FXStreet Türkiye",
+      "url": "https://www.fxstreet.com.tr/news/altin-3700-dolarin-uzerine-cikis-3840-dolarin-yolunu-acabilir-societe-generale-202612030901",
+      "yorum": "3 Aralık tarihli teknik okuma; fiyat şu an bu direncin altına döndüğü için taban formasyonu henüz teyit bulmuyor."
     },
     {
       "baslik": "TCMB politika faizini %36'da sabit tuttu",
       "etki": "notr",
       "kaynak": "QNB Invest",
       "url": "https://www.qnbinvest.com.tr/investodak/qnbarastirma/tcmb-aralik-ayi-faiz-kararini-acikladi-politika-faizi-36da-sabit-tutuldu",
-      "yorum": "10 Aralık kararı beklentiye uygundu; TCMB küresel piyasalardaki belirsizliğe ve jeopolitik risklere dikkat çekti. Kur tarafında sürpriz yok, gram altın ağırlıkla ons ve dolar hareketiyle belirleniyor."
-    },
-    {
-      "baslik": "Büyük bankalar 2027 hedeflerini veriyor ama Fed'e bağlı",
-      "etki": "pozitif",
-      "kaynak": "InvestingLive",
-      "url": "https://investinglive.com/commodities/gold-s-road-back-to-5-000-four-big-banks-bet-on-recovery-but-the-fed-sets-the-pace/",
-      "yorum": "Uzun vadeli destek var; toparlanmanın zamanlaması Fed sıkılaşmasının bitişine bağlı, kısa vadeye etkisi sınırlı."
-    },
-    {
-      "baslik": "Fed faizi 4,00-4,25'e çıkardı; petrol sert düştü, altın 3.700 dolar çevresinde tutundu",
-      "etki": "notr",
-      "kaynak": "USAGOLD (CNBC aktarımı)",
-      "url": "https://www.usagold.com/daily-precious-metals-market-report-december-11-2026/",
-      "yorum": "Oy birliğiyle (12-0) gelen artış dolar tarafını destekliyor; petrol ve tahvil faizindeki gerileme enflasyon korkusunu azaltıp altına nefes aldırdı. Merkez bankası alımları (başta Çin) alt seviyede destek sayılıyor."
+      "yorum": "10 Aralık kararı beklentiye uygundu; kur tarafında sürpriz yok, gram altın ağırlıkla ons ve dolar hareketiyle belirleniyor."
     }
   ],
   "trader_gorusleri": [
     {
-      "kim": "Kitco teknik seviyeleri",
-      "gorus": "Ons için direnç 3.749 ve 3.854 dolar, destek 3.653 dolar; altında 3.572 dolar aşağı hedef olarak veriliyor.",
-      "kaynak": "https://www.kitco.com/news/article/2026-12-15/gold-and-silver-prices-rebound-despite-hotter-expected-core-ppi-kitco-am"
+      "kim": "FXStreet teknik analizi",
+      "gorus": "Ons 3.704 dolar (Fibonacci %38,2) altında; direnç 3.790 ve 3.875, destek 3.599 ve 3.428 dolar. Aşağı yönlü eğilim sürüyor.",
+      "kaynak": "https://fxstreet.com/news/gold-drifts-lower-as-fed-hike-bets-and-geopolitical-risks-revive-usd-demand-202612160417"
     },
     {
-      "kim": "Goldman Sachs",
-      "gorus": "2027 sonu için ons altın 4.650 dolar (4.800'den indirildi); Fed artışlarının Batılı ETF talebini baskılayabileceğini belirtiyor.",
-      "kaynak": "https://investinglive.com/commodities/gold-s-road-back-to-5-000-four-big-banks-bet-on-recovery-but-the-fed-sets-the-pace/"
+      "kim": "Standard Chartered",
+      "gorus": "3 ay için 3.700, 12 ay için 4.300 dolar hedef; altında portföy ağırlığını nötre indirdi.",
+      "kaynak": "https://www.dunya.com/foto-galeri/ekonomi/altin-3700-dolarin-uzerinde-tutunamadi-dev-bankadan-2027-icin-iki-farkli-fiyat-hedefi-galeri-851127"
+    },
+    {
+      "kim": "Societe Generale",
+      "gorus": "3.426 dolar dibi ve 3.570 dolar higher-low sonrası taban formasyonu; 3.690-3.700 aşılırsa hedef 3.840 dolar.",
+      "kaynak": "https://www.fxstreet.com.tr/news/altin-3700-dolarin-uzerine-cikis-3840-dolarin-yolunu-acabilir-societe-generale-202612030901"
     },
     {
       "kim": "UBS",
-      "gorus": "2027 sonu için 5.000 dolar, 2027 ortası için 4.600 dolar hedef.",
-      "kaynak": "https://investinglive.com/commodities/gold-s-road-back-to-5-000-four-big-banks-bet-on-recovery-but-the-fed-sets-the-pace/"
+      "gorus": "2027 sonu için 5.000 dolar hedef, Goldman'ın 4.650 dolarının üzerinde.",
+      "kaynak": "https://investinglive.com/commodities/ubs-sees-gold-at-5-000-by-end-2027-well-above-goldman-s-4-650-call/"
     },
     {
-      "kim": "Bank of America",
-      "gorus": "Toparlanmanın 2027'nin ikinci yarısında başlamasını bekliyor, ilk yarıda Fed'den ek sıkılaşma görüyor.",
-      "kaynak": "https://investinglive.com/commodities/gold-s-road-back-to-5-000-four-big-banks-bet-on-recovery-but-the-fed-sets-the-pace/"
-    },
-    {
-      "kim": "Ricardo Evangelista (ActivTrades)",
-      "gorus": "Merkez bankası alımları, jeopolitik belirsizlik ve olası küresel yavaşlama altına alt seviyede destek sağlamalı.",
-      "kaynak": "https://www.usagold.com/daily-precious-metals-market-report-december-11-2026/"
+      "kim": "Goldman Sachs",
+      "gorus": "2027 sonu için 4.650 dolar; 2028 sonu için 5.600 dolar, faiz indirimleriyle Batılı yatırımcının dönmesini bekliyor.",
+      "kaynak": "https://kitco.com/news/article/2026-11-17/gold-will-reclaim-5600oz-2028-rate-cuts-bring-western-investors-back"
     }
   ],
   "takvim": [
-    {
-      "zaman": "Çar 16 Ara 16:30",
-      "olay": "ABD perakende satışlar",
-      "onem": "yuksek"
-    },
-    {
-      "zaman": "Per 17 Ara",
-      "olay": "ECB ve İngiltere Merkez Bankası faiz kararları; TCMB PPK toplantı özeti",
-      "onem": "yuksek"
-    },
-    {
-      "zaman": "Cum 18 Ara",
-      "olay": "Japonya Merkez Bankası faiz kararı",
-      "onem": "orta"
-    }
+    {"zaman": "Çar 16 Ara 16:30", "olay": "ABD perakende satışlar, sanayi üretimi, öncü PMI; FOMC üyeleri konuşmaları", "onem": "yuksek"},
+    {"zaman": "Per 17 Ara", "olay": "ECB ve İngiltere Merkez Bankası faiz kararları", "onem": "yuksek"},
+    {"zaman": "Cum 18 Ara", "olay": "Japonya Merkez Bankası faiz kararı", "onem": "orta"},
+    {"zaman": "Çar 23 Ara", "olay": "ABD PCE enflasyonu ve GSYH", "onem": "yuksek"}
   ],
   "riskler": [
-    "Ocak Fed artışı beklentisinin güçlenmesiyle dolar ve tahvil faizinde yeni sıçrama",
-    "Ons ~3.650 dolar desteğinin kırılması ve satışın hızlanması",
-    "Hisse satışı (S&P 500 son bir ayda yaklaşık %9 düştü) veya jeopolitik gerilimle ani güvenli liman talebi",
-    "Grafikler vadeli ons kullandığı ve Kapalıçarşı'da ayrıca fiyat farkı olduğu için gördüğünüz fiyat buradaki seviyelerden farklı olabilir"
+    "Ocak ve Mart Fed artışı beklentisinin güçlenmesiyle dolar ve tahvil faizinde yeni sıçrama",
+    "Ons 3.600 dolar desteğinin kırılıp 3.428 dolar yapısal tabana doğru satış",
+    "Hisse piyasasındaki satışın (S&P 500 son bir ayda yaklaşık %9 düştü) altında da likidite satışına yol açması",
+    "Orta Doğu gerilimi (Hürmüz, Husiler) kaynaklı ani haber akışı; grafikler vadeli ons kullandığı ve Kapalıçarşı'da fiyat farkı olduğu için gördüğünüz fiyat buradaki seviyelerden farklı olabilir"
   ]
 }
