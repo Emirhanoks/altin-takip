@@ -1,86 +1,98 @@
 {
-  "olusturma": "2026-12-17T15:50:13+00:00",
-  "ozet": "Gram altın yaklaşık 6.109 TL (USD/TRY ~51,30); ons altın iki haftanın dibinden toparlanıp 3.650-3.700 dolar aralığında. Piyasa Ocak'ta yeni bir Fed faiz artışını yüksek ihtimalle (CME FedWatch ~%83) fiyatlıyor; bu, güçlü dolar ve yüksek tahvil faiziyle toparlanmayı sınırlıyor. ECB ve BoE kararlarının sonucunu doğrulayamadım; sonuçlar dolar yönünü belirleyebilir.",
+  "olusturma": "2026-12-17T18:50:29+00:00",
+  "ozet": "Ons altın BoE'nin beklenenin aksine faizi sabit bırakmasıyla günün ikinci yarısında ~3.713 dolara (%+1,4) sıçradı; ECB ise beklendiği gibi 25 baz puan artırdı. Gram altın yaklaşık 6.120-6.130 TL (ons × ~51,30 ÷ 31,1035 hesabı). Fed'in 9 Aralık'taki artışı ve şahin 2027 tahminleri ile güçlü dolar ana baskı; teknik tablo ortalamaların altında kaldığı için görünüm temkinli.",
   "vadeler": {
     "kisa": {
       "yon": "yatay",
       "guven": 40,
-      "yorum": "1-3 gün: Gram altın 20 ve 50 günlük ortalamaların (~6.087 / ~6.091 TL) hemen üzerinde, RSI ~61; teknik puan yukarı. Ancak kısa vadeli tahminlerde son 20'de yalnızca 5 isabet var ve ons tarafında dolar/faiz baskısı sürüyor; güven düşük tutuldu.",
-      "hedef": "6.084-6.160 TL bandı",
-      "iptal": "6.084 TL altında kalıcılık (aşağı) veya 6.160 TL üzeri kapanış (yukarı)"
+      "yorum": "1-3 gün: BoE sürprizi ons için kısa vadeli rahatlama getirdi, ancak gram altın hâlâ 20/50 günlük ortalamaların (~6.086 / ~6.090 TL) çevresinde ve teknik puan aşağı. Kısa vade karnesi son 20 tahminde 5 isabet; güven düşük.",
+      "hedef": "6.050-6.160 TL bandı",
+      "iptal": "6.048 TL altında kalıcılık (aşağı) veya 6.160 TL üzeri kapanış (yukarı)"
     },
     "orta": {
       "yon": "asagi",
       "guven": 50,
-      "yorum": "2-6 hafta: Fiyat 50 günlük (~6.269) ve 200 günlük (~6.353 TL) ortalamaların altında; piyasa Ocak'ta Fed artışını yüksek ihtimalle fiyatlıyor (Fed'in sonraki kararı 28 Ocak 2027). Bu vadede geçmiş isabet düşük (17 tahminde 2 doğru), bu yüzden güven 50'de.",
+      "yorum": "2-6 hafta: Fiyat 50 (~6.268) ve 200 günlük (~6.353 TL) ortalamaların altında; Fed 2027 faiz tahminini 4,1%'den 4,6%'ya çıkardı. Bu vadede geçmiş isabet düşük (17 tahminde 2 doğru), bu yüzden güven 50'de.",
       "hedef": "5.941 TL desteği; kırılırsa yıl içi dip ~5.580 TL",
-      "iptal": "6.350 TL üzerinde kalıcı kapanış veya Fed artış beklentisinin belirgin geri çekilmesi"
+      "iptal": "6.350 TL üzerinde kalıcı kapanış veya dolar/tahvil faizinde belirgin gevşeme"
     },
     "uzun": {
       "yon": "yatay",
       "guven": 40,
-      "yorum": "3-12 ay: UBS ve Goldman 2027 sonu için ons altında yapıcı (sırasıyla 5.000 ve 4.650 dolar), ancak yüksek faiz ve güçlü dolar yakın vadede engel. TL değer kaybı gram altına destek veriyor. İki yönlü belirsizlik yüksek.",
+      "yorum": "3-12 ay: UBS 2027 sonu için ons 5.000, Goldman 4.650 dolar öngörüyor (25 Kasım tarihli haber); küresel sıkılaşma ve güçlü dolar yakın vadede engel. TL değer kaybı gram altına destek veriyor. İki yönlü belirsizlik yüksek.",
       "hedef": "Geniş bant: yaklaşık 5.580-7.355 TL",
       "iptal": "5.580 TL altında kalıcı kırılım (aşağı) veya 7.355 TL üzeri (yukarı)"
     }
   },
-  "ana_senaryo": "Fed artış beklentisi ve güçlü dolar sürer; gram altın 5.940-6.160 TL bandında dalgalanır, yükselişler 6.142-6.160 TL direncinde satış görür. 6.084 TL altı kapanış 5.941 TL desteğini gündeme getirir.",
-  "alternatif_senaryo": "Dolar sert yükselişinin ardından gevşer (BBH dolarda geri çekilme riskine dikkat çekiyor) ve tahvil faizi geriler; ons 3.700 dolar direncini aşarsa gram altın 6.160-6.206 TL direncine toparlanabilir.",
+  "ana_senaryo": "Ons 3.630-3.780 dolar bandında dalgalanır; gram altın 6.050-6.160 TL arasında kalır, yükselişler 6.098-6.160 TL direncinde satış görür. 6.048 TL altı kapanış 5.941 TL desteğini gündeme getirir.",
+  "alternatif_senaryo": "BoE sürprizi sonrası dolar gevşemeyi sürdürür ve ons 3.780-3.800 dolar direncini aşarsa gram altın 6.206 TL direncine doğru toparlanır; tetikleyici dolar endeksinde geri çekilme ve tahvil faizinde düşüş.",
   "haberler": [
     {
-      "baslik": "Altın iki haftanın dibinden toparlandı; Fed artış beklentisi üst sınır koyuyor",
-      "etki": "notr",
-      "kaynak": "FXStreet",
-      "url": "https://www.fxstreet.com/analysis/gold-prices-consolidate-as-markets-assess-fed-rate-hike-prospects-202612171236",
-      "yorum": "Ons 3.650 doların üzerine döndü; ilk direnç 3.700, destek 3.600 dolar. Yüksek ABD tahvil faizi yukarı yönü sınırlıyor."
+      "baslik": "BoE faizi %4'te sabit bıraktı, ECB 25 baz puan artırdı; altın toparlandı",
+      "etki": "pozitif",
+      "kaynak": "FX Empire",
+      "url": "https://www.fxempire.com/forecasts/article/gold-xauusd-silver-platinum-forecasts-gold-rebounds-as-boe-leaves-interest-rate-unchanged-1653302",
+      "yorum": "Piyasa BoE'den artış bekliyordu; sürpriz ons'u ~3.713 dolara çıkardı. Destek 3.630-3.650, direnç 3.780-3.800 dolar."
     },
     {
-      "baslik": "Altın zayıflayan dolarla toparlandı; Ocak'ta Fed artışı ihtimali ~%83",
+      "baslik": "ECB mevduat faizini %2,75'e yükseltti; euro cinsi altın görece zayıf",
+      "etki": "notr",
+      "kaynak": "Kitco",
+      "url": "https://kitco.com/news/article/2026-12-17/gold-prices-struggling-against-euro-after-ecb-raises-interest-rates",
+      "yorum": "Küresel sıkılaşma getirisiz altın için olumsuz; ancak ons dolar cinsinden günü artıda kapatma yolunda."
+    },
+    {
+      "baslik": "Fed 12-0 oyla faizi 4,00-4,25'e çıkardı; 2027 tahmini şahinleşti",
       "etki": "negatif",
-      "kaynak": "IUX24",
-      "url": "https://www.iux24.com/news/gold-rises-as-softer-dollar-helps-bullion-recover-from-two-week-low-20261217/",
-      "yorum": "Ons ~3.680 dolar; dolar 21 ayın zirvesinden hafif geriledi ama 10 yıllık faiz yükseldi. Naga.com analisti toparlamanın sınırlı kalacağını söylüyor; faiz artışı getirisiz altın için olumsuz."
+      "kaynak": "USAGOLD",
+      "url": "https://www.usagold.com/daily-precious-metals-market-report-december-10-2026/",
+      "yorum": "2027 medyan faiz tahmini 4,1%'den 4,6%'ya çıktı; kasım TÜFE yıllık %3,7, çekirdek %2,9 ve beklentiyle uyumlu. Yüksek faiz ons üzerinde baskı."
+    },
+    {
+      "baslik": "TCMB politika faizini %36'da sabit tuttu",
+      "etki": "notr",
+      "kaynak": "Alomaliye",
+      "url": "https://www.alomaliye.com/2026/12/10/tcmb-politika-faizini-yuzde-36da-tuttu/",
+      "yorum": "Faiz sabitliği TL tarafında ani bir sıçrama riskini azaltıyor; USD/TRY kontrollü yükselişini sürdürüyor."
     },
     {
       "baslik": "UBS 2027 sonu için 5.000 dolar, Goldman 4.650 dolar öngörüyor",
       "etki": "pozitif",
       "kaynak": "investingLive",
       "url": "https://investinglive.com/commodities/ubs-sees-gold-at-5-000-by-end-2027-well-above-goldman-s-4-650-call/",
-      "yorum": "25 Kasım tarihli haber; merkez bankası alımları uzun vadeli desteği oluşturuyor, ancak yüksek reel faiz ve güçlü dolar yakın vadede risk."
-    },
-    {
-      "baslik": "TCMB resmi rezervleri 140,2 milyar dolara yükseldi",
-      "etki": "notr",
-      "kaynak": "Alomaliye",
-      "url": "https://www.alomaliye.com/2026/12/10/resmi-rezervler-140-2-milyar-dolara-yukseldi/",
-      "yorum": "Rezerv artışı kurda ani sıçrama riskini azaltıyor; USD/TRY bacağı kontrollü yükselmeyi sürdürüyor."
+      "yorum": "25 Kasım tarihli haber; uzun vadeli yapıcı görüş, yakın vadede yüksek reel faiz ve güçlü dolar risk."
     }
   ],
   "trader_gorusleri": [
     {
-      "kim": "Frank Walbaum (Naga.com)",
-      "gorus": "Ocak'ta yeni Fed artışı güçlü ihtimal olarak fiyatlandığı için altındaki toparlanma sınırlı kalacak.",
-      "kaynak": "https://www.iux24.com/news/gold-rises-as-softer-dollar-helps-bullion-recover-from-two-week-low-20261217/"
+      "kim": "Vladimir Zernov (FX Empire)",
+      "gorus": "Ons için destek 3.630-3.650 ve 3.530-3.550 dolar; direnç 3.780-3.800 dolar, 50 günlük ortalama 3.879 dolar.",
+      "kaynak": "https://www.fxempire.com/forecasts/article/gold-xauusd-silver-platinum-forecasts-gold-rebounds-as-boe-leaves-interest-rate-unchanged-1653302"
+    },
+    {
+      "kim": "GCM Yatırım (14 Aralık)",
+      "gorus": "Ons için destekler 3.690 / 3.650 / 3.620 dolar, dirençler 3.720 / 3.750 / 3.790 dolar; 3.720-3.750 bölgesi izleniyor.",
+      "kaynak": "https://www.24saatgazetesi.com/altin-yorumlari-14-aralik-2026-gram-altin-ne-kadar-ons-altinda-hangi-seviyeler-izleniyor"
     },
     {
       "kim": "UBS",
-      "gorus": "Aralık 2027 için ons altın 5.000 dolar; görünüm 'cazip'. Engeller: yüksek ABD reel faizi, güçlü dolar.",
+      "gorus": "Aralık 2027 için ons altın 5.000 dolar.",
       "kaynak": "https://investinglive.com/commodities/ubs-sees-gold-at-5-000-by-end-2027-well-above-goldman-s-4-650-call/"
     },
     {
       "kim": "Goldman Sachs",
-      "gorus": "2027 sonu için ons altın 4.650 dolar; yakın vadede yüksek faiz beklentisi yükselişi yavaşlatabilir.",
+      "gorus": "2027 sonu için ons altın 4.650 dolar.",
       "kaynak": "https://investinglive.com/commodities/ubs-sees-gold-at-5-000-by-end-2027-well-above-goldman-s-4-650-call/"
     }
   ],
   "takvim": [
-    {"zaman": "Cum 18 Ara (gün içi)", "olay": "Japonya Merkez Bankası kararı", "onem": "orta"},
-    {"zaman": "Çar 23 Ara 17:30", "olay": "ABD PCE enflasyonu ve GSYH", "onem": "yuksek"}
+    {"zaman": "Cum 18 Ara (gün içi)", "olay": "Japonya Merkez Bankası kararı (artış bekleniyor)", "onem": "orta"},
+    {"zaman": "Çar 23 Ara 16:30", "olay": "ABD PCE enflasyonu ve GSYH", "onem": "yuksek"}
   ],
   "riskler": [
-    "Fed'in Ocak'ta artış yapma ihtimalinin daha da güçlenmesiyle dolar ve tahvil faizinde yeni yükseliş",
-    "ECB ve BoE kararlarına dolarda ani tepki; sonuçları doğrulayamadım",
+    "Dolar ve tahvil faizinde yeni yükseliş (Fed'in 2027 için şahin duruşu)",
+    "BoJ'un Cuma günkü kararına dolar/yen üzerinden sert tepki",
     "Yıl sonu likidite inceliği nedeniyle sert ve tutarsız fiyat hareketleri",
-    "Grafikler vadeli ons kullandığı ve Kapalıçarşı'da fiyat farkı (alış ~6.076 TL) olduğu için görülen fiyat farklı olabilir"
+    "Grafikler vadeli ons kullandığı ve Kapalıçarşı'da fiyat farkı (alış ~6.054 TL) olduğu için görülen fiyat farklı olabilir"
   ]
 }
