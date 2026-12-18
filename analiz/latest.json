@@ -1,105 +1,81 @@
 {
-  "olusturma": "2026-12-18T18:50:32+00:00",
-  "ozet": "Ons altın bugün BoJ'un faizi %1,50'ye çıkarması, güçlü ABD tüketici güveni ve sert dolar etkisiyle 3.630 dolar civarına, gün içi dibe indi; gram altın yaklaşık 6.000 TL ile önceki analizde verdiğim 6.020-6.100 TL bandının altına düştü. Piyasa Ocak'ta Fed'in bir kez daha faiz artıracağını yaklaşık %85 ihtimalle fiyatlıyor, 10 yıllık faiz %4,98 civarında. Teknik tablo üç vadede aşağı, ancak kısa vadede RSI 31 ile aşırı satım bölgesinde olduğu için sert bir tepki yükselişi de mümkün.",
+  "olusturma": "2026-12-18T21:55:02+00:00",
+  "ozet": "Gram altın yaklaşık 6.075 TL (ons 3.675 dolar, USD/TRY 51,41); son 24 saatte %1,2, son 7 günde %1,6 geriledi. Dolar endeksi 106 civarında, ABD 10 yıllık faizi %4,98 ile yüksek; bu ikili altın üzerinde baskıyı sürdürüyor. Fiyat kısa ortalamaların tam üzerinde sıkıştı, hafta sonu kapanışı öncesi yön belirsiz.",
   "vadeler": {
     "kisa": {
-      "yon": "asagi",
-      "guven": 50,
-      "yorum": "1-3 gün: Fiyat EMA20 ve EMA50 altında, 6.022 TL desteği kırıldı. Kitco'ya göre ons için 3.612 dolar altı 3.570 dolar bölgesini açıyor. RSI 31 aşırı satım olduğu için ve kısa vade karnesi zayıf (son 20 tahminde 6 isabet) olduğundan güveni 50'de tutuyorum; yıl sonu inceliği ve bugünkü vadeli işlem vade sonu oynaklığı artırabilir.",
-      "hedef": "5.900-5.970 TL (ons 3.570-3.612 dolar karşılığı); direnç 6.036 ve 6.095 TL",
-      "iptal": "6.095 TL (ons yaklaşık 3.688 dolar) üzerinde kapanış"
+      "yon": "yatay",
+      "guven": 40,
+      "yorum": "1-3 gün: Teknik tablo aşağı (fiyat EMA20 6.077 ve EMA50 6.089 TL civarında, MACD negatif) ama RSI 47,5 ile nötr ve son 3 saatte fiyat %0,5 toparladı. Kısa vade karnesi zayıf (son 20 tahminde 6 isabet), bu yüzden aşağı yönde ısrar etmeyip yatay ve düşük güven tercih ediyorum. Hafta sonu boşluğu riski var.",
+      "hedef": "6.048-6.098 TL bandı; destek 6.068 ve 6.048, direnç 6.084 ve 6.098 TL",
+      "iptal": "6.048 TL altında kapanış (aşağı), 6.098 TL üzerinde kapanış (yukarı)"
     },
     "orta": {
       "yon": "asagi",
       "guven": 50,
-      "yorum": "2-6 hafta: Fiyat 50 ve 200 günlük ortalamaların (6.261 ve 6.350 TL) altında. Fed'in Ocak'ta artırım beklentisi (yaklaşık %85), dolar endeksinin 106 civarında yüksek kalması ve 10 yıllık faizin %4,98'de olması altına baskı yapıyor. Bu vadede geçmiş isabet düşük (18 tahminde 2), bu yüzden güven düşük.",
+      "yorum": "2-6 hafta: Fiyat EMA50 (6.263) ve EMA200 (6.351 TL) altında ve EMA50, EMA200'ün altında; dolar endeksi son bir ayda %2,3 yükselmiş durumda. Bu vadede geçmiş isabet düşük (18 tahminde 2), bu yüzden güven 50'yi geçmiyor.",
       "hedef": "5.983 TL kırılırsa 5.839 TL",
-      "iptal": "6.350 TL üzerinde kalıcı kapanış veya Fed artırım beklentisinde belirgin gerileme"
+      "iptal": "6.350 TL üzerinde kalıcı kapanış"
     },
     "uzun": {
       "yon": "yatay",
       "guven": 40,
-      "yorum": "3-12 ay: Teknik aşağı. Buna karşılık UBS 2027 sonu için 5.000 dolar, Goldman 4.650 dolar bekliyor; Heraeus ise 2027 için 3.250-5.000 dolar gibi geniş bir bant veriyor. Bu dağınıklık ve faiz yönündeki belirsizlik nedeniyle geniş bantta yatay, güven düşük.",
+      "yorum": "3-12 ay: Teknik aşağı (RSI 43,5, EMA200 üstünde değil). Buna karşılık UBS 2027 sonu için ons 5.000 dolar, Goldman 4.650 dolar bekliyor; kurumların hedefleri bugünkü fiyatın (3.675 dolar) üzerinde. Teknik ile kurum görüşü çeliştiği için geniş bantta yatay, güven düşük.",
       "hedef": "Geniş bant: yaklaşık 5.580-7.355 TL",
       "iptal": "5.580 TL altında kalıcı kırılım (aşağı) veya 7.355 TL üzeri (yukarı)"
     }
   },
-  "ana_senaryo": "Ons 3.612 dolar desteğini test eder; tutmazsa 3.570 dolara (gram altın yaklaşık 5.900 TL) iner. Aşırı satım nedeniyle yükselişler 3.650-3.690 dolar (6.036-6.095 TL) bölgesinde satış görebilir.",
-  "alternatif_senaryo": "Fed artırım beklentisi geriler veya dolar çekilirse ons 3.690-3.710 dolar bölgesine toparlanır; gram altın 6.095-6.133 TL'yi sınar. 3.710 doların üzerinde kapanış yükseliş eğilimi için eşik.",
+  "ana_senaryo": "Gram altın 6.050-6.100 TL bandında hafta sonuna girer; 6.048 TL altı kapanış 5.983 TL desteğini gündeme getirir.",
+  "alternatif_senaryo": "Dolar veya tahvil faizi geri çekilirse 6.098 TL aşılır ve 6.200 TL (EMA50 civarı 6.263) test edilir.",
   "haberler": [
     {
-      "baslik": "BoJ faizi %1,50'ye çıkardı, altın 3.650 doların altına indi",
-      "etki": "negatif",
-      "kaynak": "Kitco",
-      "url": "https://www.kitco.com/news/article/2026-12-18/gold-falls-below-3650-silver-sheds-25-bank-japan-hikes-rates-us-dollar",
-      "yorum": "BoJ 7-2 oyla faizi 25 baz puan artırdı (bu yıl üçüncü artırım). Dolar endeksi yine de 106 civarında yükseldi, spot altın %1,38 geriledi; piyasa Ocak'ta Fed artırımı için yaklaşık %85 ihtimal veriyor."
-    },
-    {
-      "baslik": "Altın 3.630 dolara kadar geriledi: tüketici güveni beklentiyi aştı",
-      "etki": "negatif",
-      "kaynak": "Kitco",
-      "url": "https://www.kitco.com/news/article/2026-12-18/gold-price-slides-session-low-3630oz-after-final-consumer-sentiment-rises",
-      "yorum": "Michigan güven endeksi 56,4 geldi (beklenti 55,8); enflasyon beklentileri düştü ama ekonominin dayanıklı görünmesi Fed'in sıkı kalma ihtimalini korudu. Altın günü yaklaşık %1,7 düşüşle dipte geçirdi."
-    },
-    {
-      "baslik": "UBS: 2027 sonu için altın 5.000 dolar, senaryolar geniş",
-      "etki": "pozitif",
-      "kaynak": "Kitco",
-      "url": "https://www.kitco.com/news/article/2026-12-16/ubs-forecast-sees-gold-back-above-5500oz-2027-if-ai-bet-fails-and-economy",
-      "yorum": "UBS ana senaryoda 5.000 dolar bekliyor; yüksek reel faiz ve güçlü dolar kısa vadede altını 4.000 doların altında tutabilir diyor. Uzun vadeli bakış olumlu, kısa vadeli baskıyı da kabul ediyor."
-    },
-    {
-      "baslik": "UBS 5.000, Goldman 4.650 dolar hedefliyor",
+      "baslik": "UBS: altın 2027 sonunda 5.000 dolar, Goldman 4.650 dolar",
       "etki": "pozitif",
       "kaynak": "investingLive",
       "url": "https://investinglive.com/commodities/ubs-sees-gold-at-5-000-by-end-2027-well-above-goldman-s-4-650-call/",
-      "yorum": "2027 sonu hedefleri bugünkü fiyatın çok üzerinde; uzun vadede yukarı yönlü bir çerçeve çiziyor ama yakın vadeli yönü belirlemiyor."
+      "yorum": "Kurum hedefleri bugünkü seviyenin çok üzerinde; uzun vadede yukarı yönlü çerçeve çiziyor ama yakın vadeli yönü belirlemiyor."
     },
     {
-      "baslik": "Merkez bankası alımları sürüyor, Heraeus 2027 için geniş bant veriyor",
+      "baslik": "UBS: yapay zeka beklentisi tutmazsa ve ekonomi zayıflarsa altın 2027'de 5.500 doların üzerine çıkabilir",
       "etki": "pozitif",
       "kaynak": "Kitco",
-      "url": "https://www.kitco.com/news/article/2026-12-18/gold-falls-below-3650-silver-sheds-25-bank-japan-hikes-rates-us-dollar",
-      "yorum": "Merkez bankaları 2026'nın ilk dokuz ayında 675 ton aldı (yıllık %6 artış). Heraeus bu alımların 2027'de fiyata taban oluşturmasını bekliyor; tahmin aralığı 3.250-5.000 dolar."
+      "url": "https://www.kitco.com/news/article/2026-12-16/ubs-forecast-sees-gold-back-above-5500oz-2027-if-ai-bet-fails-and-economy",
+      "yorum": "Başlığa göre UBS'nin iyimser senaryosu ekonomik zayıflama ve yapay zeka beklentisinin bozulmasına bağlı; ana senaryo değil, uzun vade için yukarı risk."
     },
     {
-      "baslik": "TCMB rezervleri 140,2 milyar dolar oldu",
-      "etki": "notr",
-      "kaynak": "Foreks (AA)",
-      "url": "https://www.foreks.com/haber/detay/6b1a902f6e0b5121d8579491/AA/tr/yenileme-merkez-bankasi-rezervleri-140-2-milyar-dolar-oldu-10-12-26/",
-      "yorum": "10 Aralık tarihli veri; rezerv tarafı kur istikrarına işaret ediyor, gram altında TL bacağının oynaklığını şimdilik sınırlı tutuyor. Haberin ayrıntısını okuyamadığım için yalnızca başlıktaki rakamı aktarıyorum."
+      "baslik": "Düz seyreden perakende satışlar sonrası altında satış baskısı",
+      "etki": "negatif",
+      "kaynak": "Kitco",
+      "url": "https://www.kitco.com/news/article/2026-12-16/gold-price-sees-solid-selling-pressure-follow-flat-retail-sales-numbers",
+      "yorum": "Başlığa göre 16 Aralık'ta altın, düz gelen ABD perakende satışları sonrası satış gördü; detayını okuyamadığım için yalnızca başlıktaki bilgiyi aktarıyorum."
+    },
+    {
+      "baslik": "Fed'in şahin 2027 tahminleri altını 3.790 dolara çekti",
+      "etki": "negatif",
+      "kaynak": "USAGOLD",
+      "url": "https://www.usagold.com/daily-precious-metals-market-report-december-10-2026/",
+      "yorum": "Başlığa göre 10 Aralık'ta TÜFE beklentiye uygun gelmesine rağmen Fed'in sıkı 2027 tahminleri altını düşürdü; faiz beklentisi altın için ana baskı kaynağı olmayı sürdürüyor."
     }
   ],
   "trader_gorusleri": [
     {
-      "kim": "Kitco teknik yorumu",
-      "gorus": "Spot altında direnç 3.651,63 ve 3.687,59 dolar; destek 3.634 ve 3.612 dolar. 3.612 altı 3.570,13 dolara kapı açıyor; boğaların 3.710,22 doların üzerinde kapanış yapması gerekiyor.",
-      "kaynak": "https://www.kitco.com/news/article/2026-12-18/gold-falls-below-3650-silver-sheds-25-bank-japan-hikes-rates-us-dollar"
-    },
-    {
       "kim": "UBS",
-      "gorus": "2027 sonu ana senaryo 5.000 dolar; yüksek reel faiz ve güçlü dolar kısa vadede altını 4.000 doların altına itebilir, ancak yapısal alıcıların bu seviyede destek vermesini bekliyor.",
+      "gorus": "2027 sonu için ons altında 5.000 dolar hedefi; yapay zeka beklentisi bozulur ve ekonomi zayıflarsa 5.500 doların üzeri senaryosu.",
       "kaynak": "https://www.kitco.com/news/article/2026-12-16/ubs-forecast-sees-gold-back-above-5500oz-2027-if-ai-bet-fails-and-economy"
     },
     {
       "kim": "Goldman Sachs",
-      "gorus": "2027 sonu için 4.650 dolar hedefi.",
+      "gorus": "2027 sonu için ons altında 4.650 dolar hedefi.",
       "kaynak": "https://investinglive.com/commodities/ubs-sees-gold-at-5-000-by-end-2027-well-above-goldman-s-4-650-call/"
-    },
-    {
-      "kim": "Heraeus",
-      "gorus": "Merkez bankası alımları ve sabit ETF varlıkları 2027'de altına taban oluşturur; altın için 3.250-5.000 dolar, gümüş için 35-75 dolar aralığı bekliyor.",
-      "kaynak": "https://www.kitco.com/news/article/2026-12-18/gold-falls-below-3650-silver-sheds-25-bank-japan-hikes-rates-us-dollar"
     }
   ],
   "takvim": [
-    {"zaman": "Cum 18 Ara (bugün)", "olay": "ABD vadeli/opsiyon vade sonu (yaklaşık 9 trilyon dolarlık sözleşme) ve CFTC pozisyon raporu", "onem": "orta"},
-    {"zaman": "Çar 23 Ara", "olay": "ABD PCE enflasyonu (Kasım) ve 3. çeyrek GSYH", "onem": "yuksek"}
+    {"zaman": "Cum 18 Ara gece / hafta sonu", "olay": "Piyasalar kapanıyor; pazartesi açılışında boşluk riski", "onem": "orta"},
+    {"zaman": "Çar 23 Ara 17:30", "olay": "ABD PCE enflasyonu ve GSYH (09:30 ET)", "onem": "yuksek"}
   ],
   "riskler": [
-    "Fed'in Ocak'ta faiz artırması ve sonrasında yeni artırım sinyali; dolar ve tahvil faizinde yeni yükseliş",
-    "3.612 dolar desteğinin kırılması halinde teknik satışların hızlanması",
-    "Aşırı satım bölgesinden sert tepki yükselişi; kısa vadeli aşağı görüşü bozabilir",
-    "Yıl sonu likidite inceliği nedeniyle sert ve tutarsız fiyat hareketleri; USD/TRY ve Kapalıçarşı farkı bu çalışmada ayrıca araştırılmadı"
+    "Fed'in sıkı duruşu ve yüksek ABD tahvil faizi (%4,98); dolar endeksinde yeni yükseliş",
+    "Hafta sonu haber akışı nedeniyle pazartesi açılışında fiyat boşluğu",
+    "Yıl sonu likidite inceliği nedeniyle sert ve tutarsız hareketler",
+    "Bu çalışmada USD/TRY, TCMB ve Kapalıçarşı farkı için yeni doğrulanmış veri bulunamadı; TL bacağı piyasa.json verisine dayanıyor"
   ]
 }
