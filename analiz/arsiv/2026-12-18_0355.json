@@ -1,0 +1,104 @@
+{
+  "olusturma": "2026-12-18T03:55:12+00:00",
+  "ozet": "Ons altın yaklaşık 3.700 dolar, gram altın yaklaşık 6.120 TL; iki haftanın dibinden toparlanma sürüyor ama haftalık bazda hâlâ yaklaşık %4-5 aşağıda. Piyasa Ocak'ta ABD'de faiz artırımını yüksek olasılıkla (%83 civarı) fiyatlıyor, BoJ da bugün faizi %1,5'e çıkardı; küresel sıkılaşma altının yukarı yönünü sınırlıyor. Gram altın kısa ortalamaların üzerinde, 50 ve 200 günlük ortalamaların (6.270 / 6.353 TL) altında.",
+  "vadeler": {
+    "kisa": {
+      "yon": "yatay",
+      "guven": 45,
+      "yorum": "1-3 gün: Teknik tablo yukarı (fiyat EMA20/50 üstünde) ancak kısa vade karnesi son 20 tahminde 4 isabet; bu yüzden teknik sinyale tam güvenmiyorum. Fed artırım beklentisi ve yıl sonu ince likidite yükselişleri sınırlıyor.",
+      "hedef": "6.098-6.190 TL bandı; 6.142 ve 6.187 TL dirençleri izleniyor",
+      "iptal": "6.098 TL altında kapanış (aşağı) veya 6.206 TL üzeri kapanış (yukarı)"
+    },
+    "orta": {
+      "yon": "asagi",
+      "guven": 50,
+      "yorum": "2-6 hafta: Fiyat 50 (6.270) ve 200 günlük (6.353 TL) ortalamaların altında; Ocak sonu Fed artırımı ihtimali yüksek fiyatlanıyor. Bu vadede geçmiş isabet düşük (18 tahminde 2 doğru), bu yüzden güven 50'de.",
+      "hedef": "5.941 TL desteği; kırılırsa 5.580 TL yıl içi dip",
+      "iptal": "6.353 TL üzerinde kalıcı kapanış veya dolar ve tahvil faizinde belirgin gevşeme"
+    },
+    "uzun": {
+      "yon": "yatay",
+      "guven": 40,
+      "yorum": "3-12 ay: Büyük bankalar 2027 sonu için ons hedeflerini hâlâ bugünkü seviyenin çok üzerinde tutuyor (UBS 5.000, Goldman 4.650 dolar), ama sıkılaşma döngüsü sürdükçe yön belirsiz. TL değer kaybı gram altına destek verirken TCMB'nin sıkı duruşu bunu sınırlıyor.",
+      "hedef": "Geniş bant: yaklaşık 5.580-7.355 TL",
+      "iptal": "5.580 TL altında kalıcı kırılım (aşağı) veya 7.355 TL üzeri (yukarı)"
+    }
+  },
+  "ana_senaryo": "Ons 3.600-3.790 dolar bandında kalır, gram altın 6.090-6.200 TL arasında dalgalanır; faiz artırımı beklentisi yükselişleri sınırlar.",
+  "alternatif_senaryo": "Dolar ve tahvil faizi gevşer, ons 3.790 doları aşarsa gram altın 6.206 TL direncine, sonra 6.345 TL'ye uzanır. Tersi durumda ons 3.600 doların altına inerse gram 5.941 TL desteği gündeme gelir.",
+  "haberler": [
+    {
+      "baslik": "BoJ faizi %1,5'e çıkardı; karar 7'ye 2 oyla alındı",
+      "etki": "negatif",
+      "kaynak": "Pollar",
+      "url": "https://pollar.news/en/event/japan-raises-rates-to-15",
+      "yorum": "Küresel sıkılaşma sürüyor; ekonomistler 2027'de daha fazla artırım bekliyor, getirisiz altın için ortam olumsuz."
+    },
+    {
+      "baslik": "Fed'in Ocak'ta faiz artırma ihtimali %82,7'ye çıktı (CME FedWatch)",
+      "etki": "negatif",
+      "kaynak": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/personal-finance/investing/article/gold-prices-today-thursday-december-17-2026-gold-prices-move-lower-on-a-host-of-economic-pressures-123256062.html",
+      "yorum": "Güçlü dolar ve yükselen tahvil faizi altını bir haftada yaklaşık %4,7 aşağı çekti; artırım beklentisi yükselişleri baskılıyor."
+    },
+    {
+      "baslik": "ECB mevduat faizini %2,75'e çıkardı, 2027 enflasyon tahminini %3,1'e yükseltti",
+      "etki": "negatif",
+      "kaynak": "FXStreet",
+      "url": "https://fxstreet.com/news/ecb-raises-its-inflation-forecast-more-than-its-rates-and-euro-gains-202612172245",
+      "yorum": "Sıkılaşma küresel; euro'nun toparlanması doları geri çekerek ons'a kısmi destek verdi."
+    },
+    {
+      "baslik": "XAU/USD için 'yükselişte sat' görünümü sürüyor",
+      "etki": "negatif",
+      "kaynak": "FXStreet",
+      "url": "https://www.fxstreet.com/analysis/gold-price-forecast-xau-usd-remains-a-sell-on-bounce-trade-202612170314",
+      "yorum": "Teknik yorumcular yükselişleri satış fırsatı olarak görüyor; temkinli ton gram altına da yansıyor."
+    },
+    {
+      "baslik": "TCMB politika faizini %36'da sabit tuttu",
+      "etki": "notr",
+      "kaynak": "Alomaliye",
+      "url": "https://www.alomaliye.com/2026/12/10/tcmb-politika-faizini-yuzde-36da-tuttu/",
+      "yorum": "Sıkı duruş sürüyor; kurda ani sıçrama riski düşük, gram altındaki TL kaynaklı yükselişi sınırlıyor."
+    },
+    {
+      "baslik": "Altın ETF'leri ilk 11 ayda yaklaşık 40 milyar dolar giriş aldı; Kasım'da 1,6 milyar dolar çıkış",
+      "etki": "notr",
+      "kaynak": "Miningmx (WGC verisi)",
+      "url": "https://miningmx.com/2026-12-10-gold-etf-demand-holds-up-despite-price-slump/",
+      "yorum": "Fiyat düşüşüne rağmen yatırımcı ilgisi kaybolmadı ama 2025'in çok altında."
+    }
+  ],
+  "trader_gorusleri": [
+    {
+      "kim": "UBS",
+      "gorus": "Altını 'cazip' derecelendiriyor; Aralık 2027 için ons hedefi 5.000 dolar.",
+      "kaynak": "https://investinglive.com/commodities/ubs-sees-gold-at-5-000-by-end-2027-well-above-goldman-s-4-650-call/"
+    },
+    {
+      "kim": "Goldman Sachs",
+      "gorus": "Altının 4.600 doların üzerine dönmesini ve 2027 sonunda 4.650 dolara ulaşmasını bekliyor.",
+      "kaynak": "https://investinglive.com/commodities/ubs-sees-gold-at-5-000-by-end-2027-well-above-goldman-s-4-650-call/"
+    },
+    {
+      "kim": "CIBC",
+      "gorus": "2027'de 5.200 dolara toparlanma bekliyor; mevcut çeyrek tahminini 4.500 dolara düşürmüş.",
+      "kaynak": "https://investinglive.com/commodities/ubs-sees-gold-at-5-000-by-end-2027-well-above-goldman-s-4-650-call/"
+    },
+    {
+      "kim": "FXStreet analizi",
+      "gorus": "XAU/USD 'yükselişte sat' işlemi olarak görülüyor.",
+      "kaynak": "https://www.fxstreet.com/analysis/gold-price-forecast-xau-usd-remains-a-sell-on-bounce-trade-202612170314"
+    }
+  ],
+  "takvim": [
+    {"zaman": "Cum 18 Ara 10:30 (İstanbul)", "olay": "BoJ Başkanı Ueda basın toplantısı (15:30 Tokyo)", "onem": "orta"}
+  ],
+  "riskler": [
+    "Dolar ve tahvil faizinde yeni yükseliş (Fed Ocak artırımı beklentisi)",
+    "BoJ rehberliğine dolar/yen üzerinden sert tepki",
+    "Yıl sonu likidite inceliği nedeniyle sert ve tutarsız fiyat hareketleri",
+    "Grafikler vadeli ons kullandığı ve Kapalıçarşı'da fiyat farkı olabildiği için görülen fiyat farklı olabilir"
+  ]
+}
