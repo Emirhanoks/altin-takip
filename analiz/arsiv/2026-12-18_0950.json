@@ -1,0 +1,93 @@
+{
+  "olusturma": "2026-12-18T09:50:16+00:00",
+  "ozet": "Ons altın 10 Aralık'taki 3.850 dolar civarındaki zirveden geri çekilip 3.650-3.690 dolar bandında tutunuyor; gram altın yaklaşık 6.099 TL. Güçlü dolar ve yüksek ABD tahvil faizi yukarı yönü sınırlıyor, teknik tablo üç vadede de aşağı. Kısa vade karnesi zayıf olduğu için kısa vadede yatay ve temkinli kalıyorum.",
+  "vadeler": {
+    "kisa": {
+      "yon": "yatay",
+      "guven": 45,
+      "yorum": "1-3 gün: Teknik puan aşağı (fiyat EMA20 ve EMA50 altında, RSI 46,5), ancak kısa vade karnesi son 20 tahminde 5 isabet olduğundan sinyale tam güvenmiyorum. Ons 3.690-3.700 dolar direncin altında kaldıkça yukarı sınırlı; yıl sonu likidite inceliği oynaklığı artırabilir.",
+      "hedef": "6.070-6.140 TL bandı; dirençler 6.114 ve 6.142 TL, destekler 6.084 ve 6.068 TL",
+      "iptal": "6.068 TL altında kapanış (aşağı) veya 6.142 TL üzerinde kapanış (yukarı)"
+    },
+    "orta": {
+      "yon": "asagi",
+      "guven": 50,
+      "yorum": "2-6 hafta: Fiyat 50 günlük (6.264) ve 200 günlük (6.351 TL) ortalamaların altında, EMA50 < EMA200. Dolar ve tahvil faizi güçlü kaldıkça baskı sürer. Bu vadede geçmiş isabet düşük (18 tahminde 2 doğru), güveni 50'de tutuyorum.",
+      "hedef": "5.983 TL desteği; kırılırsa 5.839 TL, ardından 5.580 TL yıl içi dip",
+      "iptal": "6.351 TL üzerinde kalıcı kapanış veya dolar ile tahvil faizinde belirgin gevşeme"
+    },
+    "uzun": {
+      "yon": "yatay",
+      "guven": 40,
+      "yorum": "3-12 ay: Teknik göstergeler aşağı; ancak UBS 2027 sonu için 5.000 dolar, Goldman Aralık 2027 için 4.650 dolar hedefliyor, yani kurumlar mevcut seviyenin üzerini görüyor. Faiz ve dolar yönü belirsiz olduğundan geniş bantta yatay, güven düşük. TL'nin kontrollü değer kaybı gram altına taban desteği sağlıyor.",
+      "hedef": "Geniş bant: yaklaşık 5.580-7.355 TL",
+      "iptal": "5.580 TL altında kalıcı kırılım (aşağı) veya 7.355 TL üzeri (yukarı)"
+    }
+  },
+  "ana_senaryo": "Ons 3.600-3.790 dolar bandında kalır, gram altın 6.070-6.200 TL arasında dalgalanır; güçlü dolar ve yüksek tahvil faizi yükselişleri sınırlar.",
+  "alternatif_senaryo": "Dolar ve tahvil faizi gevşer, ons 3.790 doları aşarsa gram altın 6.206 TL direncine, sonra 6.351 TL'ye uzanır. Tersi durumda ons 3.600 doların altına inerse gram altın 5.983 TL desteğini sınar.",
+  "haberler": [
+    {
+      "baslik": "Altın iki haftanın dibine indi: dolar ve tahvil faizi yükseldi, Ocak'ta Fed artırımı endişesi",
+      "etki": "negatif",
+      "kaynak": "Kitco / Reuters",
+      "url": "https://www.kitco.com/news/off-the-wire/2026-12-16/gold-dips-two-week-low-dollar-yields-rise-fed-hike-concerns-loom",
+      "yorum": "Spot altın 16 Aralık'ta 3.621 dolara kadar indi; faiz artırımı beklentisi getirisiz altın üzerinde baskı yapıyor."
+    },
+    {
+      "baslik": "Dolar endeksi 21 ayın zirvesinde; altın %1'in üzerinde değer kaybetti",
+      "etki": "negatif",
+      "kaynak": "FXStreet",
+      "url": "https://www.fxstreet.com/news/gold-slips-over-1-as-us-dollar-hits-fresh-21-month-high-202612161100",
+      "yorum": "Güçlü dolar ons bacağını baskılıyor; ons için 3.670 direnç, 3.504 destek olarak izleniyor."
+    },
+    {
+      "baslik": "UBS: 2027 sonu için 5.000 dolar baz hedef; kalıcı enflasyonda Fed 5,25%'e çıkarsa fiyat önce 4.000 dolara kadar gerileyebilir",
+      "etki": "pozitif",
+      "kaynak": "Mitrade",
+      "url": "https://www.mitrade.com/insights/commodity-analysis/gold/gold-dips-strong-dollar-ubs-5500",
+      "yorum": "Uzun vadeli kurum görünümü destekleyici; kısa vadede ons 3.690-3.700 dolar direncin altında."
+    },
+    {
+      "baslik": "Goldman Sachs altın hedefini Kasım'da iki kez düşürdü: Aralık 2027 için 4.650 dolar",
+      "etki": "notr",
+      "kaynak": "Cryptonomist",
+      "url": "https://en.cryptonomist.ch/2026/12/10/goldman-sachs-gold-price-2/",
+      "yorum": "Hedefler indirilse de mevcut fiyatın üzerinde; uzun vadede yukarı potansiyele işaret ediyor, kısa vadeyi değiştirmiyor."
+    },
+    {
+      "baslik": "TCMB politika faizini %36'da sabit tuttu",
+      "etki": "notr",
+      "kaynak": "Hisse.net",
+      "url": "https://www.hisse.net/haber/merkez-bankasi-2026-yilinin-son-faiz-kararini-acikladi-sabit-tuttu-111226",
+      "yorum": "Sürpriz yok; kur tarafında TL'nin kontrollü değer kaybı gram altına taban desteği veriyor."
+    }
+  ],
+  "trader_gorusleri": [
+    {
+      "kim": "UBS",
+      "gorus": "Baz senaryoda 2027 sonu 5.000 dolar; yapay zekâ balonu patlarsa 5.500 doların üzeri, kalıcı enflasyonda Fed 5,25%'e çıkarsa önce 4.000 dolara geri çekilme. 4.000 doların altındaki gerilemelerde kademeli birikim öneriyor.",
+      "kaynak": "https://www.mitrade.com/insights/commodity-analysis/gold/gold-dips-strong-dollar-ubs-5500"
+    },
+    {
+      "kim": "Goldman Sachs",
+      "gorus": "Aralık 2027 hedefi 4.650 dolar (Kasım'da 5.400'den 4.800'e, sonra 4.650'ye indirildi); 2026 sonu tahmini 4.150 dolar. Merkez bankalarının ayda yaklaşık 60 ton alım yapacağı varsayımı.",
+      "kaynak": "https://en.cryptonomist.ch/2026/12/10/goldman-sachs-gold-price-2/"
+    },
+    {
+      "kim": "FXStreet teknik analizi",
+      "gorus": "Ons için 3.670 dolar direnç, 3.504 dolar destek; RSI zayıf bölgede.",
+      "kaynak": "https://www.fxstreet.com/news/gold-slips-over-1-as-us-dollar-hits-fresh-21-month-high-202612161100"
+    }
+  ],
+  "takvim": [
+    {"zaman": "Cum 18 Ara 11:00", "olay": "BoJ faiz kararı (yen ve dolar etkisi)", "onem": "orta"},
+    {"zaman": "Sal 23 Ara 17:30", "olay": "ABD PCE enflasyonu ve GSYH", "onem": "yuksek"}
+  ],
+  "riskler": [
+    "Dolar ve tahvil faizinde yeni yükseliş (Fed faiz artırımı beklentisi)",
+    "Yıl sonu likidite inceliği nedeniyle sert ve tutarsız fiyat hareketleri",
+    "Bu çalışmada TCMB ayrıntıları, WGC ve ETF akışları ile CFTC verileri doğrulanamadığı için dahil edilmedi",
+    "Grafikler vadeli ons kullandığı ve Kapalıçarşı'da fiyat farkı olabildiği için görülen fiyat farklı olabilir"
+  ]
+}
