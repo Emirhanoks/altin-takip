@@ -1,0 +1,74 @@
+{
+  "olusturma": "2026-12-18T06:50:00+00:00",
+  "ozet": "Ons altın 16 Aralık'ta 3.620 dolar civarında iki haftanın dibini gördü; şimdi yaklaşık 3.695 dolara toparlanmış durumda, gram altın yaklaşık 6.104 TL. Dolar 21 ayın zirvesine yakın, Ocak'ta Fed artırımı olasılığı yaklaşık %80-83 fiyatlanıyor; bu, getirisiz altının yukarı yönünü sınırlıyor. Teknik tablo üç vadede de aşağı yönlü, ancak kısa vadeli tahmin karnesi zayıf olduğu için temkinliyim.",
+  "vadeler": {
+    "kisa": {
+      "yon": "yatay",
+      "guven": 45,
+      "yorum": "1-3 gün: Teknik puan aşağı (fiyat EMA20 ve EMA50 altında, RSI 47), fakat kısa vade karnesi son 20 tahminde 5 isabet; bu yüzden teknik sinyale tam güvenmiyorum. Dip sonrası toparlanma ile güçlü dolar birbirini dengeliyor, yıl sonu likidite inceliği oynaklığı artırabilir.",
+      "hedef": "6.070-6.140 TL bandı; 6.114 ve 6.142 TL dirençleri, 6.089 ve 6.068 TL destekleri",
+      "iptal": "6.068 TL altında kapanış (aşağı) veya 6.142 TL üzerinde kapanış (yukarı)"
+    },
+    "orta": {
+      "yon": "asagi",
+      "guven": 50,
+      "yorum": "2-6 hafta: Fiyat 50 günlük (6.269) ve 200 günlük (6.353 TL) ortalamaların altında. Ocak artırımı beklentisi ve dolar gücü sürerse baskı devam eder. Bu vadede geçmiş isabet düşük (18 tahminde 2 doğru), güveni 50'de tutuyorum.",
+      "hedef": "5.941 TL desteği; kırılırsa 5.580 TL yıl içi dip",
+      "iptal": "6.353 TL üzerinde kalıcı kapanış veya dolar ve tahvil faizinde belirgin gevşeme"
+    },
+    "uzun": {
+      "yon": "yatay",
+      "guven": 40,
+      "yorum": "3-12 ay: Teknik göstergeler aşağı, ancak sıkılaşma döngüsü ve dolar gücü ne kadar süreceği belirsiz. Doğrulanmış bir uzun vade kurum hedefi bulamadığım için geniş bantta yatay görüyorum. TL'nin kontrollü değer kaybı gram altına taban desteği sağlıyor.",
+      "hedef": "Geniş bant: yaklaşık 5.580-7.355 TL",
+      "iptal": "5.580 TL altında kalıcı kırılım (aşağı) veya 7.355 TL üzeri (yukarı)"
+    }
+  },
+  "ana_senaryo": "Ons 3.600-3.790 dolar bandında kalır, gram altın 6.070-6.200 TL arasında dalgalanır; Fed artırım beklentisi ve güçlü dolar yükselişleri sınırlar.",
+  "alternatif_senaryo": "Dolar ve tahvil faizi gevşer, ons 3.790 doları aşarsa gram altın 6.206 TL direncine, sonra 6.345 TL'ye uzanır. Tersi durumda ons 3.600 doların altına inerse gram altın 5.941 TL desteğini sınar.",
+  "haberler": [
+    {
+      "baslik": "Altın iki haftanın dibine indi: dolar ve tahvil faizi yükseldi, Ocak'ta Fed artırımı olasılığı %83",
+      "etki": "negatif",
+      "kaynak": "Kitco / Reuters",
+      "url": "https://www.kitco.com/news/off-the-wire/2026-12-16/gold-dips-two-week-low-dollar-yields-rise-fed-hike-concerns-loom",
+      "yorum": "Spot altın %2,3 düşüp 3.621 dolara indi; Williams'ın daha fazla artırım ihtimaline işaret etmesi baskıyı artırdı."
+    },
+    {
+      "baslik": "Dolar endeksi 21 ayın zirvesinde; altın %1'in üzerinde değer kaybetti",
+      "etki": "negatif",
+      "kaynak": "FXStreet",
+      "url": "https://www.fxstreet.com/news/gold-slips-over-1-as-us-dollar-hits-fresh-21-month-high-202612161100",
+      "yorum": "Fed nokta grafiği 2027'de iki artış daha gösteriyor; ons için 3.670 direnç, 3.504 destek olarak izleniyor."
+    },
+    {
+      "baslik": "Citi: yapay zekâ kaynaklı siber riskler fiziki altın talebini destekleyebilir",
+      "etki": "pozitif",
+      "kaynak": "Kitco / Reuters",
+      "url": "https://www.kitco.com/news/off-the-wire/2026-12-16/gold-dips-two-week-low-dollar-yields-rise-fed-hike-concerns-loom",
+      "yorum": "Orta-uzun vadede güvenli liman talebi için destekleyici, ancak kısa vadede fiyatı belirleyen unsur faiz beklentisi."
+    }
+  ],
+  "trader_gorusleri": [
+    {
+      "kim": "Citi",
+      "gorus": "Yapay zekâ kaynaklı siber güvenlik risklerinin fiziki altın talebini destekleyebileceğini söylüyor.",
+      "kaynak": "https://www.kitco.com/news/off-the-wire/2026-12-16/gold-dips-two-week-low-dollar-yields-rise-fed-hike-concerns-loom"
+    },
+    {
+      "kim": "FXStreet teknik analizi",
+      "gorus": "Ons için 3.670 (20 günlük ortalama/Bollinger orta bandı) direnç, 3.504 (alt bant) destek; RSI 42 ile zayıf bölgede.",
+      "kaynak": "https://www.fxstreet.com/news/gold-slips-over-1-as-us-dollar-hits-fresh-21-month-high-202612161100"
+    }
+  ],
+  "takvim": [
+    {"zaman": "Cum 18 Ara (gün içi)", "olay": "BoJ sonrası yen ve dolar hareketleri", "onem": "orta"},
+    {"zaman": "Sal 23 Ara 17:30", "olay": "ABD PCE enflasyonu ve GSYH", "onem": "yuksek"}
+  ],
+  "riskler": [
+    "Dolar ve tahvil faizinde yeni yükseliş (Ocak Fed artırımı beklentisi)",
+    "Yıl sonu likidite inceliği nedeniyle sert ve tutarsız fiyat hareketleri",
+    "Haber akışı bu çalışmada sınırlı doğrulanabildi; ECB/BoJ/TCMB gelişmeleri bu analize dahil edilmedi",
+    "Grafikler vadeli ons kullandığı ve Kapalıçarşı'da fiyat farkı olabildiği için görülen fiyat farklı olabilir"
+  ]
+}
