@@ -1,0 +1,93 @@
+{
+  "olusturma": "2026-12-18T15:50:20+00:00",
+  "ozet": "Ons altın iki haftalık dipten (3.613 dolar) toparlanıp 17 Aralık'ta 3.720 dolara kadar çıktı, sonra 3.700 doların altına geri döndü; güncel veride ons yaklaşık 3.675 dolar, gram altın yaklaşık 6.074 TL. Yükselişi zayıflayan dolar ve açığa satanların geri alımı taşıdı; Ocak'ta Fed faiz artırımı beklentisi (yaklaşık %80) ve 10 yıllık faizin %4,97'ye çıkması tavan çiziyor. Teknik tablo üç vadede aşağı, ancak kısa vade karnesi zayıf olduğu için kısa vadede yatay kalıyorum.",
+  "vadeler": {
+    "kisa": {
+      "yon": "yatay",
+      "guven": 45,
+      "yorum": "1-3 gün: Teknik puan aşağı (fiyat EMA20 ve EMA50 altında, RSI 41,8), ancak kısa vade karnesi son 20 tahminde 6 isabet olduğundan sinyale tam güvenmiyorum. Ons için Kitco 3.612 dolar desteği ve 3.760 dolar direnci gösteriyor; yıl sonu inceliği ve 23 Aralık PCE verisi öncesi dar, oynak bir bant bekliyorum.",
+      "hedef": "6.020-6.100 TL bandı; destekler 6.068 ve 6.048 TL, dirençler 6.084 ve 6.098 TL",
+      "iptal": "6.048 TL altında kapanış (aşağı) veya 6.100 TL üzerinde kapanış (yukarı)"
+    },
+    "orta": {
+      "yon": "asagi",
+      "guven": 50,
+      "yorum": "2-6 hafta: Fiyat 50 ve 200 günlük ortalamaların (6.263 ve 6.351 TL) altında. Ocak Fed toplantısında artırım ihtimali yüksek fiyatlanıyor, dolar endeksi 106 üzerinde yılın zirvelerini test ediyor; bu ortam altına baskı yapıyor. Bu vadede geçmiş isabet düşük (18 tahminde 2), güveni 50'de tutuyorum.",
+      "hedef": "5.983 TL desteği; kırılırsa 5.839 TL",
+      "iptal": "6.351 TL üzerinde kalıcı kapanış veya dolar ile tahvil faizinde belirgin gevşeme"
+    },
+    "uzun": {
+      "yon": "yatay",
+      "guven": 40,
+      "yorum": "3-12 ay: Teknik aşağı, ancak Dünya Altın Konseyi (WGC) 2027 ana senaryosunda fiyatın bugünkü seviyeler çevresinde (yaklaşık ±%5) kalmasını bekliyor. Faiz ve dolar yönü belirsiz olduğundan geniş bantta yatay, güven düşük.",
+      "hedef": "Geniş bant: yaklaşık 5.580-7.355 TL",
+      "iptal": "5.580 TL altında kalıcı kırılım (aşağı) veya 7.355 TL üzeri (yukarı)"
+    }
+  },
+  "ana_senaryo": "Ons 3.610-3.760 dolar bandında kalır, gram altın 6.020-6.150 TL arasında dalgalanır; Fed faiz artırımı beklentisi ve güçlü dolar yükselişleri sınırlar.",
+  "alternatif_senaryo": "Veriler zayıflar ve Fed'in sıkılaştırma beklentisi geriler, dolar çekilirse ons 3.760 doların üzerine çıkıp 3.800 dolara uzanabilir; gram altın 6.206 TL direncini sınar. Tersi durumda ons 3.630 doların altında kapanış 3.530-3.550 dolar bölgesini açar, gram altın 5.983 TL desteğine iner.",
+  "haberler": [
+    {
+      "baslik": "Altın iki haftalık dipten döndü, kazancını kısmen geri verdi",
+      "etki": "negatif",
+      "kaynak": "Guardian Gold (Kitco verisi)",
+      "url": "https://guardian-gold.com.au/market-updates/overnight-summary-precious-metals-prices-18-12-2026/",
+      "yorum": "Zayıflayan dolar ve açığa satanların geri alımı altını 3.720 dolara taşıdı; yükselen tahvil faizi ve Ocak'ta Fed artırımı beklentisi kazancı sınırladı. Spot gün sonunda 3.700 doların altına indi."
+    },
+    {
+      "baslik": "Altın ve gümüş düştü: dolar yılın zirvesini test ediyor",
+      "etki": "negatif",
+      "kaynak": "Kitco",
+      "url": "https://www.kitco.com/news/article/2026-12-16/gold-and-silver-prices-decline-us-dollar-tests-yearly-highs-wall-street",
+      "yorum": "Perakende satışlar beklentiden güçlü geldi (%0,7 karşı %0,4 beklenti), Ocak'ta çeyrek puan artırım ihtimali yaklaşık %80. Kitco: 3.630 dolar altı kapanış 3.530-3.550 dolar bölgesini açabilir."
+    },
+    {
+      "baslik": "WGC: 2027'de altın fiyatını makro koşullar belirleyecek",
+      "etki": "notr",
+      "kaynak": "Kitco",
+      "url": "https://www.kitco.com/news/article/2026-12-10/macro-will-drive-gold-prices-2027-central-banks-china-and-india-will-play",
+      "yorum": "Ana senaryoda fiyat bugünkü seviyelerde ±%5 bantta; yüksek faiz ve güçlü dolarla düşüş, zayıflayan ekonomiyle yükseliş mümkün."
+    },
+    {
+      "baslik": "Altın ETF'leri fiyat düşüşüne rağmen talebi koruyor",
+      "etki": "pozitif",
+      "kaynak": "Miningmx (WGC verisi)",
+      "url": "https://miningmx.com/2026-12-10-gold-etf-demand-holds-up-despite-price-slump/",
+      "yorum": "Yılın ilk 11 ayında yaklaşık 40 milyar dolar giriş; Kasım'da çıkış olsa da girişler geri döndü, fiziksel talep düşüşte alıcı çıkarıyor."
+    },
+    {
+      "baslik": "ECB faizi %2,75'e çıkardı, BoE %4'te sabit bıraktı",
+      "etki": "notr",
+      "kaynak": "Guardian Gold (Kitco verisi)",
+      "url": "https://guardian-gold.com.au/market-updates/overnight-summary-precious-metals-prices-18-12-2026/",
+      "yorum": "Küresel sıkılaşma Fed'in faiz avantajını daraltırsa dolar zayıflayabilir, bu altına destek olur; ancak dolar şimdilik güçlü."
+    }
+  ],
+  "trader_gorusleri": [
+    {
+      "kim": "Chris Williamson (S&P Global Market Intelligence)",
+      "gorus": "Verilerin Aralık için yıllıklandırılmış %1 büyümeye işaret ettiğini, ekonomik zayıflama Fed'i sıkılaştırma planlarını gözden geçirmeye zorlarsa altına destek gelebileceğini söylüyor.",
+      "kaynak": "https://www.kitco.com/news/article/2026-12-16/gold-and-silver-prices-decline-us-dollar-tests-yearly-highs-wall-street"
+    },
+    {
+      "kim": "Kitco teknik yorumu",
+      "gorus": "Spot altında direnç 3.692,70 ve 3.706,80 dolar; destek 3.650 ve 3.630 dolar. 3.630 altı 3.530-3.550 dolar bölgesini açar, boğalar için hedef 3.800 dolar üzerinde kapanış.",
+      "kaynak": "https://www.kitco.com/news/article/2026-12-16/gold-and-silver-prices-decline-us-dollar-tests-yearly-highs-wall-street"
+    },
+    {
+      "kim": "Dünya Altın Konseyi (WGC)",
+      "gorus": "2027 ana senaryo: fiyat bugünkü seviyelerde ±%5 bantta kalır.",
+      "kaynak": "https://www.kitco.com/news/article/2026-12-10/macro-will-drive-gold-prices-2027-central-banks-china-and-india-will-play"
+    }
+  ],
+  "takvim": [
+    {"zaman": "Cum 18 Ara", "olay": "BoJ faiz kararı (%1,25'ten %1,50'ye artırım bekleniyordu; sonucu doğrulayamadım)", "onem": "orta"},
+    {"zaman": "Çar 23 Ara", "olay": "ABD PCE enflasyonu ve GSYH", "onem": "yuksek"}
+  ],
+  "riskler": [
+    "Fed'in Ocak'ta faiz artırması ve sonrasında artırım sinyali; dolar ve tahvil faizinde yeni yükseliş",
+    "Yıl sonu likidite inceliği nedeniyle sert ve tutarsız fiyat hareketleri",
+    "Artırım beklentisi zayıflarsa açığa satış geri alımlarıyla sert toparlanma",
+    "TCMB, USD/TRY ve Kapalıçarşı farkı bu çalışmada araştırılıp doğrulanamadığı için habere dahil edilmedi"
+  ]
+}
