@@ -1,11 +1,11 @@
 {
-  "olusturma": "2026-12-19T12:50:13+00:00",
-  "ozet": "Gram altın 6.075 TL (ons yaklaşık 3.678 dolar, USD/TRY 51,38) ile haftayı kapattı; 7 günde %1,4, 24 saatte %0,9 geriledi. Fed'in 9 Aralık'ta faizi 25 baz puan artırması ve ocak ayı için yeni artış beklentisi, güçlü dolarla birlikte baskı yapıyor. Piyasalar hafta sonu kapalı olduğu için yeni fiyat bilgisi yok; yön pazartesi açılışına ve çarşamba günkü ABD PCE/GDP verisine bağlı.",
+  "olusturma": "2026-12-19T15:49:37+00:00",
+  "ozet": "Gram altın 6.075 TL (ons yaklaşık 3.678 dolar, USD/TRY 51,38) ile haftayı kapattı; 7 günde %1,4 geriledi. Piyasalar hafta sonu kapalı, son analizden bu yana yeni fiyat bilgisi yok. Fed'in sıkı duruşu ve güçlü dolar baskı yapıyor; yön pazartesi açılışına ve çarşamba günkü ABD PCE/GDP verisine bağlı.",
   "vadeler": {
     "kisa": {
       "yon": "yatay",
       "guven": 40,
-      "yorum": "1-3 gün: Teknik tablo kararsız (fiyat EMA20 6.075 TL civarında, EMA50 6.086 TL altında, RSI 49) ve kısa vade karnesi zayıf (son 20 tahminde 8 isabet). Bu yüzden yatay ve düşük güven tercih ediyorum. Hafta sonu boşluğu riski var.",
+      "yorum": "1-3 gün: Teknik tablo kararsız (fiyat EMA20 6.075 TL civarında, EMA50 6.086 TL altında, RSI 49) ve kısa vade karnesi zayıf (son 20 tahminde 8 isabet). Bu yüzden yatay ve düşük güven tercih ediyorum. Hafta sonu açılış boşluğu riski var.",
       "hedef": "6.048-6.098 TL bandı; destek 6.068 ve 6.048, direnç 6.084 ve 6.098 TL",
       "iptal": "6.048 TL altında kapanış (aşağı), 6.098 TL üzerinde kapanış (yukarı)"
     },
@@ -81,9 +81,21 @@
     }
   ],
   "takvim": [
-    {"zaman": "Pazar akşamı / Pzt sabah (İstanbul)", "olay": "Küresel altın ve döviz piyasalarının haftalık açılışı; hafta sonu boşluğu riski", "onem": "orta"},
-    {"zaman": "Çar 17:30", "olay": "ABD PCE enflasyonu ve GDP (23 Aralık, 09:30 New York saati)", "onem": "yuksek"},
-    {"zaman": "Cum", "olay": "Noel: ABD piyasaları kapalı, işlem hacmi düşük", "onem": "orta"}
+    {
+      "zaman": "Pazar akşamı / Pzt sabah (İstanbul)",
+      "olay": "Küresel altın ve döviz piyasalarının haftalık açılışı; hafta sonu boşluğu riski",
+      "onem": "orta"
+    },
+    {
+      "zaman": "Çar 17:30",
+      "olay": "ABD PCE enflasyonu ve GDP (23 Aralık, 09:30 New York saati)",
+      "onem": "yuksek"
+    },
+    {
+      "zaman": "Cum",
+      "olay": "Noel: ABD piyasaları kapalı, işlem hacmi düşük",
+      "onem": "orta"
+    }
   ],
   "riskler": [
     "Çarşamba PCE verisi beklentiden yüksek gelirse Fed artırım beklentisi, dolar ve tahvil faizi altını daha da aşağı çekebilir.",
