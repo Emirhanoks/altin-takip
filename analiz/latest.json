@@ -1,11 +1,11 @@
 {
-  "olusturma": "2026-12-19T03:54:44+00:00",
-  "ozet": "Gram altın 6.071 TL (ons 3.675 dolar, USD/TRY 51,38) ile haftayı kapattı; 7 günde %1,5, 24 saatte %1,0 geriledi. Baskının ana nedeni Fed'in faiz artırımı sinyali ve güçlü dolar (dolar endeksi 106,4). Piyasalar hafta sonu kapalı; yön pazartesi açılışında Fed beklentisi, dolar ve tahvil faizine bağlı.",
+  "olusturma": "2026-12-19T06:49:49+00:00",
+  "ozet": "Gram altın 6.071 TL (ons 3.675 dolar, USD/TRY 51,38) ile haftayı kapattı; 7 günde %1,5, 24 saatte %1,0 geriledi. Baskı Fed'in artırım beklentisi ve güçlü dolardan (dolar endeksi 106,4) geliyor. Piyasalar hafta sonu kapalı; yön pazartesi açılışında Fed beklentisi, dolar ve tahvil faizine bağlı, haftanın ana verisi çarşamba ABD PCE ve GDP.",
   "vadeler": {
     "kisa": {
       "yon": "yatay",
       "guven": 40,
-      "yorum": "1-3 gün: Teknik tablo aşağı (fiyat EMA20 6.074 ve EMA50 6.086 TL altında, RSI 46) ve Fed baskısı sürüyor; ama fiyat destek bölgesine yakın ve kısa vade karnesi zayıf (son 20 tahminde 6 isabet). Bu yüzden aşağı yönde ısrar etmeyip yatay ve düşük güven tercih ediyorum. Hafta sonu boşluğu riski var.",
+      "yorum": "1-3 gün: Teknik tablo aşağı (fiyat EMA20 6.074 ve EMA50 6.086 TL altında, RSI 47) ve Fed baskısı sürüyor; ancak fiyat desteğe yakın ve kısa vade karnesi zayıf (son 20 tahminde 5 isabet). Bu yüzden yatay ve düşük güven tercih ediyorum. Hafta sonu boşluğu riski var.",
       "hedef": "6.023-6.098 TL bandı; destek 6.048 ve 6.023, direnç 6.084 ve 6.098 TL",
       "iptal": "6.023 TL altında kapanış (aşağı), 6.098 TL üzerinde kapanış (yukarı)"
     },
@@ -89,8 +89,18 @@
   ],
   "takvim": [
     {
-      "zaman": "Pazartesi 01:00 civarı",
+      "zaman": "Pazartesi sabah (İstanbul)",
       "olay": "Küresel altın ve döviz piyasalarının haftalık açılışı; hafta sonu boşluğu riski",
+      "onem": "orta"
+    },
+    {
+      "zaman": "Çarşamba (saat doğrulanamadı)",
+      "olay": "ABD PCE enflasyonu ve 3. çeyrek GDP",
+      "onem": "yuksek"
+    },
+    {
+      "zaman": "Cuma",
+      "olay": "Noel: ABD piyasaları kapalı, işlem hacmi düşük",
       "onem": "orta"
     }
   ],
