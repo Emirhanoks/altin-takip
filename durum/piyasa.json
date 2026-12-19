@@ -1,5 +1,5 @@
 {
-  "zaman": "2026-12-19T00:51:02+00:00",
+  "zaman": "2026-12-19T03:55:28+00:00",
   "gram": 6070.86,
   "ons": 3675.1,
   "kur": 51.3795,
@@ -43,7 +43,7 @@
     "vix": {
       "son": 17.39,
       "gunluk_degisim_yuzde": -14.67,
-      "aylik_degisim_yuzde": -38.85
+      "aylik_degisim_yuzde": -29.19
     }
   },
   "kapalicarsi": {
@@ -138,7 +138,7 @@
   },
   "karne": {
     "kisa": {
-      "toplam": 224,
+      "toplam": 225,
       "dogru": 103,
       "son_20_dogru": 5,
       "son_20_toplam": 20
