@@ -1,5 +1,5 @@
 {
-  "zaman": "2026-12-19T03:55:28+00:00",
+  "zaman": "2026-12-19T06:52:40+00:00",
   "gram": 6070.86,
   "ons": 3675.1,
   "kur": 51.3795,
@@ -16,9 +16,9 @@
   "yil_ici_dip": 5579.58,
   "baglam": {
     "dolar_endeksi": {
-      "son": 106.441,
-      "gunluk_degisim_yuzde": 0.37,
-      "aylik_degisim_yuzde": 2.49
+      "son": 106.29,
+      "gunluk_degisim_yuzde": 0.23,
+      "aylik_degisim_yuzde": 2.34
     },
     "abd_10y_faiz": {
       "son": 4.979,
@@ -26,14 +26,14 @@
       "aylik_degisim_yuzde": -1.72
     },
     "gumus_ons": {
-      "son": 43.105,
-      "gunluk_degisim_yuzde": -0.5,
-      "aylik_degisim_yuzde": -4.21
+      "son": 42.746,
+      "gunluk_degisim_yuzde": -1.33,
+      "aylik_degisim_yuzde": -5.01
     },
     "brent": {
-      "son": 88.23,
-      "gunluk_degisim_yuzde": -1.59,
-      "aylik_degisim_yuzde": -4.05
+      "son": 90.02,
+      "gunluk_degisim_yuzde": 0.4,
+      "aylik_degisim_yuzde": -2.1
     },
     "sp500": {
       "son": 7301.3301,
@@ -43,7 +43,7 @@
     "vix": {
       "son": 17.39,
       "gunluk_degisim_yuzde": -14.67,
-      "aylik_degisim_yuzde": -29.19
+      "aylik_degisim_yuzde": -38.85
     }
   },
   "kapalicarsi": {
@@ -64,8 +64,8 @@
         "MACD pozitif"
       ],
       "rsi": 47.2,
-      "macd_hist": 0.484,
-      "ema20": 6074.06,
+      "macd_hist": 0.474,
+      "ema20": 6074.07,
       "ema50": 6086.14,
       "seviyeler": {
         "destek": [
@@ -105,7 +105,7 @@
           6358.71
         ],
         "direnc_projeksiyon": false,
-        "atr": 176.08
+        "atr": 176.1
       }
     },
     "uzun": {
@@ -138,9 +138,9 @@
   },
   "karne": {
     "kisa": {
-      "toplam": 225,
-      "dogru": 103,
-      "son_20_dogru": 5,
+      "toplam": 227,
+      "dogru": 105,
+      "son_20_dogru": 7,
       "son_20_toplam": 20
     },
     "orta": {
