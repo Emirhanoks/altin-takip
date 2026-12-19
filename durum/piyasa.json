@@ -1,5 +1,5 @@
 {
-  "zaman": "2026-12-19T18:50:05+00:00",
+  "zaman": "2026-12-19T21:49:58+00:00",
   "gram": 6075.48,
   "ons": 3677.9,
   "kur": 51.3795,
@@ -64,9 +64,9 @@
         "MACD pozitif"
       ],
       "rsi": 48.8,
-      "macd_hist": 0.769,
-      "ema20": 6074.51,
-      "ema50": 6086.33,
+      "macd_hist": 0.779,
+      "ema20": 6074.5,
+      "ema50": 6086.32,
       "seviyeler": {
         "destek": [
           6068.4,
@@ -138,16 +138,16 @@
   },
   "karne": {
     "kisa": {
-      "toplam": 230,
+      "toplam": 231,
       "dogru": 107,
       "son_20_dogru": 9,
       "son_20_toplam": 20
     },
     "orta": {
-      "toplam": 19,
-      "dogru": 3,
-      "son_20_dogru": 3,
-      "son_20_toplam": 19
+      "toplam": 20,
+      "dogru": 4,
+      "son_20_dogru": 4,
+      "son_20_toplam": 20
     },
     "uzun": {
       "toplam": 0,
