@@ -1,6 +1,6 @@
 {
-  "olusturma": "2026-12-19T00:50:17+00:00",
-  "ozet": "Gram altın 6.068 TL (ons 3.673 dolar, USD/TRY 51,38) ile haftayı kapattı; son 24 saatte %1,0, 7 günde %1,5 geriledi. Ons altın, Fed'in faiz artırımı sinyali ve Ocak'ta yeni artırım beklentisi (haberlere göre yaklaşık %80-85) nedeniyle ikinci haftalık kaybına gidiyor. Piyasalar hafta sonu kapalı; yön pazartesi açılışında Fed beklentisi ve dolara bağlı.",
+  "olusturma": "2026-12-19T03:54:44+00:00",
+  "ozet": "Gram altın 6.071 TL (ons 3.675 dolar, USD/TRY 51,38) ile haftayı kapattı; 7 günde %1,5, 24 saatte %1,0 geriledi. Baskının ana nedeni Fed'in faiz artırımı sinyali ve güçlü dolar (dolar endeksi 106,4). Piyasalar hafta sonu kapalı; yön pazartesi açılışında Fed beklentisi, dolar ve tahvil faizine bağlı.",
   "vadeler": {
     "kisa": {
       "yon": "yatay",
@@ -71,12 +71,28 @@
     }
   ],
   "trader_gorusleri": [
-    {"kim": "UBS", "gorus": "2027 sonu için ons altın 5.000 dolar; 'Attractive' notunu koruyor. Yükselişi sınırlayan etkenler olarak ABD reel faizlerini, güçlü doları ve likidite kaynaklı satışları sayıyor.", "kaynak": "https://investinglive.com/commodities/ubs-sees-gold-at-5-000-by-end-2027-well-above-goldman-s-4-650-call/"},
-    {"kim": "Goldman Sachs", "gorus": "2027 sonu için ons altın 4.650 dolar; yüksek faiz beklentilerinin kısa vadede fiyatı yavaşlatacağını belirtiyor.", "kaynak": "https://investinglive.com/commodities/ubs-sees-gold-at-5-000-by-end-2027-well-above-goldman-s-4-650-call/"},
-    {"kim": "USAGOLD araştırma masası", "gorus": "Düşüşü bir 'birikim penceresi' olarak yorumluyor ve dilimler halinde alımı öneriyor; altın/gümüş oranı yaklaşık 85.", "kaynak": "https://www.usagold.com/daily-precious-metals-market-report-december-18-2026/"}
+    {
+      "kim": "UBS",
+      "gorus": "2027 sonu temel senaryoda ons altın 5.000 dolar (Fed faizi %4,50, 10 yıllık %4,75). Kalıcı enflasyon ve daha fazla faiz artışı senaryosunda 4.000 dolar, yapay zeka balonu patlarsa 5.500 dolar. Uzun vadeli alımı öneriyor, kısa vadeli işlem önermiyor.",
+      "kaynak": "https://www.kitco.com/news/article/2026-12-16/ubs-forecast-sees-gold-back-above-5500oz-2027-if-ai-bet-fails-and-economy"
+    },
+    {
+      "kim": "Goldman Sachs",
+      "gorus": "2027 sonu için ons altın 4.650 dolar; yüksek faiz beklentilerinin kısa vadede fiyatı yavaşlatacağını belirtiyor.",
+      "kaynak": "https://investinglive.com/commodities/ubs-sees-gold-at-5-000-by-end-2027-well-above-goldman-s-4-650-call/"
+    },
+    {
+      "kim": "USAGOLD araştırma masası",
+      "gorus": "Düşüşü bir 'birikim penceresi' olarak yorumluyor ve dilimler halinde alımı öneriyor; altın/gümüş oranı yaklaşık 85.",
+      "kaynak": "https://www.usagold.com/daily-precious-metals-market-report-december-18-2026/"
+    }
   ],
   "takvim": [
-    {"zaman": "Pazartesi 01:00 civarı", "olay": "Küresel altın ve döviz piyasalarının haftalık açılışı; hafta sonu boşluğu riski", "onem": "orta"}
+    {
+      "zaman": "Pazartesi 01:00 civarı",
+      "olay": "Küresel altın ve döviz piyasalarının haftalık açılışı; hafta sonu boşluğu riski",
+      "onem": "orta"
+    }
   ],
   "riskler": [
     "Fed'in Ocak'ta artırım yapma olasılığı fiyatlanandan yüksek çıkarsa dolar ve tahvil faizi altını daha da aşağı çekebilir.",
