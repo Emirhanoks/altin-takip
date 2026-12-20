@@ -1,5 +1,5 @@
 {
-  "zaman": "2026-12-20T15:50:12+00:00",
+  "zaman": "2026-12-20T18:50:16+00:00",
   "gram": 6075.48,
   "ons": 3677.9,
   "kur": 51.3795,
@@ -46,11 +46,7 @@
       "aylik_degisim_yuzde": -38.85
     }
   },
-  "kapalicarsi": {
-    "alis": 6028.66,
-    "satis": 6029.72,
-    "kaynak": "finans.truncgil.com"
-  },
+  "kapalicarsi": null,
   "teknik": {
     "kisa": {
       "yon": "yatay",
@@ -138,8 +134,8 @@
   },
   "karne": {
     "kisa": {
-      "toplam": 238,
-      "dogru": 113,
+      "toplam": 239,
+      "dogru": 114,
       "son_20_dogru": 12,
       "son_20_toplam": 20
     },
