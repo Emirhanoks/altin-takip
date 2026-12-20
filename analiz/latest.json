@@ -1,11 +1,11 @@
 {
-  "olusturma": "2026-12-20T09:49:49+00:00",
-  "ozet": "Gram altın 6.075 TL (ons ~3.652-3.678 dolar, USD/TRY 51,38) ile haftayı kapattı; piyasalar kapalı, yeni fiyat yok. Fed'in faiz artırımı ve 2027 için iki artırım sinyali dolar endeksini 21 aylık zirveye (106+) taşıdı, ons 3.700 dolar desteğini kaybetti. Yön pazartesi açılışına ve çarşamba ABD PCE verisine bağlı.",
+  "olusturma": "2026-12-20T12:49:36+00:00",
+  "ozet": "Gram altın 6.075 TL (ons ~3.652-3.678 dolar, USD/TRY 51,38) ile haftayı kapattı; hafta sonu nedeniyle piyasalar kapalı ve yeni fiyat oluşmadı. Fed'in faiz artırımı ve 2027 için sıkı sinyali dolar endeksini 21 aylık zirveye taşıdı, ons 3.700 dolar desteğini kaybetti. Yön pazartesi açılışına ve çarşamba ABD PCE verisine bağlı.",
   "vadeler": {
     "kisa": {
       "yon": "yatay",
       "guven": 40,
-      "yorum": "1-3 gün: Piyasa kapalı; fiyat EMA20 (6.075 TL) civarında, EMA50 (6.086 TL) altında, RSI 49. GCM Yatırım 6.270-6.320 TL altında satış baskısının sürmesini bekliyor. Teknik kararsız ve kısa vade karnesi zayıf (son 20'de 11 isabet), bu yüzden yatay ve düşük güven; pazartesi açılış boşluğu riski var.",
+      "yorum": "1-3 gün: Piyasa kapalı; son 3 saatte yeni gelişme yok, görüş önceki analizle aynı. Fiyat EMA20 (6.075 TL) civarında, EMA50 (6.086 TL) altında, RSI 49; teknik kararsız ve kısa vade karnesi zayıf (son 20'de 11 isabet). Pazartesi açılış boşluğu riski var.",
       "hedef": "6.048-6.098 TL bandı; destek 6.068 ve 6.048, direnç 6.084 ve 6.098 TL",
       "iptal": "6.048 TL altında kapanış (aşağı), 6.098 TL üzerinde kapanış (yukarı)"
     },
