@@ -1,11 +1,11 @@
 {
-  "olusturma": "2026-12-20T06:54:46+00:00",
-  "ozet": "Gram altın 6.075 TL (ons ~3.678 dolar, USD/TRY 51,38) ile haftayı kapattı; piyasalar kapalı olduğu için son analizden bu yana yeni fiyat yok. Güçlü dolar, ~%4,98 ABD 10 yıllık faizi ve Fed'in sıkı duruşu baskı yapıyor; WGC'ye göre kasımda altın ETF'lerinden 1,6 milyar dolar çıkış oldu. Yön pazartesi açılışına ve 23 Aralık ABD PCE/GDP verisine bağlı.",
+  "olusturma": "2026-12-20T09:49:49+00:00",
+  "ozet": "Gram altın 6.075 TL (ons ~3.652-3.678 dolar, USD/TRY 51,38) ile haftayı kapattı; piyasalar kapalı, yeni fiyat yok. Fed'in faiz artırımı ve 2027 için iki artırım sinyali dolar endeksini 21 aylık zirveye (106+) taşıdı, ons 3.700 dolar desteğini kaybetti. Yön pazartesi açılışına ve çarşamba ABD PCE verisine bağlı.",
   "vadeler": {
     "kisa": {
       "yon": "yatay",
       "guven": 40,
-      "yorum": "1-3 gün: Piyasa kapalı; fiyat EMA20 (6.075 TL) civarında, EMA50 (6.086 TL) altında, RSI 49. Teknik kararsız ve kısa vade karnesi zayıf (son 20 tahminde 9 isabet), bu yüzden yatay ve düşük güven. Pazartesi açılış boşluğu riski var.",
+      "yorum": "1-3 gün: Piyasa kapalı; fiyat EMA20 (6.075 TL) civarında, EMA50 (6.086 TL) altında, RSI 49. GCM Yatırım 6.270-6.320 TL altında satış baskısının sürmesini bekliyor. Teknik kararsız ve kısa vade karnesi zayıf (son 20'de 11 isabet), bu yüzden yatay ve düşük güven; pazartesi açılış boşluğu riski var.",
       "hedef": "6.048-6.098 TL bandı; destek 6.068 ve 6.048, direnç 6.084 ve 6.098 TL",
       "iptal": "6.048 TL altında kapanış (aşağı), 6.098 TL üzerinde kapanış (yukarı)"
     },
@@ -24,9 +24,16 @@
       "iptal": "5.580 TL altında kalıcı kırılım (aşağı) veya 7.355 TL üzeri (yukarı)"
     }
   },
-  "ana_senaryo": "Fed'in sıkı duruşu ve güçlü dolar sürdükçe gram altın 6.050-6.100 TL bandında dalgalanır; 6.048 TL altı kapanış 5.983 TL desteğini gündeme getirir.",
-  "alternatif_senaryo": "Dolar veya tahvil faizi geri çekilir ya da çarşamba verisi enflasyonda yumuşama gösterirse 6.098 TL aşılır ve 6.200-6.263 TL bölgesi test edilir.",
+  "ana_senaryo": "Güçlü dolar ve Fed'in sıkı duruşu sürdükçe gram altın 6.050-6.100 TL bandında dalgalanır; 6.048 TL altı kapanış 5.983 TL desteğini, ons tarafında 3.613 dolar dibini gündeme getirir.",
+  "alternatif_senaryo": "Dolar endeksi 106,75 direncinden geri döner veya çarşamba PCE enflasyonda yumuşama gösterirse ons 3.700 doları geri alır; gram altın 6.098 TL'yi aşıp 6.200-6.263 TL bölgesini test eder.",
   "haberler": [
+    {
+      "baslik": "Dolar 21 aylık zirvede, altın 3.700 dolar desteğini kaybetti",
+      "etki": "negatif",
+      "kaynak": "Kitco",
+      "url": "https://www.kitco.com/news/article/2026-12-18/golds-resilience-faces-another-test-us-dollar-hits-21-month-high",
+      "yorum": "Spot altın haftalık yaklaşık %2 düşüşle 3.652 dolarda; Fed'in iki artırım daha sinyali ve kalabalık uzun dolar pozisyonu baskı yapıyor. Ons için yakın destek 3.613 dolar."
+    },
     {
       "baslik": "Altın ETF'lerinden kasımda 1,6 milyar dolar çıkış",
       "etki": "negatif",
@@ -72,6 +79,11 @@
   ],
   "trader_gorusleri": [
     {
+      "kim": "GCM Yatırım",
+      "gorus": "Gram altında 6.270-6.320 TL altında satış baskısının sürmesini bekliyor; 5.700 TL altı günlük kapanış 5.440 TL'yi gündeme getirir, 6.270-6.320 TL üzeri kapanış baskının azaldığını gösterir ve hedef 6.465 TL.",
+      "kaynak": "https://www.gcmyatirim.com.tr/arastirma-analiz/haftaya-bakis/2026-12-18-gram-altin-287225"
+    },
+    {
       "kim": "UBS",
       "gorus": "2027 sonu için ons altın 5.000 dolar; yapay zeka yatırımı başarısız olup ekonomi zayıflarsa 5.500 doların üzerini senaryolaştırıyor.",
       "kaynak": "https://www.kitco.com/news/article/2026-12-16/ubs-forecast-sees-gold-back-above-5500oz-2027-if-ai-bet-fails-and-economy"
@@ -99,18 +111,28 @@
   ],
   "takvim": [
     {
-      "zaman": "Pazar akşamı / Pzt sabah (İstanbul)",
+      "zaman": "Pzt sabah",
       "olay": "Küresel altın ve döviz piyasalarının haftalık açılışı; hafta sonu boşluğu riski",
       "onem": "orta"
     },
     {
+      "zaman": "Sal (ABD tüketici güveni)",
+      "olay": "ABD tüketici güveni verisi",
+      "onem": "orta"
+    },
+    {
       "zaman": "Çar 17:30",
-      "olay": "ABD PCE enflasyonu ve GDP (23 Aralık, 09:30 New York saati)",
+      "olay": "ABD PCE enflasyonu ve GDP (09:30 New York saati)",
       "onem": "yuksek"
     },
     {
+      "zaman": "Per",
+      "olay": "ABD piyasaları 24 Aralık'ta erken kapanır; hacim düşük",
+      "onem": "orta"
+    },
+    {
       "zaman": "Cum",
-      "olay": "Noel: ABD piyasaları kapalı, işlem hacmi düşük",
+      "olay": "Noel: ABD piyasaları kapalı",
       "onem": "orta"
     }
   ],
