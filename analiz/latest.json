@@ -1,6 +1,6 @@
 {
-  "olusturma": "2026-12-20T15:49:47+00:00",
-  "ozet": "Gram altın 6.075 TL (ons ~3.652-3.678 dolar, USD/TRY 51,38) ile haftayı kapattı; piyasalar hafta sonu kapalı olduğundan yeni fiyat oluşmadı ve son 3 saatte doğrulanabilir yeni gelişme çıkmadı. Fed'in sıkı duruşu dolar endeksini 21 aylık zirveye taşıdı, ons 3.700 dolar desteğini kaybetti. Yön pazartesi açılışına ve çarşamba ABD PCE verisine bağlı.",
+  "olusturma": "2026-12-20T18:49:48+00:00",
+  "ozet": "Gram altın 6.075 TL (ons ~3.652-3.678 dolar, USD/TRY 51,38) ile haftayı kapattı; piyasalar kapalı olduğundan yeni fiyat oluşmadı ve doğrulanabilir yeni gelişme yok. Fed'in sıkı duruşu dolar endeksini 21 aylık zirveye taşıdı, ons 3.700 dolar desteğini kaybetti. Yön pazartesi açılışına ve çarşamba ABD PCE verisine bağlı.",
   "vadeler": {
     "kisa": {
       "yon": "yatay",
@@ -116,23 +116,23 @@
       "onem": "orta"
     },
     {
-      "zaman": "Sal (ABD tüketici güveni)",
-      "olay": "ABD tüketici güveni verisi",
+      "zaman": "Sal",
+      "olay": "ABD Richmond Fed endeksi; ABD Hazine geri alımı (10-20 yıl)",
       "onem": "orta"
     },
     {
-      "zaman": "Çar 17:30",
-      "olay": "ABD PCE enflasyonu ve GDP (09:30 New York saati)",
+      "zaman": "Çar",
+      "olay": "ABD PCE enflasyonu (Kasım), final GDP (3. çeyrek), dayanıklı mal siparişleri (saat kaynakta yok)",
       "onem": "yuksek"
     },
     {
       "zaman": "Per",
-      "olay": "ABD piyasaları 24 Aralık'ta erken kapanır; hacim düşük",
+      "olay": "Noel arifesi: ABD ve İngiltere piyasaları erken kapanır, hacim düşük",
       "onem": "orta"
     },
     {
       "zaman": "Cum",
-      "olay": "Noel: ABD piyasaları kapalı",
+      "olay": "Noel: ABD, İngiltere ve Avrupa borsaları kapalı",
       "onem": "orta"
     }
   ],
