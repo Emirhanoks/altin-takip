@@ -1,31 +1,31 @@
 {
-  "olusturma": "2026-12-21T03:49:35+00:00",
-  "ozet": "Gram altın 6.122 TL'ye (ons ~3.705 dolar, USD/TRY 51,39) yükseldi; son 24 saatte yaklaşık %0,8 artış var. Aramada bu hareketi açıklayan doğrulanabilir yeni bir haber çıkmadı; Fed'in sıkı duruşu ve güçlü dolar ana baskı unsuru olmayı sürdürüyor. Yön bu hafta çarşamba ABD PCE verisine ve Noel haftası düşük hacmine bağlı.",
+  "olusturma": "2026-12-21T06:49:53+00:00",
+  "ozet": "Gram altın 6.066 TL'ye (ons ~3.669 dolar, USD/TRY 51,42) geriledi; son 3 saatte yaklaşık %0,9 düşüş var ve fiyat EMA20/EMA50 altında. Güçlü dolar (21 aylık zirve çevresi) ve Fed'in 2027'de yaklaşık iki artırım daha fiyatlanması ana baskı. Gözler çarşamba ABD PCE verisinde; Noel haftası hacim düşük.",
   "vadeler": {
     "kisa": {
-      "yon": "yatay",
-      "guven": 45,
-      "yorum": "1-3 gün: Fiyat EMA20 (6.081) ve EMA50 (6.088 TL) üstüne çıktı, RSI 62 ve MACD pozitif; teknik kısa vadede yukarı eğilimli. Ancak haber akışı yeni bir alıcı sinyali vermiyor ve kısa vade karnesi zayıf (son 20'de 12 isabet), bu yüzden yatay ve düşük güven.",
-      "hedef": "6.098-6.142 TL bandı; destek 6.114 ve 6.098, direnç 6.142 ve 6.185 TL",
-      "iptal": "6.098 TL altında kapanış (aşağı), 6.185 TL üzerinde kapanış (yukarı)"
+      "yon": "asagi",
+      "guven": 50,
+      "yorum": "1-3 gün: Fiyat EMA20 (6.079) ve EMA50 (6.087 TL) altına döndü, teknik puan aşağı; haber akışı da dolar lehine. Kısa vade karnesi orta (son 20'de 13 isabet) ve Noel haftasında hacim düşük olduğundan güveni 50'de tutuyorum.",
+      "hedef": "6.048 ve 6.023 TL destekleri; direnç 6.084-6.098 TL",
+      "iptal": "6.098 TL üzerinde kapanış"
     },
     "orta": {
       "yon": "asagi",
       "guven": 50,
-      "yorum": "2-6 hafta: Fiyat EMA50 (6.258) ve EMA200 (6.349 TL) altında, teknik puan aşağı. Fed'in sıkı duruşu, güçlü dolar ve kasımdaki ETF çıkışı baskıyı sürdürüyor. Bu vadede geçmiş isabet düşük (20 tahminde 4), bu yüzden güveni 50'de tutuyorum.",
+      "yorum": "2-6 hafta: Fiyat EMA50 (6.256) ve EMA200 (6.348 TL) altında. Fed sıkılaşma beklentisi, güçlü dolar ve kasımdaki ETF çıkışı baskıyı sürdürüyor. Bu vadede isabet düşük (son 20'de 4), bu yüzden güven sınırlı.",
       "hedef": "5.983 TL kırılırsa 5.839 TL; direnç 6.206 TL",
       "iptal": "6.350 TL üzerinde kalıcı kapanış"
     },
     "uzun": {
       "yon": "yatay",
       "guven": 40,
-      "yorum": "3-12 ay: Teknik zayıf (RSI 43), ama WGC 2027'de merkez bankası alımlarının 10 yıllık ortalamanın üzerinde kalmasını bekliyor; UBS 2027 sonu için ons 5.000 dolar, Goldman 4.650 dolar öngörüyor. Teknik ile kurum görüşü çeliştiği için geniş bantta yatay, güven düşük.",
+      "yorum": "3-12 ay: Teknik zayıf (RSI 43), ama WGC 2027'de merkez bankası alımlarının güçlü kalmasını bekliyor; UBS 2027 sonu için ons 5.000 dolar, Goldman 4.650 dolar öngörüyor. Teknik ile kurum görüşü çeliştiği için geniş bantta yatay, güven düşük.",
       "hedef": "Geniş bant: yaklaşık 5.580-7.355 TL",
       "iptal": "5.580 TL altında kalıcı kırılım (aşağı) veya 7.355 TL üzeri (yukarı)"
     }
   },
-  "ana_senaryo": "Güçlü dolar ve Fed'in sıkı duruşu sürdükçe gram altın 6.100-6.140 TL bandında dalgalanır; 6.098 TL altı kapanış 5.983 TL desteğini gündeme getirir.",
-  "alternatif_senaryo": "Çarşamba PCE enflasyonda yumuşama gösterir veya dolar geri çekilirse ons 3.700 doların üstünde tutunur; gram altın 6.142-6.185 TL direncini aşıp 6.206 TL bölgesini test eder.",
+  "ana_senaryo": "Güçlü dolar ve sıkı Fed duruşu sürerken gram altın 6.020-6.100 TL aralığında zayıf seyreder; PCE öncesi 6.048 TL desteğinin kaybı 6.023 TL'yi gündeme getirir.",
+  "alternatif_senaryo": "Çarşamba PCE beklentinin (çekirdek yıllık %3,3) altında gelir ve dolar geri çekilirse ons toparlanır; gram altın 6.098 TL direncini aşıp 6.206 TL bölgesine yönelir.",
   "haberler": [
     {
       "baslik": "Dolar 21 aylık zirvede, altın 3.700 dolar desteğini kaybetti",
@@ -111,18 +111,13 @@
   ],
   "takvim": [
     {
-      "zaman": "Pzt sabah",
-      "olay": "Küresel altın ve döviz piyasalarının haftalık açılışı; hafta sonu boşluğu riski",
-      "onem": "orta"
-    },
-    {
-      "zaman": "Sal",
-      "olay": "ABD Richmond Fed endeksi; ABD Hazine geri alımı (10-20 yıl)",
+      "zaman": "Pzt",
+      "olay": "Haftalık açılış; Çin LPR ve Tokyo TÜFE (haftanın gündeminde)",
       "onem": "orta"
     },
     {
       "zaman": "Çar",
-      "olay": "ABD PCE enflasyonu (Kasım), final GDP (3. çeyrek), dayanıklı mal siparişleri (saat kaynakta yok)",
+      "olay": "ABD PCE enflasyonu (Kasım; Reuters anketinde çekirdek yıllık %3,3), 3. çeyrek GDP güncellemesi, tüketici güveni (saat kaynakta yok)",
       "onem": "yuksek"
     },
     {
@@ -132,13 +127,13 @@
     },
     {
       "zaman": "Cum",
-      "olay": "Noel: ABD, İngiltere ve Avrupa borsaları kapalı",
+      "olay": "Noel: ABD piyasaları kapalı",
       "onem": "orta"
     }
   ],
   "riskler": [
-    "Çarşamba PCE verisi beklentiden yüksek gelirse Fed artırım beklentisi, dolar ve tahvil faizi altını daha da aşağı çekebilir.",
-    "Hafta sonu jeopolitik gelişme (ör. Orta Doğu'da tırmanma) pazartesi açılışında boşluk yaratabilir.",
+    "Çarşamba PCE beklentiden yüksek gelirse Fed artırım beklentisi, dolar ve tahvil faizi altını daha da aşağı çekebilir.",
+    "Hafta sonu veya Noel haftasında jeopolitik gelişme açılışta boşluk yaratabilir.",
     "USD/TRY'deki ani sıçrama ons düşüşünü TL bazında telafi edip gram altını yukarı taşıyabilir.",
     "Noel haftasında düşük hacim, fiyat hareketlerini abartabilir."
   ]
