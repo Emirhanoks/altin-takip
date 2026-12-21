@@ -1,0 +1,111 @@
+{
+  "olusturma": "2026-12-21T09:50:11+00:00",
+  "ozet": "Gram altın 6.074 TL civarında (ons ~3.674 dolar, USD/TRY 51,42); fiyat EMA20/EMA50 altında ve son 7 günde %1,2 geriledi. Güçlü dolar ve Fed'in sıkı duruşu baskı yaratıyor, Noel haftasında hacim düşük. Gözler çarşamba beklenen ABD PCE enflasyon verisinde.",
+  "vadeler": {
+    "kisa": {
+      "yon": "asagi",
+      "guven": 50,
+      "yorum": "1-3 gün: Fiyat EMA20 (6.079) ve EMA50 (6.086 TL) altında, teknik puan aşağı. Ancak MACD pozitif ve son 3 saatte fiyat neredeyse yatay; Noel haftası hacmi düşük olduğundan güveni 50'de tutuyorum.",
+      "hedef": "6.048 ve 6.023 TL destekleri; direnç 6.084-6.098 TL",
+      "iptal": "6.098 TL üzerinde kapanış"
+    },
+    "orta": {
+      "yon": "asagi",
+      "guven": 50,
+      "yorum": "2-6 hafta: Fiyat EMA50 (6.256) ve EMA200 (6.348 TL) altında. Güçlü dolar, Fed'in 2027 faiz beklentisinin yükselmesi ve kasımdaki ETF çıkışı baskıyı sürdürüyor. Bu vadedeki isabet düşük (son 20'de 4), bu yüzden güven sınırlı.",
+      "hedef": "5.983 TL kırılırsa 5.839 TL; direnç 6.206 TL",
+      "iptal": "6.350 TL üzerinde kalıcı kapanış"
+    },
+    "uzun": {
+      "yon": "yatay",
+      "guven": 40,
+      "yorum": "3-12 ay: Teknik zayıf (RSI 43) ama UBS 2027 sonu için ons 5.000 dolar, Goldman 4.650 dolar bekliyor; UBS ayrıca kısa vadede 4.000 doların altını da mümkün görüyor. Teknik ile kurum görüşü çeliştiği için geniş bantta yatay, güven düşük.",
+      "hedef": "Geniş bant: yaklaşık 5.580-7.355 TL",
+      "iptal": "5.580 TL altında kalıcı kırılım (aşağı) veya 7.355 TL üzeri (yukarı)"
+    }
+  },
+  "ana_senaryo": "Güçlü dolar ve sıkı Fed duruşu sürerken gram altın 6.020-6.100 TL aralığında zayıf seyreder; PCE öncesi düşük hacimde 6.048 TL desteğinin kaybı 6.023 TL'yi gündeme getirir.",
+  "alternatif_senaryo": "PCE beklentiden (çekirdek aylık +%0,2) düşük gelir, dolar geri çekilirse ons toparlanır; gram altın 6.098 TL direncini aşıp 6.206 TL bölgesine yönelir.",
+  "haberler": [
+    {
+      "baslik": "Dolar 21 aylık zirvede, altın 3.700 dolar desteğini kaybetti",
+      "etki": "negatif",
+      "kaynak": "Kitco",
+      "url": "https://www.kitco.com/news/article/2026-12-18/golds-resilience-faces-another-test-us-dollar-hits-21-month-high",
+      "yorum": "Güçlü dolar ons altını baskılıyor; gram altında bu etkiyi TL'nin zayıflaması kısmen dengeliyor."
+    },
+    {
+      "baslik": "Altın ETF'lerinden kasımda 1,6 milyar dolar çıkış",
+      "etki": "negatif",
+      "kaynak": "Miningmx (WGC verisi)",
+      "url": "https://miningmx.com/2026-12-10-gold-etf-demand-holds-up-despite-price-slump/",
+      "yorum": "Dört aylık giriş serisi bitti; yatırımcı talebi zayıfladı, yine de yıl genelinde giriş sürüyor."
+    },
+    {
+      "baslik": "TCMB politika faizini yüzde 36'da sabit tuttu",
+      "etki": "notr",
+      "kaynak": "NTV",
+      "url": "https://www.ntv.com.tr/ntvpara/merkez-bankasi-yilin-son-faiz-kararini-acikladi-1754874",
+      "yorum": "10 Aralık kararı beklentiyle uyumluydu (20 ekonomistin 19'u sabit bekliyordu); kur tarafında sürpriz yaratmadı, gram altına etkisi sınırlı."
+    },
+    {
+      "baslik": "UBS: 2027 sonu için ons altın 5.000 dolar (baz senaryo)",
+      "etki": "pozitif",
+      "kaynak": "Kitco",
+      "url": "https://www.kitco.com/news/article/2026-12-16/ubs-forecast-sees-gold-back-above-5500oz-2027-if-ai-bet-fails-and-economy",
+      "yorum": "Yapay zekâ balonu patlarsa 5.500, enflasyon kalıcı olursa 4.000 dolar senaryosu var; kısa vadede 4.000 doların altı da mümkün görülüyor."
+    },
+    {
+      "baslik": "UBS 2027 sonu için 5.000 dolar, Goldman 4.650 dolar diyor",
+      "etki": "pozitif",
+      "kaynak": "investingLive",
+      "url": "https://investinglive.com/commodities/ubs-sees-gold-at-5-000-by-end-2027-well-above-goldman-s-4-650-call/",
+      "yorum": "Kurumlar mevcut seviyenin üzerinde hedef veriyor; uzun vadeli görünümü destekliyor ama zamanlama belirsiz."
+    }
+  ],
+  "trader_gorusleri": [
+    {
+      "kim": "UBS",
+      "gorus": "2027 Aralık için baz senaryoda ons 5.000 dolar; sert düşüş (enflasyon) senaryosunda 4.000, balon patlaması senaryosunda 5.500 dolar. Kısa vadede 4.000 doların altı mümkün, yapısal alıcılar bu bölgede destek olur.",
+      "kaynak": "https://www.kitco.com/news/article/2026-12-16/ubs-forecast-sees-gold-back-above-5500oz-2027-if-ai-bet-fails-and-economy"
+    },
+    {
+      "kim": "Goldman Sachs",
+      "gorus": "2027 sonu için ons altın hedefi 4.650 dolar (UBS'in 5.000 dolarının altında).",
+      "kaynak": "https://investinglive.com/commodities/ubs-sees-gold-at-5-000-by-end-2027-well-above-goldman-s-4-650-call/"
+    }
+  ],
+  "takvim": [
+    {
+      "zaman": "Çar 16:30 (olası)",
+      "olay": "ABD Kasım PCE enflasyonu (çekirdek beklenti aylık +%0,2)",
+      "onem": "yuksek"
+    },
+    {
+      "zaman": "Çar 16:30 (olası)",
+      "olay": "ABD 3. çeyrek GDP nihai (beklenti %4,3)",
+      "onem": "yuksek"
+    },
+    {
+      "zaman": "Çar 16:30 (olası)",
+      "olay": "ABD dayanıklı mal siparişleri (beklenti -%0,5) ve haftalık işsizlik başvuruları",
+      "onem": "orta"
+    },
+    {
+      "zaman": "Per",
+      "olay": "ABD piyasaları erken kapanıyor",
+      "onem": "orta"
+    },
+    {
+      "zaman": "Cum",
+      "olay": "ABD piyasaları Noel nedeniyle kapalı; likidite çok düşük",
+      "onem": "orta"
+    }
+  ],
+  "riskler": [
+    "Çarşamba PCE'nin beklentiden yüksek gelmesi Fed faiz beklentisini ve doları daha da güçlendirebilir.",
+    "Noel haftasında düşük likidite fiyatta ani ve yönsüz hareketlere yol açabilir.",
+    "Jeopolitik gerginlik veya risk iştahı bozulması altına ani güvenli liman talebi getirebilir.",
+    "USD/TRY'de hızlanan değer kaybı ons düşüşünü TL bazında dengeleyebilir."
+  ]
+}
