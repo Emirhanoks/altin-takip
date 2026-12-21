@@ -2751,7 +2751,9 @@
     "yon": "yatay",
     "kaynak": "analiz",
     "fiyat": 6075.48,
-    "sonuc": null
+    "sonuc": "dogru",
+    "gerceklesen_yuzde": -0.16,
+    "degerlendirme": "2026-12-21T03:50:16+00:00"
   },
   {
     "zaman": "2026-12-20T03:50:39+00:00",
@@ -2823,6 +2825,30 @@
     "yon": "yatay",
     "kaynak": "analiz",
     "fiyat": 6122.05,
+    "sonuc": null
+  },
+  {
+    "zaman": "2026-12-21T03:50:16+00:00",
+    "vade": "kisa",
+    "yon": "yatay",
+    "kaynak": "analiz",
+    "fiyat": 6065.7,
+    "sonuc": null
+  },
+  {
+    "zaman": "2026-12-21T03:50:16+00:00",
+    "vade": "orta",
+    "yon": "asagi",
+    "kaynak": "analiz",
+    "fiyat": 6065.7,
+    "sonuc": null
+  },
+  {
+    "zaman": "2026-12-21T03:50:16+00:00",
+    "vade": "uzun",
+    "yon": "yatay",
+    "kaynak": "analiz",
+    "fiyat": 6065.7,
     "sonuc": null
   }
 ]
