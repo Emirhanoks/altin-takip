@@ -1,24 +1,24 @@
 {
-  "zaman": "2026-12-21T03:50:16+00:00",
-  "gram": 6065.7,
-  "ons": 3668.8,
-  "kur": 51.424,
-  "son_veri_zamani": "2026-12-21T03:00:00+00:00",
+  "zaman": "2026-12-21T06:50:24+00:00",
+  "gram": 6073.99,
+  "ons": 3673.9,
+  "kur": 51.4228,
+  "son_veri_zamani": "2026-12-21T06:00:00+00:00",
   "piyasa_kapali": false,
   "degisim": {
-    "3s": -0.86,
-    "24s": -0.16,
-    "7g": -1.12,
-    "30g": 6.14,
-    "1y": 0.51
+    "3s": -0.05,
+    "24s": -0.02,
+    "7g": -1.16,
+    "30g": 6.29,
+    "1y": 0.64
   },
   "yil_ici_zirve": 7795.97,
   "yil_ici_dip": 5579.58,
   "baglam": {
     "dolar_endeksi": {
-      "son": 106.293,
-      "gunluk_degisim_yuzde": 0.0,
-      "aylik_degisim_yuzde": 2.3
+      "son": 106.325,
+      "gunluk_degisim_yuzde": 0.03,
+      "aylik_degisim_yuzde": 2.33
     },
     "abd_10y_faiz": {
       "son": 4.979,
@@ -26,14 +26,14 @@
       "aylik_degisim_yuzde": -1.72
     },
     "gumus_ons": {
-      "son": 43.13,
-      "gunluk_degisim_yuzde": 0.9,
-      "aylik_degisim_yuzde": -2.68
+      "son": 43.1,
+      "gunluk_degisim_yuzde": 0.83,
+      "aylik_degisim_yuzde": -2.75
     },
     "brent": {
-      "son": 88.11,
-      "gunluk_degisim_yuzde": -2.12,
-      "aylik_degisim_yuzde": -4.21
+      "son": 87.87,
+      "gunluk_degisim_yuzde": -2.39,
+      "aylik_degisim_yuzde": -4.47
     },
     "sp500": {
       "son": 7301.3301,
@@ -50,19 +50,19 @@
   "teknik": {
     "kisa": {
       "yon": "asagi",
-      "puan": -40,
-      "guven": 55,
+      "puan": -60,
+      "guven": 65,
       "nedenler": [
         "fiyat EMA20 altında",
         "fiyat EMA50 altında",
         "EMA20 < EMA50",
-        "kısa ortalama yükseliyor",
+        "kısa ortalama düşüyor",
         "MACD pozitif"
       ],
-      "rsi": 45.4,
-      "macd_hist": 2.267,
-      "ema20": 6079.3,
-      "ema50": 6086.65,
+      "rsi": 47.9,
+      "macd_hist": 1.326,
+      "ema20": 6078.89,
+      "ema50": 6085.67,
       "seviyeler": {
         "destek": [
           6048.36,
@@ -73,7 +73,7 @@
           6098.0
         ],
         "direnc_projeksiyon": false,
-        "atr": 25.04
+        "atr": 23.81
       }
     },
     "orta": {
@@ -87,10 +87,10 @@
         "kısa ortalama düşüyor",
         "MACD pozitif"
       ],
-      "rsi": 46.1,
-      "macd_hist": 13.205,
-      "ema50": 6255.52,
-      "ema200": 6348.07,
+      "rsi": 46.4,
+      "macd_hist": 13.734,
+      "ema50": 6255.84,
+      "ema200": 6348.15,
       "seviyeler": {
         "destek": [
           5983.29,
@@ -101,7 +101,7 @@
           6358.71
         ],
         "direnc_projeksiyon": false,
-        "atr": 168.92
+        "atr": 168.95
       }
     },
     "uzun": {
@@ -115,10 +115,10 @@
         "kısa ortalama düşüyor",
         "MACD negatif"
       ],
-      "rsi": 43.3,
-      "macd_hist": -59.613,
-      "ema20": 6336.5,
-      "ema50": 6252.69,
+      "rsi": 43.4,
+      "macd_hist": -59.084,
+      "ema20": 6337.29,
+      "ema50": 6253.02,
       "seviyeler": {
         "destek": [
           5900.11
@@ -128,15 +128,15 @@
           7795.97
         ],
         "direnc_projeksiyon": false,
-        "atr": 339.0
+        "atr": 339.03
       }
     }
   },
   "karne": {
     "kisa": {
-      "toplam": 241,
-      "dogru": 116,
-      "son_20_dogru": 13,
+      "toplam": 242,
+      "dogru": 117,
+      "son_20_dogru": 14,
       "son_20_toplam": 20
     },
     "orta": {
