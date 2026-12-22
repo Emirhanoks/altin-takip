@@ -1,0 +1,32 @@
+{
+  "olusturma": "2026-12-22T00:50:03+00:00",
+  "ozet": "Gram altın yaklaşık 6.010 TL'de (ons ~3.634 dolar, USD/TRY ~51,44); son 24 saatte yaklaşık %1 geriledi ve kısa-orta vadeli ortalamaların altında. Fed'in faiz artırımı beklentisi, güçlü dolar ve %5 üzerindeki 10 yıllık tahvil faizi baskıyı sürdürüyor; Metals Focus önümüzdeki 3-6 ayda altının zorlanabileceğini söylüyor. Piyasa verisi 21:55 UTC tarihli; bu çalışmada güncel fiyat ayrıca doğrulanamadı.",
+  "vadeler": {
+    "kisa": {"yon": "asagi", "guven": 55, "yorum": "1-3 gün: Fiyat EMA20 (6.038) ve EMA50 (6.061 TL) altında, RSI 33 (aşırı satıma yakın) ve MACD negatif. Noel haftasında likidite düşük; tepki yükselişi mümkün ama trend aşağı.", "hedef": "5.988 TL desteği; kırılırsa 5.900 TL civarı. Direnç 6.023-6.048 TL", "iptal": "6.050 TL üzerinde kalıcı kapanış"},
+    "orta": {"yon": "asagi", "guven": 50, "yorum": "2-6 hafta: Fiyat EMA50 (6.253) ve EMA200 (6.348 TL) altında. Metals Focus, Fed sıkılaşması nedeniyle altının 3-6 ay zorlanabileceğini belirtiyor. Bu vadede son 20 tahminin yalnızca 4'ü tutmuş; güven düşük.", "hedef": "5.839 TL desteği; direnç 6.206 TL", "iptal": "6.350 TL üzerinde kalıcı kapanış"},
+    "uzun": {"yon": "yatay", "guven": 40, "yorum": "3-12 ay: Teknik zayıf; merkez bankası alımları (3. çeyrekte 321 ton) ve kurum hedefleri destekleyici, ama faiz artırım riski var. Çelişki nedeniyle geniş bantta yatay.", "hedef": "Geniş bant: yaklaşık 5.580-7.355 TL", "iptal": "5.580 TL altında kalıcı kırılım (aşağı) veya 7.355 TL üzeri (yukarı)"}
+  },
+  "ana_senaryo": "Noel haftasında gram altın 5.990-6.050 TL aralığında zayıf seyreder; 5.988 TL kaybedilirse 5.900 TL civarı gündeme gelir. Tetikleyici: ABD PCE verisi ve faiz beklentileri.",
+  "alternatif_senaryo": "Veri beklentinin altında gelir, faiz ve dolar geri çekilirse tepki yükselişiyle 6.206 TL bölgesine yönelim olur; EMA50 üzerine dönüşle teyit edilir.",
+  "haberler": [
+    {"baslik": "Metals Focus: Altın Fed sıkılaşması nedeniyle 3-6 ay daha zorlanabilir", "etki": "negatif", "kaynak": "Kitco", "url": "https://kitco.com/news/article/2026-12-08/gold-price-could-struggle-another-3-6-months-fed-tightening-weighs-demand", "yorum": "Piyasa Aralık'ta ve 2027 başında ek faiz artırımı fiyatlıyor; ons altın baskısı sürebilir. Merkez bankası alımları dipte destek veriyor."},
+    {"baslik": "Analistler: Hawkish Fed ve dolar rallisi altını 3.000 dolar başlarına itebilir", "etki": "negatif", "kaynak": "Kitco", "url": "https://www.kitco.com/news/article/2026-12-02/gold-risks-falling-low-3000s-hawkish-fed-fuels-us-dollar-rally-analysts", "yorum": "3.500 dolar kritik destek olarak anılıyor; kırılırsa ons ve dolayısıyla gram altın için aşağı risk büyür."},
+    {"baslik": "Çekirdek PCE %3,3'e çıktı, altın düştü", "etki": "negatif", "kaynak": "FXStreet", "url": "https://fxstreet.com/news/gold-sinks-despite-falling-us-yields-as-core-pce-hits-33-202611251933", "yorum": "Önceki PCE yüksek geldi; yeni PCE verisi aynı yönde sürpriz yaparsa baskı artar."}
+  ],
+  "trader_gorusleri": [
+    {"kim": "Kuptsikevich (FxPro)", "gorus": "Kasım, altının 2016'dan beri en kötü aylık düşüşü; Fed daha fazla artırım sinyali verirse düşüş hızlanabilir.", "kaynak": "https://www.kitco.com/news/article/2026-12-02/gold-risks-falling-low-3000s-hawkish-fed-fuels-us-dollar-rally-analysts"},
+    {"kim": "Razaqzada (FOREX.com)", "gorus": "Dolar endeksi yükselirse ons altın 3.000 dolar başlarına inebilir; 3.500 dolar kritik destek, 3.720 üzeri kalıcılık gerekli.", "kaynak": "https://www.kitco.com/news/article/2026-12-02/gold-risks-falling-low-3000s-hawkish-fed-fuels-us-dollar-rally-analysts"},
+    {"kim": "Metals Focus", "gorus": "Altın önümüzdeki 3-6 ay zorlanabilir; uzun vadeli yapı bozulmadı.", "kaynak": "https://kitco.com/news/article/2026-12-08/gold-price-could-struggle-another-3-6-months-fed-tightening-weighs-demand"}
+  ],
+  "takvim": [
+    {"zaman": "Çar 17:30", "olay": "ABD PCE enflasyonu/GSYH (Kalshi piyasa başlığına göre 09:30 ET; saat tam doğrulanmadı)", "onem": "yuksek"},
+    {"zaman": "Per", "olay": "ABD piyasaları Noel arifesi nedeniyle erken kapanıyor", "onem": "orta"},
+    {"zaman": "Cum", "olay": "ABD piyasaları Noel nedeniyle kapalı; likidite çok düşük", "onem": "orta"}
+  ],
+  "riskler": [
+    "PCE'nin beklentiden yüksek gelmesi faiz artırım beklentisini ve doları güçlendirip altını daha da baskılayabilir.",
+    "Noel haftasında düşük likidite fiyatta ani ve yönsüz hareketlere yol açabilir.",
+    "RSI 33'te; beklenti altı veri sert bir tepki yükselişi doğurabilir.",
+    "USD/TRY'de hızlanan değer kaybı ons düşüşünü TL bazında dengeleyebilir."
+  ]
+}
