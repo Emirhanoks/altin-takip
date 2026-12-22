@@ -1,6 +1,6 @@
 {
-  "olusturma": "2026-12-22T09:55:16+00:00",
-  "ozet": "Gram altın yaklaşık 5.978 TL'de (ons ~3.600-3.625 dolar, USD/TRY ~51,46); ons 2 Aralık'tan beri en düşük seviyeye (3.612,89 dolar) indi. ABD 10 yıllık faizi %5'in üzerinde, dolar endeksi 21 ayın zirvesine yakın ve piyasa ocakta (~%85) ve martta (~%60) faiz artırımı fiyatlıyor. Çarşamba günkü PCE verisi yönü belirleyecek; Noel haftasında dar bantlı ve düşük hacimli işlem bekleniyor.",
+  "olusturma": "2026-12-22T12:54:45+00:00",
+  "ozet": "Gram altın yaklaşık 5.966 TL'de (ons ~3.605 dolar, USD/TRY ~51,46); ons 2 Aralık'tan beri en düşük bölgede ve yıllık bazda yaklaşık %17 geride. ABD 10 yıllık faizi %5 civarında, dolar endeksi 106 üzerinde ve piyasa ocakta yaklaşık %84 olasılıkla Fed artırımı fiyatlıyor. Yarın (Çarşamba) açıklanacak PCE enflasyonu yönü belirleyecek; Noel haftasında likidite düşük kalacak.",
   "vadeler": {
     "kisa": {
       "yon": "asagi",
@@ -49,11 +49,11 @@
       "yorum": "Dolar endeksinin 106 üzerine çıkması ve 10 yıllık faizin %5'i geçmesi düşüşün nedeni olarak gösteriliyor; ons ~3.600 dolar bölgesinde."
     },
     {
-      "baslik": "Fed %95 olasılıkla faiz artırdı; 2027'de iki artış daha bekleniyor",
+      "baslik": "Altın vadelisi 3.600 dolar civarına geriledi, yıllık düşüş yaklaşık %17",
       "etki": "negatif",
-      "kaynak": "Kitco (Reuters)",
-      "url": "https://www.kitco.com/news/off-the-wire/2026-12-09/gold-gains-dollar-takes-breather-investors-await-fed-verdict",
-      "yorum": "Asıl baskı 2027 için beklenen ek artışlardan geliyor ve ons altını sınırlıyor."
+      "kaynak": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/personal-finance/investing/article/gold-price-today-tuesday-december-22-2026-gold-is-down-nearly-17-in-the-past-year-as-investors-look-to-2027-122300864.html",
+      "yorum": "Şubat vadelisi 22 Aralık sabahı 3.604-3.607 dolara indi; enflasyon düşmeden Fed'in sıkılaşmayı bırakmayacağı beklentisi altını baskılıyor."
     },
     {
       "baslik": "UBS: AI beklentisi boşa çıkar ve ekonomi zayıflarsa altın 2027'de 5.500 doların üzerine dönebilir",
@@ -97,9 +97,9 @@
       "kaynak": "https://investinglive.com/commodities/gold-s-road-back-to-5-000-four-big-banks-bet-on-recovery-but-the-fed-sets-the-pace/"
     },
     {
-      "kim": "Bank of America",
-      "gorus": "2027'nin ilk yarısında Fed sıkılaşması nedeniyle baskı, toparlanma ikinci yarıda bekleniyor.",
-      "kaynak": "https://investinglive.com/commodities/gold-s-road-back-to-5-000-four-big-banks-bet-on-recovery-but-the-fed-sets-the-pace/"
+      "kim": "State Street",
+      "gorus": "2027 için ons altında %65 olasılıkla 4.000-4.750 dolar, %25 olasılıkla 3.250-4.000 dolar, %10 olasılıkla 4.750-5.500 dolar senaryosu çiziyor.",
+      "kaynak": "https://www.kitco.com/news/article/2026-12-21/gold-and-silver-prices-ease-treasury-yields-breach-5-investors-await-pce"
     }
   ],
   "takvim": [
