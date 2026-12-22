@@ -1,18 +1,18 @@
 {
-  "olusturma": "2026-12-22T15:50:12+00:00",
-  "ozet": "Gram altın yaklaşık 5.957 TL'de (ons ~3.600 dolar, USD/TRY ~51,46); ons 2 Aralık'tan beri en düşük seviyede, üst üste üçüncü günlük kayıpla yıllık bazda yaklaşık %17 geride. Dolar 21 ayın zirvesine yakın, ABD 10 yıllık faizi %5 civarında ve piyasa ocakta yaklaşık %85 olasılıkla Fed artırımı fiyatlıyor. Yarın (Çarşamba) açıklanacak PCE enflasyonu yönü belirleyecek; Noel haftasında likidite düşük.",
+  "olusturma": "2026-12-22T18:49:33+00:00",
+  "ozet": "Gram altın yaklaşık 5.998 TL'de (ons ~3.625 dolar, USD/TRY ~51,46); son 3 saatte yaklaşık %1 toparlandı ama 7 günde %2 geride. Dolar endeksi 106 üzerinde, ABD 10 yıllık faizi %5 civarında ve piyasa ocakta Fed artırımı fiyatlıyor. Yarın açıklanacak PCE enflasyonu yönü belirleyecek; Noel haftasında likidite düşük.",
   "vadeler": {
     "kisa": {
-      "yon": "asagi",
-      "guven": 55,
-      "yorum": "1-3 gün: Gram altın EMA20 (5.993) ve EMA50 (6.027 TL) altında, RSI 32 ile aşırı satıma yakın, MACD negatif. Ons 3.600 dolar bölgesini savunuyor; PCE öncesi tepki yükselişi mümkün ama FXStreet analizi toparlanmaların satışa maruz kalacağını söylüyor.",
-      "hedef": "5.890-5.920 TL desteği; direnç 5.988-6.002 TL",
-      "iptal": "6.050 TL üzerinde kalıcı kapanış (ons tarafında ~3.700 dolar üzeri)"
+      "yon": "yatay",
+      "guven": 45,
+      "yorum": "1-3 gün: Gram altın EMA20 (5.990) üstüne çıktı, EMA50 (6.022 TL) altında; RSI ~50 ve MACD pozitif, kısa teknik tablo nötr. Ons 3.600 dolar bölgesini savunuyor; PCE öncesi 5.988-6.026 TL bandında dar seyir bekleniyor.",
+      "hedef": "Band: 5.988-6.026 TL; kırılımda 5.890-5.920 TL destek, 6.048 TL direnç",
+      "iptal": "6.050 TL üzeri kalıcı kapanış (yukarı) veya 5.988 TL altı kalıcı kapanış (aşağı)"
     },
     "orta": {
       "yon": "asagi",
       "guven": 50,
-      "yorum": "2-6 hafta: Fiyat EMA50 (6.241) ve EMA200 (6.344 TL) altında; piyasa ocak ve mart ayında artırım fiyatlıyor. Bu vadede son 20 tahminin yalnızca 4'ü tutmuş; güven düşük tutuldu.",
+      "yorum": "2-6 hafta: Fiyat EMA50 (6.243) ve EMA200 (6.344 TL) altında; piyasa ocak ve mart ayında artırım fiyatlıyor. Bu vadede son 20 tahminin yalnızca 4'ü tutmuş; güven düşük tutuldu.",
       "hedef": "5.839 TL desteği; direnç 6.206 TL",
       "iptal": "6.350 TL üzerinde kalıcı kapanış"
     },
@@ -139,7 +139,7 @@
   "riskler": [
     "PCE'nin beklentiden yüksek gelmesi ocak artırım beklentisini ve doları güçlendirip altını daha da baskılayabilir.",
     "Noel haftasında düşük likidite ani ve yönsüz hareketlere yol açabilir.",
-    "RSI 32 aşırı satıma yakın; beklenti altı PCE sert bir tepki yükselişi doğurabilir.",
-    "USD/TRY'de hızlanan değer kaybı ons düşüşünü TL bazında dengeleyebilir."
+    "USD/TRY'de hızlanan değer kaybı ons düşüşünü TL bazında dengeleyebilir.",
+    "Kısa vadeli teknik tablo nötr; PCE sürprizi her iki yönde sert hareket doğurabilir."
   ]
 }
