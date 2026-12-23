@@ -1,0 +1,75 @@
+{
+  "olusturma": "2026-12-23T06:55:18+00:00",
+  "ozet": "Gram altın yaklaşık 5.976 TL'de (ons ~3.611 dolar, USD/TRY ~51,48); 7 günde %2,3 geriledi. Piyasa ocakta Fed artırımını yaklaşık %83 ihtimalle fiyatlıyor, ABD 10 yıllık faizi %5 üzerinde ve Hürmüz'deki gemi saldırıları petrolü yükselterek enflasyon endişesini artırıyor. Bugün 16:30'daki PCE enflasyonu yönü belirleyecek; Noel haftasında likidite düşük.",
+  "vadeler": {
+    "kisa": {
+      "yon": "asagi",
+      "guven": 50,
+      "yorum": "1-3 gün: Fiyat EMA20 (5.984 TL) ve EMA50'nin (6.007 TL) altında, RSI 46. Temel görünüm (yüksek faiz, artırım beklentisi) baskılayıcı; ancak ons 3.600 dolarda destek arıyor ve PCE sürprizi iki yöne gidebilir, bu yüzden güven düşük. Son 20 kısa vade tahmininin 15'i tutmuş.",
+      "hedef": "5.930 TL desteği; kırılırsa 5.840-5.900 TL. Direnç 5.988 ve 6.002 TL",
+      "iptal": "6.025 TL üzerinde kalıcı kapanış"
+    },
+    "orta": {
+      "yon": "asagi",
+      "guven": 50,
+      "yorum": "2-6 hafta: Fiyat EMA50 (6.242) ve EMA200'ün (6.344 TL) altında; piyasa ocak ve mart artırımlarını yüksek ihtimalle fiyatlıyor. Bu vadede son 20 tahminin yalnızca 5'i tutmuş, bu yüzden güven düşük.",
+      "hedef": "5.839 TL desteği, altında 5.580 TL; direnç 6.206 TL",
+      "iptal": "6.350 TL üzerinde kalıcı kapanış"
+    },
+    "uzun": {
+      "yon": "yatay",
+      "guven": 40,
+      "yorum": "3-12 ay: Teknik zayıf (RSI 42, fiyat ortalamaların altında) ve faiz artırım döngüsü baskılayıcı; bankaların 2027 sonu ons hedefleri çok dağınık (Goldman 4.650, UBS 5.000 dolar). Dağınık tabloda geniş bantta yatay.",
+      "hedef": "Geniş bant: yaklaşık 5.460-7.355 TL",
+      "iptal": "5.460 TL altında kalıcı kırılım (aşağı) veya 7.355 TL üzeri (yukarı)"
+    }
+  },
+  "ana_senaryo": "PCE beklentiye yakın gelir (çekirdek PCE beklentisi yıllık %3,3, aylık %0,2), ocak artırım beklentisi sürer; gram altın 5.900-6.000 TL aralığında zayıf seyreder. Ons 3.600 doların altına inerse gramda 5.840-5.900 TL bölgesi gündeme gelir.",
+  "alternatif_senaryo": "PCE beklentinin altında gelir, artırım beklentisi zayıflar, dolar ve tahvil faizi geriler; ons 3.680-3.700 dolara, gram altın 6.050-6.150 TL bölgesine tepki verir. Gram altının EMA50 (6.007 TL) üzerine dönmesiyle teyit edilir.",
+  "haberler": [
+    {
+      "baslik": "Altın 3 haftanın dibinde, 3.600 dolar yakınında; odak ABD PCE verisinde",
+      "etki": "negatif",
+      "kaynak": "FXStreet",
+      "url": "https://www.fxstreet.com/news/gold-falls-to-three-week-low-near-3-600-ahead-us-pce-inflation-data-202612222312",
+      "yorum": "Hürmüz'deki gemi saldırıları petrolü %3'ten fazla yükseltti, 10 yıllık faiz %5 üzerinde; ocakta artırım ihtimali yaklaşık %82,7. Gram altına negatif."
+    },
+    {
+      "baslik": "Altın 3.600 dolar çevresinde zorlanıyor, ABD faizleri %5'in üzerinde",
+      "etki": "negatif",
+      "kaynak": "FinScans",
+      "url": "https://finscans.com/news/2026/12/22/gold-struggles-near-3600-as-us-yields-hold-above-50-ahead",
+      "yorum": "Orta Doğu gerilimi bu kez güvenli liman talebinden çok doları destekliyor; destek 3.582, direnç 3.700 dolar civarında."
+    },
+    {
+      "baslik": "TCMB: Aralık'ta yıllık enflasyonda düşüş bekleniyor; politika faizi %36'da sabit",
+      "etki": "notr",
+      "kaynak": "Sözcü",
+      "url": "https://www.sozcu.com.tr/merkez-bankasindan-aralik-enflasyonunda-dusus-beklentisi-p390447",
+      "yorum": "Kasım enflasyonu yıllık %30,1; sıkı duruş kur istikrarını destekliyor, bu da gram altını ons dışında yükseltecek bir kur etkisi yaratmıyor."
+    },
+    {
+      "baslik": "UBS 2027 sonu için 5.000 dolar görüyor, Goldman'ın 4.650 dolarının çok üzerinde",
+      "etki": "pozitif",
+      "kaynak": "investingLive",
+      "url": "https://investinglive.com/commodities/ubs-sees-gold-at-5-000-by-end-2027-well-above-goldman-s-4-650-call/",
+      "yorum": "Bankalar yıl sonuna doğru toparlanma bekliyor ama hedefler arasında büyük fark var; kısa vadeyi değiştirmez."
+    }
+  ],
+  "trader_gorusleri": [
+    {"kim": "TD Securities", "gorus": "Altın 3.600 doların altındaki desteği test etme riski taşıyor; daha aşağıda 3.450 dolar desteği var.", "kaynak": "https://www.fxstreet.com/news/gold-falls-to-three-week-low-near-3-600-ahead-us-pce-inflation-data-202612222312"},
+    {"kim": "Goldman Sachs", "gorus": "Ons altın için 2027 sonu hedefi 4.650 dolar.", "kaynak": "https://investinglive.com/commodities/ubs-sees-gold-at-5-000-by-end-2027-well-above-goldman-s-4-650-call/"},
+    {"kim": "UBS", "gorus": "2027 sonu için ons altında 5.000 dolar; yapay zeka beklentisi boşa çıkarsa 5.500 doların üzeri senaryosu da var.", "kaynak": "https://www.kitco.com/news/article/2026-12-16/ubs-forecast-sees-gold-back-above-5500oz-2027-if-ai-bet-fails-and-economy"}
+  ],
+  "takvim": [
+    {"zaman": "Çar 16:30", "olay": "ABD PCE enflasyonu (Kasım); çekirdek beklentisi yıllık %3,3, aylık %0,2", "onem": "yuksek"},
+    {"zaman": "Per 16:30", "olay": "ABD haftalık işsizlik başvuruları", "onem": "orta"},
+    {"zaman": "Cum", "olay": "Noel: ABD ve Avrupa piyasaları kapalı; likidite çok düşük", "onem": "orta"}
+  ],
+  "riskler": [
+    "PCE'nin beklentiden yüksek gelmesi artırım beklentisini ve doları güçlendirip altını daha da baskılayabilir.",
+    "Hürmüz'de tırmanan gerilim petrolü ve enflasyon endişesini artırarak faiz beklentisini yukarı itebilir.",
+    "Noel haftasında düşük likidite ani ve yönsüz hareketlere neden olabilir.",
+    "USD/TRY'de hızlanan değer kaybı ons düşüşünü TL bazında dengeleyebilir."
+  ]
+}
