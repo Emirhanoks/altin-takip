@@ -1,18 +1,18 @@
 {
-  "olusturma": "2026-12-23T18:50:04+00:00",
-  "ozet": "ABD PCE verisi sonrası ons altın 3.600 dolar çevresinde yatay kaldı (çekirdek PCE aylık %0,2 ile beklentiye paralel, yıllık %3,4); ocakta Fed artırımı ihtimali yüksek (yaklaşık %85) ve 10 yıllık faiz %5 civarında, bu da altını baskılıyor. Gram altın yaklaşık 5.953 TL ile 5.930-6.025 TL bandının alt ucunda; teknik tablo aşağı, ama Noel haftasında likidite düşük ve hareketler yönsüz olabilir.",
+  "olusturma": "2026-12-23T21:49:55+00:00",
+  "ozet": "Ons altın 3.620 dolar civarında, gram altın yaklaşık 5.990 TL; ocakta Fed artırımı ihtimali yaklaşık %85 ve 10 yıllık faiz %5 çevresinde olduğu için altın baskı altında (2026'da %15'ten fazla düşüş). Noel haftasında likidite ince, piyasa yönsüz ve dar bantta bekleniyor; teknik tablo orta ve uzun vadede aşağı, kısa vadede kararsız.",
   "vadeler": {
     "kisa": {
       "yon": "yatay",
       "guven": 45,
-      "yorum": "1-3 gün: PCE sonrası ons yerinde saydı (3.599 dolar), yani veri büyük ölçüde fiyatlanmıştı. Teknik tablo aşağı (fiyat EMA20 ve EMA50 altında, RSI 42) ama Noel arifesi ve tatil nedeniyle düşük hacim; bu çelişki yüzünden yönü yatay tutuyorum.",
-      "hedef": "5.900-6.025 TL bandı; altında 5.840 TL, üstünde 6.045 TL",
-      "iptal": "5.900 TL altında kalıcı kapanış (aşağı) veya 6.025 TL üzerinde kalıcı kapanış (yukarı)"
+      "yorum": "1-3 gün: Gram 5.990 TL ile EMA20 (5.977) üstünde, EMA50 (5.993) altında; RSI 53, yani teknik kararsız. Noel arifesi ve tatil nedeniyle düşük hacim beklendiğinden yönü yatay tutuyorum.",
+      "hedef": "5.930-6.025 TL bandı; altında 5.900 ve 5.840 TL, üstünde 6.045 TL",
+      "iptal": "5.930 TL altında kalıcı kapanış (aşağı) veya 6.045 TL üzerinde kalıcı kapanış (yukarı)"
     },
     "orta": {
       "yon": "asagi",
       "guven": 50,
-      "yorum": "2-6 hafta: Fiyat EMA50 (6.230) ve EMA200'ün (6.340 TL) altında, MACD negatif; yüksek enflasyon, %5 civarı tahvil faizi ve ocak artırım beklentisi altını baskılıyor. Bu vadede son 20 tahminin yalnızca 5'i tutmuş, bu yüzden güven düşük.",
+      "yorum": "2-6 hafta: Fiyat EMA50 (6.232) ve EMA200'ün (6.340 TL) altında, MACD negatif. Ocak artırım beklentisi, yüksek enflasyon ve %5 civarı tahvil faizi altını baskılıyor; dolar endeksi 21 ayın zirvesine yakın. Bu vadede son 20 tahminin yalnızca 5'i tutmuş, bu yüzden güven düşük.",
       "hedef": "5.840 TL desteği, altında 5.580 TL; direnç 6.206 TL",
       "iptal": "6.350 TL üzerinde kalıcı kapanış veya Fed artırım beklentisinin belirgin şekilde çözülmesi"
     },
@@ -49,18 +49,18 @@
       "yorum": "Petrol düşüşü enflasyon endişesini bir miktar azaltır, ama Körfez'deki saldırılar tamamen durmadığı için risk sürüyor; altına net etkisi sınırlı."
     },
     {
+      "baslik": "Altın 3 haftanın dibine yakın: ocakta 25 baz puan artırım ihtimali %85, martta bir artırım daha %60",
+      "etki": "negatif",
+      "kaynak": "Reuters (Khaleej Times)",
+      "url": "https://www.khaleejtimes.com/business/gold-slips-to-near-three-week-low-as-rate-hike-bets-lift-yields",
+      "yorum": "Spot altın 21 Aralık'ta 3.613 dolarla 2 Aralık'tan beri en düşüğünü gördü; 10 yıllık faiz %5'in üstüne çıktı. Faiz artırım beklentisi altını baskılıyor."
+    },
+    {
       "baslik": "Altın ETF'lerinden Kasım'da 1,6 milyar dolar çıkış; dört aylık giriş serisi bitti",
       "etki": "negatif",
       "kaynak": "Miningmx (WGC verisi)",
       "url": "https://miningmx.com/2026-12-10-gold-etf-demand-holds-up-despite-price-slump/",
       "yorum": "Kasım sonu ve Aralık başında girişler görülmüş; talep tamamen kurumamış, ama yatırımcı ilgisi zayıflamış."
-    },
-    {
-      "baslik": "Altın 3 haftanın dibine yakın, 3.600 dolar civarında; odak ABD PCE verisinde",
-      "etki": "negatif",
-      "kaynak": "FXStreet",
-      "url": "https://www.fxstreet.com/news/gold-falls-to-three-week-low-near-3-600-ahead-us-pce-inflation-data-202612222312",
-      "yorum": "Yüksek faiz ve ocak artırımı ihtimali altına baskı yapıyor."
     },
     {
       "baslik": "USD/TRY teknik yorumu: destek 51,00-50,50, direnç 51,25-51,50; TCMB iskonto oranını %36,75'e indirdi",
@@ -84,9 +84,9 @@
       "kaynak": "https://www.capitalstreetfx.com/market-analysis/daily-commodity-report-23-dec-2026/"
     },
     {
-      "kim": "FinanceFeeds",
-      "gorus": "Yükseliş seviyesi 3.745 dolar (11 Aralık COMEX kapanışı), düşüş seviyesi 3.515 dolar (20 Kasım COMEX kapanışı).",
-      "kaynak": "https://financefeeds.com/gold-price-today-3599-wednesday-flat-after-core-pce-hits-3-4-percent-bull-3745-bear-3515/"
+      "kim": "Kanin Alldredge (Currency News Source) / Will Rhind (GraniteShares)",
+      "gorus": "Alldredge yıl sonuna kadar çoğunlukla yatay seyir bekliyor, aşağı kırılma riski yükseliş rallisinden daha fazla; Rhind de Fed politikasındaki değişim fiyatlanana kadar yatay görüyor. Ons için 3.613 dolar önemli kısa vadeli seviye, 3.700 dolar odak noktası.",
+      "kaynak": "https://www.kitco.com/news/article/2026-12-18/golds-resilience-faces-another-test-us-dollar-hits-21-month-high"
     },
     {
       "kim": "İslam Memiş",
@@ -105,10 +105,26 @@
     }
   ],
   "takvim": [
-    {"zaman": "Per (Noel arifesi)", "olay": "ABD haftalık işsizlik başvuruları", "onem": "orta"},
-    {"zaman": "Per 21:00", "olay": "ABD hisse piyasaları erken kapanır; İngiltere 15:30'da kapanır", "onem": "orta"},
-    {"zaman": "Per", "olay": "Japonya Tokyo TÜFE ve işsizlik; BoJ Başkanı Ueda konuşması", "onem": "orta"},
-    {"zaman": "Cum", "olay": "Noel: ABD, İngiltere ve Avrupa piyasaları kapalı, veri yok", "onem": "orta"}
+    {
+      "zaman": "Per (Noel arifesi)",
+      "olay": "ABD haftalık işsizlik başvuruları",
+      "onem": "orta"
+    },
+    {
+      "zaman": "Per 21:00",
+      "olay": "ABD hisse piyasaları erken kapanır; İngiltere 15:30'da kapanır",
+      "onem": "orta"
+    },
+    {
+      "zaman": "Per",
+      "olay": "Japonya Tokyo TÜFE ve işsizlik; BoJ Başkanı Ueda konuşması",
+      "onem": "orta"
+    },
+    {
+      "zaman": "Cum",
+      "olay": "Noel: ABD, İngiltere ve Avrupa piyasaları kapalı, veri yok",
+      "onem": "orta"
+    }
   ],
   "riskler": [
     "Ocak artırım beklentisi güçlenirse dolar ve tahvil faizi altını daha da baskılayabilir.",
