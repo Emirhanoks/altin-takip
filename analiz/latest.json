@@ -1,11 +1,11 @@
 {
-  "olusturma": "2026-12-23T12:55:04+00:00",
-  "ozet": "Gram altın yaklaşık 5.990 TL'de (ons ~3.620 dolar, USD/TRY ~51,46); 7 günde %1,3 geriledi, ons 3 haftanın dibine yakın. ABD 10 yıllık faizi %5 üzerinde, dolar endeksi 106 civarında ve piyasa ocakta Fed artırımı bekliyor. Bugün 16:30'da (İstanbul) açıklanacak ABD PCE enflasyonu yönü belirleyecek; Noel haftasında likidite düşük.",
+  "olusturma": "2026-12-23T15:54:54+00:00",
+  "ozet": "ABD PCE bugün geldi: çekirdek yıllık %3,4 (beklenti %3,3), manşet %3,8 (beklenti %3,7); ons önce 3.622 dolara sıçrayıp 3.606 dolara geriledi. Gram altın yaklaşık 5.975 TL civarında, 5.930-6.025 TL bandında; yüksek enflasyon ocak artırım beklentisini canlı tutuyor. Noel haftasında likidite düşük, hareketler yönsüz olabilir.",
   "vadeler": {
     "kisa": {
       "yon": "yatay",
       "guven": 45,
-      "yorum": "1-3 gün: Teknik tablo kısa vadede nötr (fiyat EMA20 üzerinde, EMA50 altında, RSI 51,6), temel tablo ise faiz ve dolar nedeniyle baskılı. PCE iki yöne sürpriz yapabilir; Noel likidite düşüklüğü hareketi büyütebilir. Önceki 'aşağı' görüşü, teknik toparlanma nedeniyle yataya çekildi.",
+      "yorum": "1-3 gün: PCE çekirdekte beklentinin hafif üstünde geldi ama tepki sınırlı kaldı (ons yaklaşık %0,3 geriledi, dolar endeksi ~106,4'te yatay). Teknik tablo nötr, temel tablo faiz nedeniyle hafif baskılı; Noel likiditesi düşük.",
       "hedef": "5.930-6.025 TL bandı; altında 5.840-5.900 TL, üstünde 6.050 TL",
       "iptal": "5.930 TL altında kalıcı kapanış (aşağı) veya 6.025 TL üzerinde kalıcı kapanış (yukarı)"
     },
@@ -24,9 +24,16 @@
       "iptal": "5.450 TL altında kalıcı kırılım (aşağı) veya 7.355 TL üzeri (yukarı)"
     }
   },
-  "ana_senaryo": "PCE beklentiye yakın gelir (çekirdek yıllık %3,3), artırım beklentisi sürer; gram altın 5.930-6.025 TL bandında dalgalanır. Ons 3.570 dolar altına inerse gramda 5.840-5.900 TL gündeme gelir.",
-  "alternatif_senaryo": "PCE beklentinin altında gelir, artırım ihtimali ve dolar geriler; ons 3.700-3.760 dolara, gram altın 6.050-6.150 TL bölgesine tepki verir. Teyit için gramın 6.025 TL üzerinde kalması gerekir.",
+  "ana_senaryo": "PCE sonrası artırım beklentisi sürer; gram altın 5.930-6.025 TL bandında dalgalanır. Ons 3.570 doların altına inerse gramda 5.840-5.900 TL gündeme gelir.",
+  "alternatif_senaryo": "Dolar ve faizler gevşerse ons 3.700-3.760 dolara, gram altın 6.050-6.150 TL bölgesine tepki verir. Teyit için gramın 6.025 TL üzerinde kalması gerekir.",
   "haberler": [
+    {
+      "baslik": "ABD PCE: çekirdek %3,4 (beklenti %3,3), manşet %3,8; ons 3.606 dolara geriledi",
+      "etki": "negatif",
+      "kaynak": "ANC Stock Investments",
+      "url": "https://ancstockinvestments.com/blog/2026/12/23/us-pce-november-breaking/",
+      "yorum": "Beklentiden hafif yüksek enflasyon artırım beklentisini destekliyor; tepki sınırlı kaldığı için büyük kısmı fiyatlanmış görünüyor."
+    },
     {
       "baslik": "Altın 3.650 dolar çevresinde; erken yükseliş PCE öncesi söndü",
       "etki": "negatif",
@@ -99,11 +106,6 @@
   ],
   "takvim": [
     {
-      "zaman": "Bugün 16:30",
-      "olay": "ABD PCE enflasyonu (çekirdek beklentisi yıllık %3,3; manşet %3,7), GDP, dayanıklı mal siparişleri",
-      "onem": "yuksek"
-    },
-    {
       "zaman": "Per",
       "olay": "Noel arifesi: ABD ve Avrupa'da kısa seans, düşük likidite",
       "onem": "orta"
@@ -115,7 +117,7 @@
     }
   ],
   "riskler": [
-    "PCE'nin beklentiden yüksek gelmesi artırım beklentisini ve doları güçlendirip altını daha da baskılayabilir.",
+    "Ocak artırım beklentisi güçlenirse dolar ve tahvil faizi altını daha da baskılayabilir.",
     "Orta Doğu/Hürmüz kaynaklı petrol ve enflasyon endişesi faiz beklentisini yukarı itebilir.",
     "Noel haftasında düşük likidite ani ve yönsüz hareketlere neden olabilir.",
     "USD/TRY'de hızlanan değer kaybı ons düşüşünü TL bazında dengeleyebilir."
