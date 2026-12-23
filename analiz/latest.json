@@ -1,18 +1,18 @@
 {
-  "olusturma": "2026-12-22T21:54:49+00:00",
-  "ozet": "Gram altın yaklaşık 5.969 TL'de (ons ~3.608 dolar, USD/TRY ~51,46); son 24 saatte %0,7, 7 günde %3,1 geriledi ve 3 haftanın dibine yakın. Dolar endeksi 106 üzerinde, ABD 10 yıllık faizi %5 civarında ve piyasa ocakta Fed artırımı fiyatlıyor. Çarşamba açıklanacak PCE enflasyonu yönü belirleyecek; Noel haftasında likidite düşük.",
+  "olusturma": "2026-12-23T00:54:42+00:00",
+  "ozet": "Gram altın yaklaşık 5.981 TL'de (ons ~3.615 dolar, USD/TRY ~51,47); 24 saatte %0,5, 7 günde %2,6 geriledi ve 3 haftanın dibine yakın. Dolar endeksi 106 üzerinde, ABD 10 yıllık faizi %5 civarında ve piyasa ocakta Fed artırımı fiyatlıyor. Bugün (Çarşamba) açıklanacak PCE enflasyonu yönü belirleyecek; Noel haftasında likidite düşük.",
   "vadeler": {
     "kisa": {
       "yon": "asagi",
-      "guven": 52,
-      "yorum": "1-3 gün: Gram altın EMA20 (5.984) ve EMA50 (6.016 TL) altında, RSI 43; teknik tablo aşağı yönlü. PCE öncesi tahvil faizi ve dolar baskısı sürüyor, ancak sert satış için tetikleyici veri henüz gelmedi; güven bu yüzden düşük.",
+      "guven": 55,
+      "yorum": "1-3 gün: Gram altın EMA20 (5.983) ve EMA50 (6.012 TL) altında, RSI 47; teknik tablo aşağı yönlü. Son 20 kısa vade tahmininin 15'i tutmuş. PCE öncesi tahvil faizi ve dolar baskısı sürüyor, ancak veri sürprizi her iki yöne gidebileceği için güven orta-düşük.",
       "hedef": "5.930 TL desteği; kırılırsa 5.840-5.900 TL. Direnç 5.988 ve 6.002 TL",
       "iptal": "6.002 TL üzeri kalıcı kapanış"
     },
     "orta": {
       "yon": "asagi",
       "guven": 50,
-      "yorum": "2-6 hafta: Fiyat EMA50 (6.242) ve EMA200 (6.344 TL) altında; piyasa ocak ve mart ayında artırım fiyatlıyor. Bu vadede son 20 tahminin yalnızca 4'ü tutmuş; güven düşük tutuldu.",
+      "yorum": "2-6 hafta: Fiyat EMA50 (6.242) ve EMA200 (6.344 TL) altında; piyasa ocak ve mart ayında artırım fiyatlıyor. Bu vadede son 20 tahminin yalnızca 5'i tutmuş; güven düşük tutuldu.",
       "hedef": "5.839 TL desteği, altında 5.580 TL; direnç 6.206 TL",
       "iptal": "6.350 TL üzerinde kalıcı kapanış"
     },
@@ -104,15 +104,15 @@
       "kaynak": "https://investinglive.com/commodities/gold-s-road-back-to-5-000-four-big-banks-bet-on-recovery-but-the-fed-sets-the-pace/"
     },
     {
-      "kim": "State Street",
-      "gorus": "2027 için ons altında %65 olasılıkla 4.000-4.750 dolar, %25 olasılıkla 3.250-4.000 dolar, %10 olasılıkla 4.750-5.500 dolar senaryosu çiziyor.",
-      "kaynak": "https://www.kitco.com/news/article/2026-12-21/gold-and-silver-prices-ease-treasury-yields-breach-5-investors-await-pce"
+      "kim": "UBS",
+      "gorus": "2027 sonu için ons altında 5.000 dolar hedefi; Goldman'ın 4.650 dolarının üzerinde.",
+      "kaynak": "https://investinglive.com/commodities/ubs-sees-gold-at-5-000-by-end-2027-well-above-goldman-s-4-650-call/"
     }
   ],
   "takvim": [
     {
       "zaman": "Çar 16:30",
-      "olay": "ABD PCE enflasyonu ve 3. çeyrek GSYH nihai",
+      "olay": "ABD PCE enflasyonu (Kasım), 3. çeyrek GSYH nihai, kişisel gelir/harcama",
       "onem": "yuksek"
     },
     {
@@ -122,7 +122,7 @@
     },
     {
       "zaman": "Per 21:00",
-      "olay": "ABD piyasaları Noel arifesi nedeniyle erken kapanıyor",
+      "olay": "ABD piyasaları Noel arifesi nedeniyle erken kapanıyor (13:00 EST)",
       "onem": "orta"
     },
     {
