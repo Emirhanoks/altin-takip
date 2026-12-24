@@ -1,0 +1,101 @@
+{
+  "olusturma": "2026-12-24T03:55:05+00:00",
+  "ozet": "Ons altın Asya seansında 3.600-3.630 dolar bandında toparlanıyor, gram altın yaklaşık 6.020 TL. Kasım PCE'si %3,8 ile Fed'in ocakta faiz artırma ihtimalini (CME FedWatch'a göre yaklaşık %86) canlı tutuyor; 10 yıllık faiz %5 üzerinde ve dolar güçlü olduğu için altın baskılı. Noel tatilinde ince likidite nedeniyle yönsüz, dar bantlı seyir bekliyorum.",
+  "vadeler": {
+    "kisa": {
+      "yon": "yatay",
+      "guven": 45,
+      "yorum": "1-3 gün: Gram 6.021 TL ile EMA20 (5.993) ve EMA50'nin (5.997) üzerinde, RSI 58,5; teknik hafif olumlu. Ancak ons tarafında kısa vadeli teknik görünüm zayıf (FXStreet'e göre yükselen kama aşağı kırıldı) ve tatil likiditesi düşük; bu yüzden yatay, güven düşük.",
+      "hedef": "5.960-6.050 TL bandı; yukarıda 6.048 ve 6.068 TL direnç, aşağıda 6.004 ve 5.988 TL destek",
+      "iptal": "5.940 TL altında kalıcı kapanış (aşağı) veya 6.050 TL üzerinde kalıcı kapanış (yukarı)"
+    },
+    "orta": {
+      "yon": "asagi",
+      "guven": 50,
+      "yorum": "2-6 hafta: Fiyat EMA50 (6.233) ve EMA200'ün (6.340 TL) altında, RSI 45. Ocak artırım beklentisi, güçlü dolar ve %5 üzeri tahvil faizi altını baskılıyor. Bu vadede son 20 tahminin yalnızca 5'i tutmuş; güveni düşük tutuyorum.",
+      "hedef": "5.839 TL desteği, altında 5.580 TL; direnç 6.206 TL",
+      "iptal": "6.360 TL üzerinde kalıcı kapanış veya Fed artırım beklentisinin belirgin şekilde çözülmesi"
+    },
+    "uzun": {
+      "yon": "yatay",
+      "guven": 40,
+      "yorum": "3-12 ay: Altın 2026'da yaklaşık %16 düşmüş, teknik zayıf (RSI 42, MACD negatif); kurumların 2027 sonu hedefleri ise yukarıda ama dağınık (Goldman 4.650, UBS 5.000 dolar). Geniş bantta yatay görüyorum.",
+      "hedef": "Geniş bant: yaklaşık 5.580-7.355 TL",
+      "iptal": "5.580 TL altında kalıcı kırılım (aşağı) veya 7.355 TL üzeri (yukarı)"
+    }
+  },
+  "ana_senaryo": "Noel tatilinde likidite zayıf kalır, gram altın yaklaşık 5.960-6.050 TL bandında dolaşır; ons 3.568 dolarlık aylık dibin altına inerse gram 5.900 TL ve 5.839 TL desteğine yönelir.",
+  "alternatif_senaryo": "Dolar ve tahvil faizi gevşer ya da ABD-Çin ticaret ateşkesi gibi risk iştahı haberleri sürerse ons 3.680 dolar (21 günlük ortalama) çevresine, gram altın 6.050-6.100 TL bölgesine yükselir; teyit için gramın 6.048 TL üzerinde kalması gerekir.",
+  "haberler": [
+    {
+      "baslik": "Altın 3.600 dolar çevresinde toparlanıyor; ABD-Çin ticaret ateşkesi uzatıldı, Asya seansında tatil öncesi pozisyon kapatma",
+      "etki": "pozitif",
+      "kaynak": "FXStreet",
+      "url": "https://www.fxstreet.com/analysis/gold-price-forecast-xau-usd-holds-3-600-amid-thin-trading-on-christmas-eve-202612240322",
+      "yorum": "Geri çekilen dolar ve risk iştahı ons altını destekliyor; ancak teknik görünüm kısa vadede zayıf."
+    },
+    {
+      "baslik": "Kasım PCE'si %3,8, çekirdek PCE %3,4; Ocak artırım ihtimali %86'ya çıktı",
+      "etki": "negatif",
+      "kaynak": "FXStreet",
+      "url": "https://fxstreet.com/news/gold-recovers-above-3-600-despite-soft-us-pce-inflation-data-202612232319",
+      "yorum": "Fed'in sıkılaşma beklentisi sürdüğü için getirisiz altının tutma maliyeti artıyor; gram altına baskı."
+    },
+    {
+      "baslik": "Altın üç haftanın dibine yakın: faiz artırım beklentisi getirileri yükseltiyor",
+      "etki": "negatif",
+      "kaynak": "Kitco",
+      "url": "https://www.kitco.com/news/off-the-wire/2026-12-21/gold-slips-near-three-week-low-rate-hike-bets-lift-yields",
+      "yorum": "10 yıllık faiz %5 üzerinde; Fed'den Williams'ın sıkı tonu ons için aşağı yönlü risk."
+    },
+    {
+      "baslik": "UBS 2027 sonu için ons altın 5.000 dolar, Goldman 4.650 dolar diyor",
+      "etki": "pozitif",
+      "kaynak": "InvestingLive",
+      "url": "https://investinglive.com/commodities/ubs-sees-gold-at-5-000-by-end-2027-well-above-goldman-s-4-650-call/",
+      "yorum": "Kurumların uzun vadeli görüşü olumlu; yakın vadeli fiyat akışını belirlemiyor."
+    },
+    {
+      "baslik": "USD/TRY teknik yorumu: destek 51,00-50,50, direnç 51,25-51,50",
+      "etki": "notr",
+      "kaynak": "QNB Invest",
+      "url": "https://www.qnbinvest.com.tr/forex/forex-yorumlari/dolar-turk-lirasi-yorumlari/20261217/usd-try",
+      "yorum": "Kur kontrollü yükselişini sürdürüyor; gram altında ons dışında büyük bir itki yaratmıyor."
+    }
+  ],
+  "trader_gorusleri": [
+    {
+      "kim": "Jim Wyckoff (American Gold Exchange, Kitco/Reuters aktarımı)",
+      "gorus": "Teknik satışlar ve yükselen tahvil faizlerini altın için olumsuz buluyor; tatil öncesi sakin, yatay seyir bekliyor.",
+      "kaynak": "https://www.kitco.com/news/off-the-wire/2026-12-21/gold-slips-near-three-week-low-rate-hike-bets-lift-yields"
+    },
+    {
+      "kim": "TD Securities",
+      "gorus": "Petrol kaynaklı enflasyon beklentisi ve %5 üzeri tahvil faizi nedeniyle altının 3.600 dolar desteğini test edebileceğini söylüyor; enflasyon düşerse yıl sonuna doğru toparlanma görebileceğini belirtiyor.",
+      "kaynak": "https://fxstreet.com/news/gold-recovers-above-3-600-despite-soft-us-pce-inflation-data-202612232319"
+    },
+    {
+      "kim": "Goldman Sachs / UBS",
+      "gorus": "2027 sonu için ons altın hedefleri: Goldman 4.650 dolar, UBS 5.000 dolar.",
+      "kaynak": "https://investinglive.com/commodities/ubs-sees-gold-at-5-000-by-end-2027-well-above-goldman-s-4-650-call/"
+    }
+  ],
+  "takvim": [
+    {
+      "zaman": "Per (Noel arifesi)",
+      "olay": "ABD hisse piyasaları erken kapanır; düşük likidite",
+      "onem": "orta"
+    },
+    {
+      "zaman": "Cum",
+      "olay": "Noel: ABD, İngiltere ve Avrupa piyasaları kapalı, belirgin veri yok",
+      "onem": "orta"
+    }
+  ],
+  "riskler": [
+    "Ocak artırım beklentisi güçlenirse dolar ve tahvil faizi altını daha da baskılayabilir.",
+    "Orta Doğu'daki gemi saldırıları petrolü ve enflasyon beklentisini yükseltebilir.",
+    "Noel haftasında düşük likidite ani ve yönsüz hareketlere neden olabilir.",
+    "USD/TRY'de hızlanan değer kaybı ons düşüşünü TL bazında dengeleyebilir."
+  ]
+}
