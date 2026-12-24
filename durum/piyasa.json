@@ -1,14 +1,14 @@
 {
-  "zaman": "2026-12-24T18:55:44+00:00",
+  "zaman": "2026-12-24T21:55:29+00:00",
   "gram": 6048.31,
   "ons": 3644.8,
   "kur": 51.6142,
   "son_veri_zamani": "2026-12-24T17:30:00+00:00",
-  "piyasa_kapali": false,
+  "piyasa_kapali": true,
   "degisim": {
     "3s": -0.37,
     "24s": 0.8,
-    "7g": -1.64,
+    "7g": -1.35,
     "30g": 4.38,
     "1y": -2.49
   },
@@ -46,11 +46,7 @@
       "aylik_degisim_yuzde": -47.61
     }
   },
-  "kapalicarsi": {
-    "alis": 6034.41,
-    "satis": 6035.41,
-    "kaynak": "finans.truncgil.com"
-  },
+  "kapalicarsi": null,
   "teknik": {
     "kisa": {
       "yon": "yukari",
@@ -63,10 +59,10 @@
         "kısa ortalama yükseliyor",
         "MACD pozitif"
       ],
-      "rsi": 59.6,
-      "macd_hist": 3.576,
-      "ema20": 6027.6,
-      "ema50": 6013.26,
+      "rsi": 59.5,
+      "macd_hist": 3.585,
+      "ema20": 6027.57,
+      "ema50": 6013.24,
       "seviyeler": {
         "destek": [
           6024.37,
@@ -105,7 +101,7 @@
           6358.71
         ],
         "direnc_projeksiyon": false,
-        "atr": 159.46
+        "atr": 159.47
       }
     },
     "uzun": {
@@ -138,8 +134,8 @@
   },
   "karne": {
     "kisa": {
-      "toplam": 271,
-      "dogru": 130,
+      "toplam": 272,
+      "dogru": 131,
       "son_20_dogru": 9,
       "son_20_toplam": 20
     },
