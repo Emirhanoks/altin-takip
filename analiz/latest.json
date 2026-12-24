@@ -1,6 +1,6 @@
 {
-  "olusturma": "2026-12-24T12:50:29+00:00",
-  "ozet": "Ons altın Noel arifesinde 3.630-3.660 dolar bandında, gram altın yaklaşık 6.070 TL. Çekirdek PCE enflasyonunun %3,4 ile üç yılın zirvesine çıkması, Fed'in Ocak'ta faiz artırma ihtimalini (CME'ye göre yaklaşık %84-85) canlı tutuyor; güçlü dolar ve %5 civarı tahvil faizi altını baskılıyor. Düşük tatil likiditesi nedeniyle küçük hareketler büyüyebilir; kısa vadede bant, orta vadede baskı bekliyorum.",
+  "olusturma": "2026-12-24T15:49:51+00:00",
+  "ozet": "Ons altın Noel arifesinde 3.600-3.660 dolar bandında, gram altın yaklaşık 6.070 TL. Çekirdek PCE %3,4 ile yüksek kaldı; piyasa Ocak'ta Fed faiz artırımına yaklaşık %86 ihtimal veriyor, güçlü dolar ve %5 civarı tahvil faizi altını baskılıyor. Tatil likiditesi ince; kısa vadede bant, orta vadede baskı bekliyorum.",
   "vadeler": {
     "kisa": {
       "yon": "yatay",
@@ -33,6 +33,13 @@
       "kaynak": "FXStreet",
       "url": "https://www.fxstreet.com/analysis/gold-holds-3-600-analyst-says-golds-upside-appears-limited-202612241129",
       "yorum": "Çekirdek PCE %3,4 ile üç yılın zirvesinde, 10 yıllık tahvil %5 üzerinde ve Ocak artış ihtimali yaklaşık %84; ons 3.600 dolar çevresinde destek arıyor, gram altına baskı."
+    },
+    {
+      "baslik": "Altın PCE'ye rağmen 3.600 doların üzerine döndü; Ocak artış ihtimali %86",
+      "etki": "notr",
+      "kaynak": "FXStreet",
+      "url": "https://www.fxstreet.com/news/gold-recovers-above-3-600-despite-soft-us-pce-inflation-data-202612232319",
+      "yorum": "Manşet PCE %3,8 ile beklentinin (%3,7) üzerinde ama çekirdek %3,4; Williams'ın sert tonu dolara destek. Aralık'ta ETF'lere yaklaşık 9 ton net giriş sınırlı denge sağlıyor."
     },
     {
       "baslik": "Altın Noel arifesinde 3.658 dolara toparlandı ama büyük resim değişmedi",
