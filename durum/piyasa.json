@@ -1,5 +1,5 @@
 {
-  "zaman": "2026-12-24T09:55:38+00:00",
+  "zaman": "2026-12-24T12:51:13+00:00",
   "gram": 6070.83,
   "ons": 3657.5,
   "kur": 51.6265,
@@ -8,7 +8,7 @@
   "degisim": {
     "3s": 0.58,
     "24s": 1.94,
-    "7g": -0.45,
+    "7g": -0.59,
     "30g": 4.77,
     "1y": -2.13
   },
@@ -16,9 +16,9 @@
   "yil_ici_dip": 5579.58,
   "baglam": {
     "dolar_endeksi": {
-      "son": 106.34,
-      "gunluk_degisim_yuzde": -0.03,
-      "aylik_degisim_yuzde": 2.44
+      "son": 106.208,
+      "gunluk_degisim_yuzde": -0.15,
+      "aylik_degisim_yuzde": 2.31
     },
     "abd_10y_faiz": {
       "son": 5.028,
@@ -26,14 +26,14 @@
       "aylik_degisim_yuzde": 2.24
     },
     "gumus_ons": {
-      "son": 42.735,
-      "gunluk_degisim_yuzde": 3.07,
-      "aylik_degisim_yuzde": 4.85
+      "son": 42.61,
+      "gunluk_degisim_yuzde": 2.77,
+      "aylik_degisim_yuzde": 4.54
     },
     "brent": {
-      "son": 87.94,
-      "gunluk_degisim_yuzde": -2.99,
-      "aylik_degisim_yuzde": -3.79
+      "son": 87.85,
+      "gunluk_degisim_yuzde": -3.09,
+      "aylik_degisim_yuzde": -3.88
     },
     "sp500": {
       "son": 7378.4399,
@@ -41,16 +41,12 @@
       "aylik_degisim_yuzde": 1.95
     },
     "vix": {
-      "son": 15.6,
-      "gunluk_degisim_yuzde": -0.51,
-      "aylik_degisim_yuzde": -44.86
+      "son": 15.58,
+      "gunluk_degisim_yuzde": -0.64,
+      "aylik_degisim_yuzde": -44.93
     }
   },
-  "kapalicarsi": {
-    "alis": 6063.14,
-    "satis": 6064.07,
-    "kaynak": "finans.truncgil.com"
-  },
+  "kapalicarsi": null,
   "teknik": {
     "kisa": {
       "yon": "yukari",
@@ -63,10 +59,10 @@
         "kısa ortalama yükseliyor",
         "MACD pozitif"
       ],
-      "rsi": 68.2,
-      "macd_hist": 8.962,
-      "ema20": 6013.94,
-      "ema50": 6005.87,
+      "rsi": 68.1,
+      "macd_hist": 8.966,
+      "ema20": 6013.9,
+      "ema50": 6005.84,
       "seviyeler": {
         "destek": [
           6048.36,
@@ -105,7 +101,7 @@
           6358.71
         ],
         "direnc_projeksiyon": false,
-        "atr": 159.57
+        "atr": 159.55
       }
     },
     "uzun": {
