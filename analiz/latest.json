@@ -1,111 +1,133 @@
 {
-  "olusturma": "2026-12-25T06:50:29+00:00",
-  "ozet": "Noel tatilinde ABD ve Avrupa kapalı; ons altın yaklaşık 3.645 dolar, gram altın yaklaşık 6.048 TL (USD/TRY 51,61). Çekirdek PCE enflasyonu yıllık %3,4 ile üç yılın zirvesinde ve piyasa Ocak'ta yeni bir Fed faiz artışına yaklaşık %83 ihtimal veriyor; bu, altını baskılayan ana etken. İnce likiditede bant bekliyorum, gerçek yön tam likidite dönünce netleşir.",
+  "olusturma": "2026-12-25T09:50:21+00:00",
+  "ozet": "Noel tatilinde ABD kapalı, işlem ince: ons altın yaklaşık 3.645 dolar, gram altın yaklaşık 6.048 TL (USD/TRY 51,61). Fed'in Ocak'ta yeni bir faiz artırımı yapma ihtimali yaklaşık %85 fiyatlanıyor ve 10 yıllık tahvil faizi %5 civarında; bu, altını baskılayan ana etken. Noel arifesindeki toparlanma tatil pozisyonlanması sayılıyor, gerçek yön 28 Aralık'ta tam likidite dönünce netleşir.",
   "vadeler": {
     "kisa": {
       "yon": "yatay",
       "guven": 45,
-      "yorum": "1-3 gün: Teknik tablo kısa vadede olumlu (fiyat EMA20/EMA50 üstünde, RSI yaklaşık 60) ama direnç yakın ve tatil likiditesi ince; kırılımlar güvenilir sayılmaz. Kısa vade karnesi yazı-tura düzeyinde (son 20'de 9 doğru), bu yüzden bant bekliyorum.",
+      "yorum": "1-3 gün: Teknik tablo kısa vadede olumlu (fiyat EMA20/EMA50 üstünde, RSI yaklaşık 60) ama direnç yakın ve tatil likiditesi ince; kırılımlar güvenilir değil. Kısa vade karnesi yazı-tura düzeyinde (son 20'de 9 doğru), bu yüzden bant bekliyorum.",
       "hedef": "6.025-6.100 TL bandı; destek 6.024 ve 6.004 TL, direnç 6.068 ve 6.084 TL",
       "iptal": "6.004 TL altında kalıcı kapanış (aşağı) veya 6.100 TL üzerinde kalıcı kapanış (yukarı)"
     },
     "orta": {
       "yon": "asagi",
       "guven": 50,
-      "yorum": "2-6 hafta: Fiyat EMA50 (yaklaşık 6.225) ve EMA200'ün (yaklaşık 6.337 TL) altında. Yüksek çekirdek enflasyon, Ocak artışı beklentisi, güçlü dolar (DXY 106 civarı) ve %5 üzerindeki 10 yıllık faiz baskıyı sürdürüyor. Orta vade karnesi zayıf (son 20'de 6 doğru) olduğundan güveni düşük tutuyorum.",
+      "yorum": "2-6 hafta: Fiyat EMA50 (yaklaşık 6.225) ve EMA200'ün (yaklaşık 6.337 TL) altında. Ocak artırım beklentisi, %5 civarı 10 yıllık faiz ve güçlü dolar (DXY 106 civarı) baskıyı sürdürüyor. Orta vade karnesi zayıf (son 20'de 6 doğru) olduğundan güveni düşük tutuyorum.",
       "hedef": "5.983 TL desteği, altında 5.839 TL; direnç 6.206 TL",
-      "iptal": "6.360 TL üzerinde kalıcı kapanış veya Fed artış beklentisinin belirgin çözülmesi"
+      "iptal": "6.360 TL üzerinde kalıcı kapanış veya Fed artırım beklentisinin belirgin çözülmesi"
     },
     "uzun": {
       "yon": "yatay",
       "guven": 40,
-      "yorum": "3-12 ay: Teknik zayıf (uzun ortalamaların altında, MACD negatif); öte yandan bazı analistler faiz zirvesinin yakın olduğunu söylüyor, bazıları 2027 ilk çeyrekte ons 3.200-3.300 dolara düşüş bekliyor. Görüşler çeliştiği için geniş bantta yatay.",
+      "yorum": "3-12 ay: Teknik zayıf (uzun ortalamaların altında, MACD negatif). Büyük bankalar 2027 sonu için 4.500-5.000 dolar gibi çok daha yüksek seviyeler öngörüyor, ancak Citi yakın vadede 3.700 dolar civarı görüyor; görüşler çeliştiği için geniş bantta yatay.",
       "hedef": "Geniş bant: yaklaşık 5.580-7.355 TL",
       "iptal": "5.580 TL altında kalıcı kırılım (aşağı) veya 7.355 TL üzeri (yukarı)"
     }
   },
-  "ana_senaryo": "Tatil nedeniyle ince işlemde gram altın 6.025-6.100 TL bandında kalır. Ons tarafında 3.600 dolar (yaklaşık 5.975 TL) destek, 3.700 dolar (yaklaşık 6.140 TL) direnç. 3.700 üzerinde kalıcı kapanış gelmedikçe yükselişler düşüş trendi içinde tepki sayılır.",
-  "alternatif_senaryo": "Dolar ve tahvil faizi gevşer, Fed artış beklentisi azalırsa ons 3.700 doları aşıp gram altın 6.100 TL üzerine ve 6.206 TL direncine gidebilir. Tersine ons 3.534 dolar altına inilirse satış hızlanıp gram altın 5.983 TL desteğini sınar.",
+  "ana_senaryo": "Tatil nedeniyle ince işlemde gram altın 6.025-6.100 TL bandında kalır. Ons tarafında 3.600 dolar (yaklaşık 5.975 TL) destek, 3.700 dolar (yaklaşık 6.140 TL) direnç. 3.700 üzerinde kalıcı kapanış gelmedikçe yükselişler düşüş trendi içinde tepki sayılır. 30 Aralık'taki Fed tutanakları sonraki tetikleyici.",
+  "alternatif_senaryo": "Dolar ve tahvil faizi gevşer, Ocak artırım beklentisi azalırsa ons 3.700 doları aşıp gram altın 6.100 TL üzerine ve 6.206 TL direncine gidebilir. Tersine tutanaklar şahin gelir ve ons 3.580 dolar civarındaki haftalık dibin altına inerse gram altın 5.983 TL desteğini sınar.",
   "haberler": [
     {
-      "baslik": "Çekirdek PCE yıllık %3,4 ile üç yılın zirvesinde; Ocak artışı ihtimali yaklaşık %83",
+      "baslik": "Altın Noel arifesinde yükseldi; Ocak'ta Fed artırımı ihtimali yaklaşık %85",
       "etki": "negatif",
-      "kaynak": "Kitco",
-      "url": "https://www.kitco.com/news/article/2026-12-23/precious-metals-recover-wall-street-rallies-investors-weigh-mixed-us",
-      "yorum": "Enflasyon verisi faiz artışı beklentisini destekliyor; ancak zayıf sipariş ve konut verileriyle ons gün içinde toparlandı. Faiz yüksek kaldıkça altın baskı altında."
+      "kaynak": "USAGOLD",
+      "url": "https://www.usagold.com/daily-precious-metals-market-report-december-24-2026/",
+      "yorum": "Ons 3.646 dolara toparlandı ama bunun tatil pozisyonlanması olduğu, trend değişimi sayılmadığı belirtiliyor. Yüksek faiz beklentisi altın için ana baskı."
     },
     {
-      "baslik": "Kasım çekirdek PCE aylık %0,2, yıllık %3,4; manşet PCE %3,8",
-      "etki": "negatif",
-      "kaynak": "FinanceFeeds",
-      "url": "https://financefeeds.com/gold-price-today-3599-wednesday-flat-after-core-pce-hits-3-4-percent-bull-3745-bear-3515/",
-      "yorum": "Çekirdek beklentiyle uyumlu ama yıllık oran Kasım 2023'ten beri en yüksek; veri büyük ölçüde fiyatlanmış, ons tepkisiz kaldı."
+      "baslik": "ABD-Çin ticaret ateşkesi 10 Temmuz 2027'ye uzatıldı; zayıf dolar altını destekledi",
+      "etki": "pozitif",
+      "kaynak": "The Company Chronicle",
+      "url": "https://thecompanychronicle.com/story/gold-silver-rise-christmas-eve-down-from-year-ago-december-24-2026",
+      "yorum": "Dolardaki gevşeme ve riskte azalma Noel arifesinde altını destekledi; altın yıllık bazda yaklaşık %19 düşük, üç haftadır haftalık düşüşte."
     },
     {
-      "baslik": "Altın Noel haftasına hawkish Fed görünümüyle zayıf başladı",
+      "baslik": "NY Fed Başkanı Williams: gelecek yıl daha fazla faiz artırımı gerekebilir; spot altın 3.621 dolara indi",
       "etki": "negatif",
-      "kaynak": "FXStreet",
-      "url": "https://fxstreet.com/news/gold-starts-christmas-week-on-the-back-foot-amid-hawkish-fed-outlook-202612211103",
-      "yorum": "Fed faizi %4,00-4,25'e çıkardı, 2027'de iki artış daha sinyalledi; DXY 21 ayın zirvesine (106,65) yaklaştı. Güçlü dolar altını baskılıyor."
+      "kaynak": "Kitco (Reuters)",
+      "url": "https://www.kitco.com/news/off-the-wire/2026-12-16/gold-dips-two-week-low-dollar-yields-rise-fed-hike-concerns-loom",
+      "yorum": "Fed yetkilisinin şahin tonu dolar ve tahvil faizini yukarı itti; 16 Aralık'taki düşüş Ocak artırım beklentisinin ana kaynağı."
     },
     {
-      "baslik": "Haftalık Kitco anketi: Wall Street'te düşüş bekleyenler (%31) yükseliş bekleyenleri (%23) geçti",
-      "etki": "negatif",
-      "kaynak": "Kitco",
-      "url": "https://www.kitco.com/news/article/2026-12-18/wall-street-stampedes-sidelines-ahead-holidays-main-street-perfectly",
-      "yorum": "Profesyonel duyarlılık temkinli, çoğunluk (%36) yatay görüyor; bu da tavan ve tabanı dar bir bant gibi gösteriyor."
-    },
-    {
-      "baslik": "TCMB Piyasa Katılımcıları Anketi: yıl sonu dolar/TL beklentisi 51,68, 2026 sonu enflasyon %29,93",
+      "baslik": "Büyük banka tahminleri: 2027 sonu için UBS 5.000, Goldman 4.650 dolar; JPMorgan ve Morgan Stanley tahminlerini düşürdü",
       "etki": "notr",
-      "kaynak": "Cumhuriyet",
-      "url": "https://www.cumhuriyet.com.tr/ekonomi/dolar-ve-enflasyon-beklentisi-yukseldi-tcmb-yilin-son-anketini-acikladi-2567377",
-      "yorum": "Kurun kontrollü gitmesi bekleniyor; TL tarafı gram altına ons düşüşünü kısmen dengeleyen yavaş bir destek sağlıyor."
+      "kaynak": "investingLive",
+      "url": "https://investinglive.com/commodities/gold-price-forecasts-for-2027-big-banks-see-4-500-to-5-000-by-the-end-of-the-year/",
+      "yorum": "Uzun vadede bankalar mevcut seviyenin üzerini görüyor, ama tahminler son aylarda aşağı çekildi; kısa vadede yön vermiyor."
+    },
+    {
+      "baslik": "TCMB rezervleri 11 Aralık haftasında 144,3 milyar dolara çıktı; altın rezervi 87,6 milyar dolar",
+      "etki": "notr",
+      "kaynak": "Sözcü",
+      "url": "https://www.sozcu.com.tr/merkez-bankasi-rezervleri-144-3-milyar-dolar-oldu-p390462",
+      "yorum": "Rezerv artışı TL tarafında kontrollü kur görünümünü destekliyor; gram altına doğrudan etkisi sınırlı."
+    },
+    {
+      "baslik": "WGC verisi: TCMB yıl başından bu yana 83 ton net altın satışıyla en çok altın satan merkez bankası",
+      "etki": "negatif",
+      "kaynak": "Gazete Oksijen",
+      "url": "https://gazeteoksijen.com/ekonomi/dunya-altin-konseyi-raporu-turkiye-2026da-en-fazla-altin-satan-ulke-oldu-298386",
+      "yorum": "Resmi sektör talebi zayıf; Polonya (140 ton) ve Çin (129 ton) alımları dengeleyici ama ons fiyatı üzerinde baskı sürüyor."
     }
   ],
   "trader_gorusleri": [
     {
-      "kim": "Adam Button (Kitco anketi)",
-      "gorus": "\"Fed şahinliğinin zirvesinde ve dolarda zirveye yakınız\" diyor.",
-      "kaynak": "https://www.kitco.com/news/article/2026-12-18/wall-street-stampedes-sidelines-ahead-holidays-main-street-perfectly"
+      "kim": "UBS",
+      "gorus": "2027 sonu için ons altın 5.000 dolar, 2027 ortalaması 4.600 dolar.",
+      "kaynak": "https://investinglive.com/commodities/gold-price-forecasts-for-2027-big-banks-see-4-500-to-5-000-by-the-end-of-the-year/"
     },
     {
-      "kim": "Alex Kuptsikevich (Kitco anketi)",
-      "gorus": "Düşüş trendinin sürmesini bekliyor; 2027 ilk çeyrek sonu için ons altın 3.200-3.300 dolar.",
-      "kaynak": "https://www.kitco.com/news/article/2026-12-18/wall-street-stampedes-sidelines-ahead-holidays-main-street-perfectly"
+      "kim": "Goldman Sachs",
+      "gorus": "2027 sonu için 4.650 dolar; önceki 5.400 dolarlık hedefi Kasım'da iki kez düşürdü.",
+      "kaynak": "https://investinglive.com/commodities/gold-price-forecasts-for-2027-big-banks-see-4-500-to-5-000-by-the-end-of-the-year/"
     },
     {
-      "kim": "Marc Chandler (Kitco anketi)",
-      "gorus": "İlk destek ons 3.570-3.600 dolar bölgesi.",
-      "kaynak": "https://www.kitco.com/news/article/2026-12-18/wall-street-stampedes-sidelines-ahead-holidays-main-street-perfectly"
+      "kim": "J.P. Morgan",
+      "gorus": "4. çeyrek ortalaması 4.500 dolar; 2027 ortalaması 4.100 dolar (önceki 4.775).",
+      "kaynak": "https://investinglive.com/commodities/gold-price-forecasts-for-2027-big-banks-see-4-500-to-5-000-by-the-end-of-the-year/"
     },
     {
-      "kim": "FXStreet teknik analizi",
-      "gorus": "Günlükte direnç 20 günlük ortalama (yaklaşık 3.679 dolar), destek alt Bollinger bandı (yaklaşık 3.526 dolar); kısa vadeli eğilim aşağı.",
-      "kaynak": "https://fxstreet.com/news/gold-starts-christmas-week-on-the-back-foot-amid-hawkish-fed-outlook-202612211103"
+      "kim": "Citi",
+      "gorus": "Önümüzdeki üç ay için yaklaşık 3.700 dolar, 2027 ortalaması 4.275 dolar.",
+      "kaynak": "https://investinglive.com/commodities/gold-price-forecasts-for-2027-big-banks-see-4-500-to-5-000-by-the-end-of-the-year/"
+    },
+    {
+      "kim": "Joseph Cavatoni (Dünya Altın Konseyi)",
+      "gorus": "2027 için üç senaryo: beklenen ekonomide altın Kasım sonu seviyesinin yaklaşık %5 çevresinde kalır; yavaşlamada %10-20 toparlanır; kalıcı enflasyon/yüksek faiz/güçlü dolarda %10 daha düşer (haberdeki aktarıma göre).",
+      "kaynak": "https://www.usagold.com/daily-precious-metals-market-report-december-24-2026/"
+    },
+    {
+      "kim": "Bob Haberkorn (StoneX)",
+      "gorus": "Fed'in hâlâ iki faiz artırımı daha düşündüğünü söylüyor.",
+      "kaynak": "https://www.kitco.com/news/off-the-wire/2026-12-16/gold-dips-two-week-low-dollar-yields-rise-fed-hike-concerns-loom"
     }
   ],
   "takvim": [
     {
       "zaman": "Cum 25 Ara",
-      "olay": "Noel: ABD, İngiltere ve Avrupa piyasaları kapalı",
+      "olay": "Noel: ABD ve Avrupa piyasaları kapalı, ince likidite",
       "onem": "orta"
     },
     {
       "zaman": "Pzt 28 Ara",
-      "olay": "Piyasalar tam likiditeyle yeniden açılır; yön arayışı başlar",
+      "olay": "Piyasalar tam likiditeyle yeniden açılır",
       "onem": "orta"
     },
     {
-      "zaman": "Ocak 2027 sonu",
-      "olay": "Fed faiz toplantısı (artış ihtimali yaklaşık %83 fiyatlanıyor)",
+      "zaman": "Çar 30 Ara",
+      "olay": "Fed toplantı tutanaklarının yayımı",
+      "onem": "yuksek"
+    },
+    {
+      "zaman": "Ocak 2027",
+      "olay": "Fed faiz kararı (artırım ihtimali yaklaşık %85 fiyatlanıyor)",
       "onem": "yuksek"
     }
   ],
   "riskler": [
-    "Ocak faiz artışı beklentisi güçlenirse dolar ve tahvil faizi altını daha da baskılayabilir.",
+    "Ocak artırım beklentisi veya Fed tutanaklarındaki şahin ton dolar ve tahvil faizini yükseltip altını daha da baskılayabilir.",
     "Noel haftasında düşük likidite ani ve yönsüz hareketlere yol açabilir.",
-    "Ons 3.534 dolar altı kırılırsa satış hızlanabilir.",
-    "USD/TRY'deki kontrollü yükseliş ons düşüşünü TL bazında kısmen dengeleyebilir."
+    "Ons 3.580 dolar civarındaki haftalık dip kırılırsa satış hızlanabilir.",
+    "USD/TRY'deki kontrollü yükseliş ons düşüşünü TL bazında kısmen dengeleyebilir; kurda sürpriz hareket gram altını ons'tan bağımsız oynatır."
   ]
 }
