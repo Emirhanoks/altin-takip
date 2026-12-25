@@ -1,6 +1,6 @@
 {
-  "olusturma": "2026-12-24T21:55:05+00:00",
-  "ozet": "Ons altın Noel arifesinde yaklaşık 3.645 dolar, gram altın yaklaşık 6.048 TL (USD/TRY 51,61); ABD piyasaları erken kapandı, yarın kapalı. Fed'in Ocak'ta faiz artırabileceği beklentisi, güçlü dolar ve %5 civarı 10 yıllık tahvil faizi altını tavanlıyor; ince tatil likiditesi yön yerine bant getiriyor. Piyasalar 27-28 Aralık'ta tam likiditeyle açılana kadar belirgin bir görüş değişikliği için erken.",
+  "olusturma": "2026-12-25T00:54:46+00:00",
+  "ozet": "Noel tatilinde ABD ve Avrupa piyasaları kapalı; ons altın yaklaşık 3.645 dolar, gram altın yaklaşık 6.048 TL (USD/TRY 51,61) ve son 3 saatte yeni bir veri akışı yok. Güçlü dolar (DXY ~106), %5 civarı 10 yıllık ABD faizi ve Ocak'ta faiz artışı beklentisi altını tavanlıyor; likidite ince olduğu için net yön yerine bant bekliyorum. Gerçek görüş değişikliği için 28 Aralık'ta piyasaların tam likiditeyle açılışı beklenmeli.",
   "vadeler": {
     "kisa": {
       "yon": "yatay",
@@ -28,20 +28,6 @@
   "alternatif_senaryo": "Dolar ve tahvil faizi gevşer, Fed artış beklentisi azalırsa ons 3.700 doları aşıp gram altın 6.100 TL üzerine ve 6.206 TL direncine gidebilir. Tersine ons 3.600 dolar altında kapanırsa gram altın 5.983 TL desteğini sınar.",
   "haberler": [
     {
-      "baslik": "Altın Noel haftasına şahin Fed görünümü altında zayıf başladı",
-      "etki": "negatif",
-      "kaynak": "FXStreet",
-      "url": "https://fxstreet.com/news/gold-starts-christmas-week-on-the-back-foot-amid-hawkish-fed-outlook-202612211103",
-      "yorum": "Şahin Fed beklentisi dolara ve tahvil faizine destek olup gram altın üzerinde baskı yaratıyor."
-    },
-    {
-      "baslik": "Altın: Noel'de az sevinç (Bullion By Post, 22 Aralık)",
-      "etki": "negatif",
-      "kaynak": "Bullion By Post",
-      "url": "https://www.bullionbypost.co.uk/gold-news/2026/december/22/gold-precious-little-christmas-cheer/",
-      "yorum": "Tatil haftasında alıcı iştahı zayıf; yükselişler sınırlı kalabilir."
-    },
-    {
       "baslik": "Büyük bankaların 2027 altın tahminleri: yıl sonu için 4.500-5.000 dolar",
       "etki": "pozitif",
       "kaynak": "InvestingLive",
@@ -54,13 +40,6 @@
       "kaynak": "InvestingLive",
       "url": "https://investinglive.com/commodities/ubs-sees-gold-at-5-000-by-end-2027-well-above-goldman-s-4-650-call/",
       "yorum": "Kurumsal hedefler uzun vadeli yukarı potansiyele işaret ediyor, kısa vadeyi değiştirmiyor."
-    },
-    {
-      "baslik": "TCMB politika faizini yüzde 36'da sabit tuttu",
-      "etki": "notr",
-      "kaynak": "Halkarz",
-      "url": "https://halkarz.com/haberler/tcmb-faiz-kararini-acikladi-politika-faizi-yuzde-36da-sabit-kaldi/",
-      "yorum": "Sıkı duruş USD/TRY artışını yavaşlatarak ons değişiminin TL'ye yansımasını sınırlayabilir."
     }
   ],
   "trader_gorusleri": [
@@ -73,11 +52,6 @@
       "kim": "Goldman Sachs",
       "gorus": "2027 sonu için ons altın 4.650 dolar.",
       "kaynak": "https://investinglive.com/commodities/ubs-sees-gold-at-5-000-by-end-2027-well-above-goldman-s-4-650-call/"
-    },
-    {
-      "kim": "Dhwani Mehta (FXStreet)",
-      "gorus": "Yükseliş sınırlı; direnç 3.680-3.700 dolar, destek 3.600 ve 3.568 dolar (önceki çalışmada doğrulanan yorum).",
-      "kaynak": "https://www.fxstreet.com/analysis/gold-holds-3-600-analyst-says-golds-upside-appears-limited-202612241129"
     }
   ],
   "takvim": [
@@ -87,12 +61,12 @@
       "onem": "orta"
     },
     {
-      "zaman": "Paz 28 Ara 02:00 (İstanbul)",
+      "zaman": "Pzt 28 Ara 02:00 (İstanbul)",
       "olay": "CME altın vadelileri yeniden açılır",
       "onem": "orta"
     },
     {
-      "zaman": "26-27 Ocak 2027",
+      "zaman": "Ocak 2027 sonu",
       "olay": "Fed faiz toplantısı (artış ihtimali piyasada yüksek fiyatlanıyor)",
       "onem": "yuksek"
     }
