@@ -1,6 +1,6 @@
 {
-  "olusturma": "2026-12-25T09:50:21+00:00",
-  "ozet": "Noel tatilinde ABD kapalı, işlem ince: ons altın yaklaşık 3.645 dolar, gram altın yaklaşık 6.048 TL (USD/TRY 51,61). Fed'in Ocak'ta yeni bir faiz artırımı yapma ihtimali yaklaşık %85 fiyatlanıyor ve 10 yıllık tahvil faizi %5 civarında; bu, altını baskılayan ana etken. Noel arifesindeki toparlanma tatil pozisyonlanması sayılıyor, gerçek yön 28 Aralık'ta tam likidite dönünce netleşir.",
+  "olusturma": "2026-12-25T12:54:46+00:00",
+  "ozet": "Noel günü ABD ve Avrupa kapalı; son 3 saatte yeni veri veya haber gelmedi, ons altın yaklaşık 3.645 dolar, gram altın yaklaşık 6.048 TL (USD/TRY 51,61). Fed'in Ocak'ta faiz artırma ihtimali yaklaşık %85 fiyatlanıyor ve 10 yıllık tahvil faizi %5 civarında; bu altın üzerindeki ana baskı. Gerçek yön 28 Aralık'ta tam likidite dönünce ve 30 Aralık'taki Fed tutanaklarıyla netleşir.",
   "vadeler": {
     "kisa": {
       "yon": "yatay",
@@ -126,7 +126,7 @@
   ],
   "riskler": [
     "Ocak artırım beklentisi veya Fed tutanaklarındaki şahin ton dolar ve tahvil faizini yükseltip altını daha da baskılayabilir.",
-    "Noel haftasında düşük likidite ani ve yönsüz hareketlere yol açabilir.",
+    "Noel haftasında düşük likidite ani ve yönsüz hareketlere yol açabilir; bu analizde son çalışmadan beri yeni veri yoktur.",
     "Ons 3.580 dolar civarındaki haftalık dip kırılırsa satış hızlanabilir.",
     "USD/TRY'deki kontrollü yükseliş ons düşüşünü TL bazında kısmen dengeleyebilir; kurda sürpriz hareket gram altını ons'tan bağımsız oynatır."
   ]
