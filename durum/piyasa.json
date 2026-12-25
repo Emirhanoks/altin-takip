@@ -1,5 +1,5 @@
 {
-  "zaman": "2026-12-25T03:50:23+00:00",
+  "zaman": "2026-12-25T06:50:59+00:00",
   "gram": 6048.31,
   "ons": 3644.8,
   "kur": 51.6142,
@@ -8,7 +8,7 @@
   "degisim": {
     "3s": -0.29,
     "24s": 0.8,
-    "7g": -0.88,
+    "7g": -0.73,
     "30g": 5.01,
     "1y": -2.49
   },
@@ -16,7 +16,7 @@
   "yil_ici_dip": 5579.58,
   "baglam": {
     "dolar_endeksi": {
-      "son": 106.064,
+      "son": 106.06,
       "gunluk_degisim_yuzde": -0.29,
       "aylik_degisim_yuzde": 2.17
     },
@@ -26,14 +26,14 @@
       "aylik_degisim_yuzde": 2.53
     },
     "gumus_ons": {
-      "son": 42.753,
-      "gunluk_degisim_yuzde": 3.12,
-      "aylik_degisim_yuzde": 4.89
+      "son": 42.424,
+      "gunluk_degisim_yuzde": 2.32,
+      "aylik_degisim_yuzde": 4.08
     },
     "brent": {
-      "son": 88.22,
-      "gunluk_degisim_yuzde": -2.68,
-      "aylik_degisim_yuzde": -3.48
+      "son": 90.8,
+      "gunluk_degisim_yuzde": 0.17,
+      "aylik_degisim_yuzde": -0.66
     },
     "sp500": {
       "son": 7430.9302,
@@ -46,11 +46,7 @@
       "aylik_degisim_yuzde": -47.61
     }
   },
-  "kapalicarsi": {
-    "alis": 6031.12,
-    "satis": 6032.22,
-    "kaynak": "finans.truncgil.com"
-  },
+  "kapalicarsi": null,
   "teknik": {
     "kisa": {
       "yon": "yukari",
@@ -64,9 +60,9 @@
         "MACD pozitif"
       ],
       "rsi": 59.6,
-      "macd_hist": 3.681,
-      "ema20": 6027.6,
-      "ema50": 6013.25,
+      "macd_hist": 3.685,
+      "ema20": 6027.55,
+      "ema50": 6013.21,
       "seviyeler": {
         "destek": [
           6024.37,
@@ -138,13 +134,13 @@
   },
   "karne": {
     "kisa": {
-      "toplam": 273,
-      "dogru": 132,
+      "toplam": 274,
+      "dogru": 133,
       "son_20_dogru": 9,
       "son_20_toplam": 20
     },
     "orta": {
-      "toplam": 24,
+      "toplam": 25,
       "dogru": 8,
       "son_20_dogru": 6,
       "son_20_toplam": 20
