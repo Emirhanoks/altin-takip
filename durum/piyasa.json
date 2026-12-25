@@ -1,5 +1,5 @@
 {
-  "zaman": "2026-12-25T12:55:13+00:00",
+  "zaman": "2026-12-25T15:50:18+00:00",
   "gram": 6048.31,
   "ons": 3644.8,
   "kur": 51.6142,
@@ -8,7 +8,7 @@
   "degisim": {
     "3s": -0.29,
     "24s": 0.8,
-    "7g": -0.4,
+    "7g": 0.09,
     "30g": 5.01,
     "1y": -2.49
   },
@@ -46,11 +46,7 @@
       "aylik_degisim_yuzde": -47.61
     }
   },
-  "kapalicarsi": {
-    "alis": 6028.73,
-    "satis": 6029.83,
-    "kaynak": "finans.truncgil.com"
-  },
+  "kapalicarsi": null,
   "teknik": {
     "kisa": {
       "yon": "yukari",
