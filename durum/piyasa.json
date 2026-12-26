@@ -1,5 +1,5 @@
 {
-  "zaman": "2026-12-26T00:55:12+00:00",
+  "zaman": "2026-12-26T03:55:16+00:00",
   "gram": 6048.31,
   "ons": 3644.8,
   "kur": 51.6142,
@@ -138,15 +138,15 @@
   },
   "karne": {
     "kisa": {
-      "toplam": 280,
-      "dogru": 139,
-      "son_20_dogru": 11,
+      "toplam": 282,
+      "dogru": 141,
+      "son_20_dogru": 12,
       "son_20_toplam": 20
     },
     "orta": {
-      "toplam": 25,
-      "dogru": 8,
-      "son_20_dogru": 6,
+      "toplam": 26,
+      "dogru": 9,
+      "son_20_dogru": 7,
       "son_20_toplam": 20
     },
     "uzun": {
