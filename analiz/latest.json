@@ -1,6 +1,6 @@
 {
-  "olusturma": "2026-12-26T03:54:45+00:00",
-  "ozet": "Piyasalar hafta sonu kapalı; son analizden bu yana aramalarda doğrulanabilir yeni veri çıkmadı. Ons altın yaklaşık 3.645 dolar, gram altın yaklaşık 6.048 TL (USD/TRY 51,61). Ocak'ta Fed artırım beklentisi ve %5 civarı 10 yıllık faiz ana baskı; yön 28 Aralık'ta tam likidite ve 30 Aralık'taki Fed tutanaklarıyla netleşir.",
+  "olusturma": "2026-12-26T06:49:58+00:00",
+  "ozet": "Piyasalar hafta sonu kapalı; Noel arifesinden bu yana doğrulanabilir yeni gelişme yok. Ons altın yaklaşık 3.645 dolar, gram altın yaklaşık 6.048 TL (USD/TRY 51,61). Kasım PCE enflasyonu yıllık %3,8, 10 yıllık faiz %5 üstünde ve Ocak'ta Fed artırımı ihtimali yaklaşık %85 fiyatlanıyor; yön 28 Aralık'ta tam likidite ve 30 Aralık'taki Fed tutanaklarıyla netleşir.",
   "vadeler": {
     "kisa": {
       "yon": "yatay",
@@ -33,6 +33,13 @@
       "kaynak": "NTV",
       "url": "https://www.ntv.com.tr/ntvpara/altin/galeri-altin-fiyatlari-2013ten-bu-yana-en-kotu-yilina-gidiyor-1756488",
       "yorum": "Başlığa göre altın 2013'ten bu yana en kötü yılını yaşıyor; yıl sonu satış baskısı ve zayıf sezon algısı kısa vadede yükselişleri sınırlayabilir."
+    },
+    {
+      "baslik": "Altın ve gümüş yükseldi; dolar geriledi, ABD-Çin ticaret ateşkesi uzatıldı",
+      "etki": "pozitif",
+      "kaynak": "Kitco",
+      "url": "https://www.kitco.com/news/article/2026-12-24/gold-and-silver-extend-gains-dollar-eases-us-china-trade-truce-lifts",
+      "yorum": "Spot altın 24 Aralık sabahı yaklaşık 3.643 dolardı. Kasım PCE yıllık %3,8 (çekirdek %3,4) ve 10 yıllık faiz %5,04 ile baskı sürüyor; ons için direnç 3.663/3.688, destek 3.626/3.606 dolar."
     },
     {
       "baslik": "Altın Noel arifesinde yükseldi; Ocak'ta Fed artırımı ihtimali yaklaşık %85",
@@ -68,13 +75,6 @@
       "kaynak": "Sözcü",
       "url": "https://www.sozcu.com.tr/merkez-bankasi-rezervleri-144-3-milyar-dolar-oldu-p390462",
       "yorum": "Rezerv artışı TL tarafında kontrollü kur görünümünü destekliyor; gram altına doğrudan etkisi sınırlı."
-    },
-    {
-      "baslik": "WGC verisi: TCMB yıl başından bu yana 83 ton net altın satışıyla en çok altın satan merkez bankası",
-      "etki": "negatif",
-      "kaynak": "Gazete Oksijen",
-      "url": "https://gazeteoksijen.com/ekonomi/dunya-altin-konseyi-raporu-turkiye-2026da-en-fazla-altin-satan-ulke-oldu-298386",
-      "yorum": "Resmi sektör talebi zayıf; Polonya (140 ton) ve Çin (129 ton) alımları dengeleyici ama ons fiyatı üzerinde baskı sürüyor."
     }
   ],
   "trader_gorusleri": [
@@ -133,7 +133,7 @@
   ],
   "riskler": [
     "Ocak artırım beklentisi veya Fed tutanaklarındaki şahin ton dolar ve tahvil faizini yükseltip altını daha da baskılayabilir.",
-    "Hafta sonu kapanışı ve Noel sonrası düşük likidite, açılışta ani ve yönsüz hareketlere yol açabilir; bu analizde son çalışmadan beri yeni veri yoktur, haber ve görüşler önceki doğrulanmış kaynaklardan taşınmıştır.",
+    "Hafta sonu kapanışı ve Noel sonrası düşük likidite, açılışta ani ve yönsüz hareketlere yol açabilir; son çalışmadan beri yeni veri yoktur, görüşler önceki doğrulanmış kaynaklardan taşınmıştır.",
     "Ons 3.580 dolar civarındaki haftalık dip kırılırsa satış hızlanabilir.",
     "USD/TRY'deki kontrollü yükseliş ons düşüşünü TL bazında kısmen dengeleyebilir; kurda sürpriz hareket gram altını ons'tan bağımsız oynatır."
   ]
