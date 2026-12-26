@@ -1,11 +1,11 @@
 {
-  "olusturma": "2026-12-25T21:49:35+00:00",
-  "ozet": "Noel günü ABD ve Avrupa piyasaları kapalı; son analizden bu yana aramalarda doğrulanabilir yeni veri veya haber çıkmadı. Ons altın yaklaşık 3.645 dolar, gram altın yaklaşık 6.048 TL (USD/TRY 51,61). Ocak'ta Fed artırım ihtimali (yaklaşık %85 fiyatlanıyor) ve %5 civarı 10 yıllık faiz ana baskı; yön 28 Aralık'ta tam likidite ve 30 Aralık'taki Fed tutanaklarıyla netleşir.",
+  "olusturma": "2026-12-26T00:54:42+00:00",
+  "ozet": "Noel sonrası ABD ve Avrupa piyasaları hâlâ ince işlemde; son analizden bu yana aramalarda doğrulanabilir yeni veri çıkmadı. Ons altın yaklaşık 3.645 dolar, gram altın yaklaşık 6.048 TL (USD/TRY 51,61). Ocak'ta Fed artırım beklentisi ve %5 civarı 10 yıllık faiz ana baskı; yön 28 Aralık'ta tam likidite ve 30 Aralık'taki Fed tutanaklarıyla netleşir.",
   "vadeler": {
     "kisa": {
       "yon": "yatay",
       "guven": 45,
-      "yorum": "1-3 gün: Teknik tablo kısa vadede olumlu (fiyat EMA20/EMA50 üstünde, RSI yaklaşık 60) ama direnç yakın ve tatil likiditesi ince; kırılımlar güvenilir değil. Kısa vade karnesi yazı-tura düzeyinde (son 20'de 9 doğru), bu yüzden bant bekliyorum.",
+      "yorum": "1-3 gün: Teknik tablo kısa vadede olumlu (fiyat EMA20/EMA50 üstünde, RSI yaklaşık 60) ama direnç yakın ve tatil likiditesi ince; kırılımlar güvenilir değil. Kısa vade karnesi yazı-tura düzeyinde (son 20'de 10 doğru), bu yüzden bant bekliyorum.",
       "hedef": "6.025-6.100 TL bandı; destek 6.024 ve 6.004 TL, direnç 6.068 ve 6.084 TL",
       "iptal": "6.004 TL altında kalıcı kapanış (aşağı) veya 6.100 TL üzerinde kalıcı kapanış (yukarı)"
     },
@@ -27,6 +27,13 @@
   "ana_senaryo": "Tatil nedeniyle ince işlemde gram altın 6.025-6.100 TL bandında kalır. Ons tarafında 3.600 dolar (yaklaşık 5.975 TL) destek, 3.700 dolar (yaklaşık 6.140 TL) direnç. 3.700 üzerinde kalıcı kapanış gelmedikçe yükselişler düşüş trendi içinde tepki sayılır. 30 Aralık'taki Fed tutanakları sonraki tetikleyici.",
   "alternatif_senaryo": "Dolar ve tahvil faizi gevşer, Ocak artırım beklentisi azalırsa ons 3.700 doları aşıp gram altın 6.100 TL üzerine ve 6.206 TL direncine gidebilir. Tersine tutanaklar şahin gelir ve ons 3.580 dolar civarındaki haftalık dibin altına inerse gram altın 5.983 TL desteğini sınar.",
   "haberler": [
+    {
+      "baslik": "Altın fiyatları 2013'ten bu yana en kötü yılına gidiyor",
+      "etki": "negatif",
+      "kaynak": "NTV",
+      "url": "https://www.ntv.com.tr/ntvpara/altin/galeri-altin-fiyatlari-2013ten-bu-yana-en-kotu-yilina-gidiyor-1756488",
+      "yorum": "Başlığa göre altın 2013'ten bu yana en kötü yılını yaşıyor; yıl sonu satış baskısı ve zayıf sezon algısı kısa vadede yükselişleri sınırlayabilir."
+    },
     {
       "baslik": "Altın Noel arifesinde yükseldi; Ocak'ta Fed artırımı ihtimali yaklaşık %85",
       "etki": "negatif",
@@ -104,8 +111,8 @@
   ],
   "takvim": [
     {
-      "zaman": "Cum 25 Ara",
-      "olay": "Noel: ABD ve Avrupa piyasaları kapalı, ince likidite",
+      "zaman": "Cmt 26 Ara",
+      "olay": "Hafta sonu: piyasalar kapalı, tatil sonrası ince likidite",
       "onem": "orta"
     },
     {
@@ -126,7 +133,7 @@
   ],
   "riskler": [
     "Ocak artırım beklentisi veya Fed tutanaklarındaki şahin ton dolar ve tahvil faizini yükseltip altını daha da baskılayabilir.",
-    "Noel haftasında düşük likidite ani ve yönsüz hareketlere yol açabilir; bu analizde son çalışmadan beri yeni veri yoktur, haber ve görüşler önceki doğrulanmış kaynaklardan taşınmıştır.",
+    "Noel sonrası düşük likidite ani ve yönsüz hareketlere yol açabilir; bu analizde son çalışmadan beri yeni veri yoktur, haber ve görüşler önceki doğrulanmış kaynaklardan taşınmıştır.",
     "Ons 3.580 dolar civarındaki haftalık dip kırılırsa satış hızlanabilir.",
     "USD/TRY'deki kontrollü yükseliş ons düşüşünü TL bazında kısmen dengeleyebilir; kurda sürpriz hareket gram altını ons'tan bağımsız oynatır."
   ]
