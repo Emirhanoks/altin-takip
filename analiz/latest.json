@@ -1,6 +1,6 @@
 {
-  "olusturma": "2026-12-26T00:54:42+00:00",
-  "ozet": "Noel sonrası ABD ve Avrupa piyasaları hâlâ ince işlemde; son analizden bu yana aramalarda doğrulanabilir yeni veri çıkmadı. Ons altın yaklaşık 3.645 dolar, gram altın yaklaşık 6.048 TL (USD/TRY 51,61). Ocak'ta Fed artırım beklentisi ve %5 civarı 10 yıllık faiz ana baskı; yön 28 Aralık'ta tam likidite ve 30 Aralık'taki Fed tutanaklarıyla netleşir.",
+  "olusturma": "2026-12-26T03:54:45+00:00",
+  "ozet": "Piyasalar hafta sonu kapalı; son analizden bu yana aramalarda doğrulanabilir yeni veri çıkmadı. Ons altın yaklaşık 3.645 dolar, gram altın yaklaşık 6.048 TL (USD/TRY 51,61). Ocak'ta Fed artırım beklentisi ve %5 civarı 10 yıllık faiz ana baskı; yön 28 Aralık'ta tam likidite ve 30 Aralık'taki Fed tutanaklarıyla netleşir.",
   "vadeler": {
     "kisa": {
       "yon": "yatay",
@@ -133,7 +133,7 @@
   ],
   "riskler": [
     "Ocak artırım beklentisi veya Fed tutanaklarındaki şahin ton dolar ve tahvil faizini yükseltip altını daha da baskılayabilir.",
-    "Noel sonrası düşük likidite ani ve yönsüz hareketlere yol açabilir; bu analizde son çalışmadan beri yeni veri yoktur, haber ve görüşler önceki doğrulanmış kaynaklardan taşınmıştır.",
+    "Hafta sonu kapanışı ve Noel sonrası düşük likidite, açılışta ani ve yönsüz hareketlere yol açabilir; bu analizde son çalışmadan beri yeni veri yoktur, haber ve görüşler önceki doğrulanmış kaynaklardan taşınmıştır.",
     "Ons 3.580 dolar civarındaki haftalık dip kırılırsa satış hızlanabilir.",
     "USD/TRY'deki kontrollü yükseliş ons düşüşünü TL bazında kısmen dengeleyebilir; kurda sürpriz hareket gram altını ons'tan bağımsız oynatır."
   ]
