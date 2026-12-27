@@ -1,5 +1,5 @@
 {
-  "zaman": "2026-12-27T05:31:35+00:00",
+  "zaman": "2026-12-27T09:50:34+00:00",
   "gram": 6048.31,
   "ons": 3644.8,
   "kur": 51.6142,
@@ -26,9 +26,9 @@
       "aylik_degisim_yuzde": 2.53
     },
     "gumus_ons": {
-      "son": 42.753,
-      "gunluk_degisim_yuzde": 3.12,
-      "aylik_degisim_yuzde": 4.89
+      "son": 42.81,
+      "gunluk_degisim_yuzde": 3.25,
+      "aylik_degisim_yuzde": 5.03
     },
     "brent": {
       "son": 87.94,
@@ -138,9 +138,9 @@
   },
   "karne": {
     "kisa": {
-      "toplam": 290,
-      "dogru": 149,
-      "son_20_dogru": 19,
+      "toplam": 292,
+      "dogru": 151,
+      "son_20_dogru": 20,
       "son_20_toplam": 20
     },
     "orta": {
