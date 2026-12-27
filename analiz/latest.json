@@ -1,6 +1,6 @@
 {
-  "olusturma": "2026-12-26T15:49:38+00:00",
-  "ozet": "Piyasalar hafta sonu kapalı; son kapanışa göre ons altın yaklaşık 3.645 dolar, gram altın yaklaşık 6.048 TL (USD/TRY 51,61). Altın rekordan yaklaşık %35 aşağıda ve üç haftadır haftalık düşüşte; Ocak'ta Fed artırımı ihtimali yüksek (haberlere göre yaklaşık %85). Son analizden bu yana yeni bir gelişme bulunmuyor, görüş korunuyor; yön 28 Aralık'taki tam likidite ve 30 Aralık'taki Fed tutanaklarıyla netleşir.",
+  "olusturma": "2026-12-27T09:49:49+00:00",
+  "ozet": "Piyasalar hafta sonu kapalı; son kapanışa göre ons altın yaklaşık 3.645 dolar, gram altın yaklaşık 6.048 TL (USD/TRY 51,61). Altın rekordan yaklaşık %35 aşağıda ve üç haftadır haftalık düşüşte; piyasa Ocak'ta Fed faiz artırımını yaklaşık %85 ihtimalle fiyatlıyor. Hafta sonunda yeni bir gelişme yok, görüş korunuyor; yön 28 Aralık'taki tam likidite ve 30 Aralık'taki Fed tutanaklarıyla netleşir.",
   "vadeler": {
     "kisa": {
       "yon": "yatay",
@@ -63,18 +63,18 @@
       "yorum": "Dolardaki gevşeme ve riskte azalma Noel arifesinde altını destekledi; altın yıllık bazda yaklaşık %19 düşük."
     },
     {
-      "baslik": "NY Fed Başkanı Williams: gelecek yıl daha fazla faiz artırımı gerekebilir; spot altın 3.621 dolara indi",
-      "etki": "negatif",
-      "kaynak": "Kitco (Reuters)",
-      "url": "https://www.kitco.com/news/off-the-wire/2026-12-16/gold-dips-two-week-low-dollar-yields-rise-fed-hike-concerns-loom",
-      "yorum": "Fed yetkilisinin şahin tonu dolar ve tahvil faizini yukarı itti; Ocak artırım beklentisinin ana kaynağı."
+      "baslik": "TCMB toplam rezervi 18 Aralık haftasında 143,3 milyar dolara geriledi; altın rezervi 86,2 milyar dolar",
+      "etki": "notr",
+      "kaynak": "Cumhuriyet",
+      "url": "https://www.cumhuriyet.com.tr/ekonomi/merkez-bankasi-haftalik-verileri-acikladi-altin-ve-doviz-rezervleri-ne-kadar-oldu-2567781",
+      "yorum": "Rezervdeki düşüşün büyük kısmı altın rezervinden geldi (11 Aralık'ta 87,6 milyar dolardı); gram altına doğrudan etkisi sınırlı."
     },
     {
-      "baslik": "TCMB rezervleri 11 Aralık haftasında 144,3 milyar dolara çıktı; altın rezervi 87,6 milyar dolar",
-      "etki": "notr",
-      "kaynak": "Sözcü",
-      "url": "https://www.sozcu.com.tr/merkez-bankasi-rezervleri-144-3-milyar-dolar-oldu-p390462",
-      "yorum": "Rezerv artışı kontrollü kur görünümünü destekliyor; gram altına doğrudan etkisi sınırlı."
+      "baslik": "Hanehalkının 12 ay sonrası dolar beklentisi 61,67 TL'ye çıktı; altını tercih edenlerin oranı %39,8'e düştü",
+      "etki": "negatif",
+      "kaynak": "Foreks",
+      "url": "https://www.foreks.com/haber/detay/6b2b720ec1f3ff49b7ff5ee8/PICNEWS/tr/hanehalkinin-dolar-beklentisi-yukseldi-altina-ilgi-azaldi-23-12-26/",
+      "yorum": "Yastık altı talebinde altına ilgi yıl başındaki %52,8'den %39,8'e geriledi; yurt içi talep desteği zayıflıyor, kur beklentisi ise gramı TL tarafında destekleyen unsur."
     }
   ],
   "trader_gorusleri": [
@@ -111,9 +111,9 @@
   ],
   "takvim": [
     {
-      "zaman": "Cmt 26 - Paz 27 Ara",
+      "zaman": "Paz 27 Ara",
       "onem": "orta",
-      "olay": "Piyasalar kapalı; açılışta ince likidite"
+      "olay": "Piyasalar kapalı; pazartesi açılışta ince likidite"
     },
     {
       "zaman": "Pzt 28 Ara",
