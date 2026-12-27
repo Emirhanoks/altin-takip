@@ -1,5 +1,5 @@
 {
-  "zaman": "2026-12-27T18:50:48+00:00",
+  "zaman": "2026-12-27T21:50:30+00:00",
   "gram": 6048.31,
   "ons": 3644.8,
   "kur": 51.6142,
@@ -47,8 +47,8 @@
     }
   },
   "kapalicarsi": {
-    "alis": 6034.77,
-    "satis": 6035.87,
+    "alis": 6034.85,
+    "satis": 6035.93,
     "kaynak": "finans.truncgil.com"
   },
   "teknik": {
@@ -64,9 +64,9 @@
         "MACD pozitif"
       ],
       "rsi": 59.6,
-      "macd_hist": 3.685,
-      "ema20": 6027.55,
-      "ema50": 6013.21,
+      "macd_hist": 3.681,
+      "ema20": 6027.6,
+      "ema50": 6013.25,
       "seviyeler": {
         "destek": [
           6024.37,
@@ -138,9 +138,9 @@
   },
   "karne": {
     "kisa": {
-      "toplam": 294,
+      "toplam": 295,
       "dogru": 153,
-      "son_20_dogru": 20,
+      "son_20_dogru": 19,
       "son_20_toplam": 20
     },
     "orta": {
