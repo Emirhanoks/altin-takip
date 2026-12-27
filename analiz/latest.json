@@ -1,6 +1,6 @@
 {
-  "olusturma": "2026-12-27T18:49:52+00:00",
-  "ozet": "Piyasalar hafta sonu kapalı; son kapanışa göre ons altın yaklaşık 3.645 dolar, gram altın yaklaşık 6.048 TL (USD/TRY 51,61). Altın üç haftadır haftalık düşüşte; piyasa 27 Ocak Fed toplantısında 25 baz puan artırımı yaklaşık %85 ihtimalle fiyatlıyor. Yeni doğrulanmış gelişme yok, görüş korunuyor; yön 28 Aralık'taki tam likidite ve 30 Aralık'taki Fed tutanaklarıyla netleşir.",
+  "olusturma": "2026-12-27T21:49:41+00:00",
+  "ozet": "Piyasalar hafta sonu kapalı; son kapanışa göre ons altın yaklaşık 3.645 dolar, gram altın yaklaşık 6.048 TL (USD/TRY 51,61). Altın üç haftadır haftalık düşüşte; piyasa 27 Ocak Fed toplantısında artırımı yaklaşık %85 ihtimalle fiyatlıyor. Son analizden bu yana yeni doğrulanmış gelişme yok, görüşler korunuyor; yön 28 Aralık'taki açılışta ve 30 Aralık'taki Fed tutanaklarıyla netleşir.",
   "vadeler": {
     "kisa": {
       "yon": "yatay",
@@ -118,7 +118,7 @@
     {
       "zaman": "Pzt 28 Ara",
       "onem": "orta",
-      "olay": "Piyasalar tam likiditeyle açılır; ABD Kasım mal ticaret dengesi (öncü)"
+      "olay": "Piyasalar açılır; ABD mal ticaret dengesi ve toptan stoklar (öncü), saatleri doğrulanamadı"
     },
     {
       "zaman": "Çar 30 Ara 22:00",
