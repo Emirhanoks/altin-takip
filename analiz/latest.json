@@ -1,18 +1,18 @@
 {
-  "olusturma": "2026-12-27T09:49:49+00:00",
-  "ozet": "Piyasalar hafta sonu kapalı; son kapanışa göre ons altın yaklaşık 3.645 dolar, gram altın yaklaşık 6.048 TL (USD/TRY 51,61). Altın rekordan yaklaşık %35 aşağıda ve üç haftadır haftalık düşüşte; piyasa Ocak'ta Fed faiz artırımını yaklaşık %85 ihtimalle fiyatlıyor. Hafta sonunda yeni bir gelişme yok, görüş korunuyor; yön 28 Aralık'taki tam likidite ve 30 Aralık'taki Fed tutanaklarıyla netleşir.",
+  "olusturma": "2026-12-27T12:49:38+00:00",
+  "ozet": "Piyasalar hafta sonu kapalı; son kapanışa göre ons altın yaklaşık 3.645 dolar, gram altın yaklaşık 6.048 TL (USD/TRY 51,61). Altın rekordan yaklaşık %35 aşağıda ve üç haftadır haftalık düşüşte; piyasa Ocak'ta Fed faiz artırımını yaklaşık %85 ihtimalle fiyatlıyor. Son analizden bu yana yeni doğrulanmış gelişme yok, görüş korunuyor; yön 28 Aralık'taki tam likidite ve 30 Aralık'taki Fed tutanaklarıyla netleşir.",
   "vadeler": {
     "kisa": {
       "yon": "yatay",
       "guven": 45,
-      "yorum": "1-3 gün: Teknik tablo olumlu (fiyat EMA20/EMA50 üstünde, RSI yaklaşık 60) ama direnç yakın, tatil likiditesi ince ve temel tablo şahin Fed ile baskılı; bu çelişki yüzünden bant bekliyorum. Kısa vade karnesi yazı-tura düzeyinde (son 20'de 12 doğru).",
+      "yorum": "1-3 gün: Teknik tablo olumlu (fiyat EMA20/EMA50 üstünde, RSI yaklaşık 60; son 20 kısa vade teknik tahmin tutmuş) ama direnç yakın, tatil likiditesi ince ve temel tablo şahin Fed ile baskılı. Bu çelişki yüzünden bant bekliyorum; teknik tarafın güçlü karnesi nedeniyle yukarı sapma ihtimalini göz ardı etmiyorum.",
       "hedef": "6.025-6.100 TL bandı; destek 6.024 ve 6.004 TL, direnç 6.068 ve 6.084 TL",
       "iptal": "6.004 TL altında kalıcı kapanış (aşağı) veya 6.100 TL üzerinde kalıcı kapanış (yukarı)"
     },
     "orta": {
       "yon": "asagi",
       "guven": 50,
-      "yorum": "2-6 hafta: Fiyat EMA50 (yaklaşık 6.225) ve EMA200'ün (yaklaşık 6.337 TL) altında. Ocak artırım beklentisi, %5 civarı 10 yıllık faiz ve güçlü dolar (DXY 106 civarı) baskıyı sürdürüyor. Orta vade karnesi zayıf (son 20'de 6 doğru) olduğundan güveni düşük tutuyorum.",
+      "yorum": "2-6 hafta: Fiyat EMA50 (yaklaşık 6.225) ve EMA200'ün (yaklaşık 6.337 TL) altında. Ocak artırım beklentisi, %5 civarı 10 yıllık faiz ve güçlü dolar (DXY 106 civarı) baskıyı sürdürüyor. Orta vade karnesi zayıf (son 20'de 8 doğru) olduğundan güveni düşük tutuyorum.",
       "hedef": "5.983 TL desteği, altında 5.839 TL; direnç 6.206 TL",
       "iptal": "6.360 TL üzerinde kalıcı kapanış veya Fed artırım beklentisinin belirgin çözülmesi"
     },
