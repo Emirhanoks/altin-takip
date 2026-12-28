@@ -3510,5 +3510,13 @@
     "kaynak": "analiz",
     "fiyat": 5990.47,
     "sonuc": null
+  },
+  {
+    "zaman": "2026-12-28T18:50:39+00:00",
+    "vade": "kisa",
+    "yon": "asagi",
+    "kaynak": "analiz",
+    "fiyat": 5976.42,
+    "sonuc": null
   }
 ]
