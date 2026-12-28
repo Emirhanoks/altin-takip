@@ -1,18 +1,18 @@
 {
-  "olusturma": "2026-12-28T03:50:19+00:00",
-  "ozet": "Piyasa haftalık açılışta: ons altın yaklaşık 3.632 dolar, gram altın yaklaşık 6.030 TL (USD/TRY 51,65); son kapanışa göre hafif geride. Altın üç haftadır düşüşte ve piyasa Ocak'ta Fed artırımını yaklaşık %85 ihtimalle fiyatlıyor; görüş değişmedi. Yön, ince yılbaşı likiditesi ve 30 Aralık Fed tutanaklarıyla netleşir.",
+  "olusturma": "2026-12-28T06:55:02+00:00",
+  "ozet": "Altın haftaya %1'in üzerinde düşüşle başladı: ons yaklaşık 3.590 dolar, gram altın yaklaşık 5.960-6.000 TL (üçüncü haftalık düşüş). Baskının nedeni Fed'in Ocak'ta faiz artırma ihtimalinin yaklaşık %85 fiyatlanması ve güçlü dolar; yılbaşı haftasında likidite ince. Yön, 30 Aralık'taki Fed tutanaklarıyla netleşir.",
   "vadeler": {
     "kisa": {
-      "yon": "yatay",
-      "guven": 45,
-      "yorum": "1-3 gün: Teknik tablo olumlu (fiyat EMA20/EMA50 üstünde, RSI yaklaşık 60; son 20 kısa vade teknik tahmin tutmuş) ama direnç yakın, tatil likiditesi ince ve temel tablo şahin Fed ile baskılı. Bu çelişki yüzünden bant bekliyorum; teknik tarafın güçlü karnesi nedeniyle yukarı sapma ihtimalini göz ardı etmiyorum.",
-      "hedef": "6.025-6.100 TL bandı; destek 6.024 ve 6.004 TL, direnç 6.068 ve 6.084 TL",
-      "iptal": "6.004 TL altında kalıcı kapanış (aşağı) veya 6.100 TL üzerinde kalıcı kapanış (yukarı)"
+      "yon": "asagi",
+      "guven": 55,
+      "yorum": "1-3 gün: Teknik tablo aşağı yönlü (fiyat EMA20/EMA50 altında, RSI 41, MACD negatif) ve temel taraf da şahin Fed ile aynı yönde; kısa vade teknik tahminler son 20'de 18 kez tutmuş. Tatil likiditesi ince olduğundan sert tepki yükselişleri mümkün, güveni orta tutuyorum.",
+      "hedef": "5.929-5.954 TL destek bölgesi; direnç 6.016 ve 6.048 TL",
+      "iptal": "6.050 TL üzerinde kalıcı kapanış (aşağı görüş bozulur)"
     },
     "orta": {
       "yon": "asagi",
       "guven": 50,
-      "yorum": "2-6 hafta: Fiyat EMA50 (yaklaşık 6.225) ve EMA200'ün (yaklaşık 6.337 TL) altında. Ocak artırım beklentisi, %5 civarı 10 yıllık faiz ve güçlü dolar (DXY 106 civarı) baskıyı sürdürüyor. Orta vade karnesi zayıf (son 20'de 8 doğru) olduğundan güveni düşük tutuyorum.",
+      "yorum": "2-6 hafta: Fiyat EMA50 (yaklaşık 6.215) ve EMA200'ün (yaklaşık 6.334 TL) altında. Ocak artırım beklentisi, %5 civarı 10 yıllık faiz ve güçlü dolar (DXY yaklaşık 106) baskıyı sürdürüyor. Orta vade karnesi zayıf olduğundan (son 20'de 8 doğru) güven düşük.",
       "hedef": "5.983 TL desteği, altında 5.839 TL; direnç 6.206 TL",
       "iptal": "6.360 TL üzerinde kalıcı kapanış veya Fed artırım beklentisinin belirgin çözülmesi"
     },
@@ -24,57 +24,50 @@
       "iptal": "5.580 TL altında kalıcı kırılım (aşağı) veya 7.355 TL üzeri (yukarı)"
     }
   },
-  "ana_senaryo": "Tatil nedeniyle ince işlemde gram altın 6.025-6.100 TL bandında kalır. Ons tarafında 3.600 dolar (yaklaşık 5.975 TL) destek, 3.700 dolar (yaklaşık 6.140 TL) direnç. 3.700 üzerinde kalıcı kapanış gelmedikçe yükselişler düşüş trendi içinde tepki sayılır. 30 Aralık'taki Fed tutanakları sonraki tetikleyici.",
-  "alternatif_senaryo": "Dolar ve tahvil faizi gevşer, Ocak artırım beklentisi azalırsa ons 3.700 doları aşıp gram altın 6.100 TL üzerine ve 6.206 TL direncine gidebilir. Tersine tutanaklar şahin gelir ve ons 3.580 dolar civarındaki haftalık dibin altına inerse gram altın 5.983 TL desteğini sınar.",
+  "ana_senaryo": "Ons 3.600 doların altında kalır, gram altın 5.930-6.050 TL bandında zayıf seyreder; 30 Aralık Fed tutanakları şahin gelirse 5.929 TL desteği sınanır. 3.700 dolar (yaklaşık 6.140 TL) üzeri kalıcı kapanış gelmedikçe yükselişler tepki sayılır.",
+  "alternatif_senaryo": "Tutanaklar beklenenden yumuşak gelir, dolar ve tahvil faizi geriler, Ocak artırım beklentisi azalırsa ons 3.650-3.700 dolara, gram altın 6.050-6.140 TL ve 6.206 TL direncine toparlanabilir.",
   "haberler": [
     {
-      "baslik": "Altın üçüncü haftalık kaybına gidiyor; Ocak'ta Fed artırımı ihtimali %85, Mart'ta ikinci artırım %63",
+      "baslik": "Altın haftaya düşüşle başladı: Ocak'ta Fed artırımı ihtimali %85",
+      "etki": "negatif",
+      "kaynak": "Sputnik Türkiye",
+      "url": "https://anlatilaninotesi.com.tr/20261228/altin-haftaya-sert-dususle-basladi-gram-altin-ne-kadar-1111306297.html",
+      "yorum": "Ons yaklaşık 3.593 dolara (%1,2-1,3 düşüş), gram altın 5.964 TL'ye indi; güçlü dolar ve yüksek faiz beklentisi baskı yaratıyor."
+    },
+    {
+      "baslik": "Altın neden düştü? ABD enflasyonu, güçlü dolar ve yılsonu ince işlem",
+      "etki": "negatif",
+      "kaynak": "Haberler.com",
+      "url": "https://www.haberler.com/haber/altin-neden-dustu-28-aralik-bugun-altin-ve-gumus-20567583-haberi/",
+      "yorum": "Gram altın 5.957 TL'ye kadar inip sonra 6.000 TL üzerine toparlandı; altın üç haftadır düşüyor ve 2013'ten bu yana en kötü yıllık performansa gidiyor."
+    },
+    {
+      "baslik": "Altın üçüncü haftalık kaybına gidiyor; Ocak'ta Fed artırımı ihtimali %85",
       "etki": "negatif",
       "kaynak": "Khaleej Times",
       "url": "https://www.khaleejtimes.com/business/gold-heads-for-third-straight-weekly-loss-on-fed-rate-hike-concerns",
-      "yorum": "Spot altın 24 Aralık'ta yaklaşık 3.634 dolar, haftalık bazda %0,6 düşük ve rekordan %35,1 aşağıda. Yüksek faiz beklentisi ana baskı unsuru."
-    },
-    {
-      "baslik": "Altın ve gümüş yükseldi; dolar geriledi, ABD-Çin ticaret ateşkesi uzatıldı",
-      "etki": "pozitif",
-      "kaynak": "Kitco",
-      "url": "https://www.kitco.com/news/article/2026-12-24/gold-and-silver-extend-gains-dollar-eases-us-china-trade-truce-lifts",
-      "yorum": "Spot altın 24 Aralık sabahı yaklaşık 3.643 dolardı. Kasım PCE yıllık %3,8 (çekirdek %3,4) ve 10 yıllık faiz %5,04 ile baskı sürüyor."
+      "yorum": "Yüksek faiz beklentisi altın üzerindeki ana baskı unsuru; spot altın rekor seviyesinin yaklaşık %35 altında."
     },
     {
       "baslik": "Altın bu hafta Fed tutanakları ve işsizlik başvurularından yön arıyor",
       "etki": "notr",
       "kaynak": "Kitco",
       "url": "https://www.kitco.com/news/article/2026-12-24/gold-looks-fed-minutes-jobless-claims-direction-holiday-shortened-week",
-      "yorum": "Altın Çarşamba 3.580 doların altına sarkıp Perşembe 3.640 üzerine toparlandı; 30 Aralık'taki tutanaklar kısa vadeli ana tetikleyici."
+      "yorum": "30 Aralık'taki Fed tutanakları kısa vadeli ana tetikleyici."
     },
     {
-      "baslik": "Altın fiyatları 2013'ten bu yana en kötü yılına gidiyor",
-      "etki": "negatif",
-      "kaynak": "NTV",
-      "url": "https://www.ntv.com.tr/ntvpara/altin/galeri-altin-fiyatlari-2013ten-bu-yana-en-kotu-yilina-gidiyor-1756488",
-      "yorum": "Başlığa göre altın 2013'ten bu yana en kötü yılını yaşıyor; yıl sonu satış baskısı kısa vadede yükselişleri sınırlayabilir."
-    },
-    {
-      "baslik": "ABD-Çin ticaret ateşkesi 10 Temmuz 2027'ye uzatıldı; zayıf dolar altını destekledi",
-      "etki": "pozitif",
-      "kaynak": "The Company Chronicle",
-      "url": "https://thecompanychronicle.com/story/gold-silver-rise-christmas-eve-down-from-year-ago-december-24-2026",
-      "yorum": "Dolardaki gevşeme ve riskte azalma Noel arifesinde altını destekledi; altın yıllık bazda yaklaşık %19 düşük."
-    },
-    {
-      "baslik": "TCMB toplam rezervi 18 Aralık haftasında 143,3 milyar dolara geriledi; altın rezervi 86,2 milyar dolar",
-      "etki": "notr",
-      "kaynak": "Cumhuriyet",
-      "url": "https://www.cumhuriyet.com.tr/ekonomi/merkez-bankasi-haftalik-verileri-acikladi-altin-ve-doviz-rezervleri-ne-kadar-oldu-2567781",
-      "yorum": "Rezervdeki düşüşün büyük kısmı altın rezervinden geldi (11 Aralık'ta 87,6 milyar dolardı); gram altına doğrudan etkisi sınırlı."
-    },
-    {
-      "baslik": "Altın ve gümüşte 30 Aralık'a dikkat: kritik eşik 3.600 dolar, Ocak'ta artırım olasılığı %85",
+      "baslik": "Altın ve gümüşte 30 Aralık'a dikkat: kritik eşik 3.600 dolar",
       "etki": "negatif",
       "kaynak": "Sözcü",
       "url": "https://www.sozcu.com.tr/altin-ve-gumuste-30-aralik-a-dikkat-p393490",
-      "yorum": "3.600 doların altında kalıcılık 3.570-3.580 dolar bölgesini gündeme getirir; Fed'in Ocak toplantısı 27 Ocak'ta. Kasım çekirdek PCE yıllık %3,4 ile üç yılın zirvesinde."
+      "yorum": "Ons 3.600 doların altı fiyatlandı; 3.570-3.580 dolar bölgesi bir sonraki destek olarak izleniyor."
+    },
+    {
+      "baslik": "Altın ve gümüş yükseldi; ABD-Çin ticaret ateşkesi uzatıldı",
+      "etki": "pozitif",
+      "kaynak": "Kitco",
+      "url": "https://www.kitco.com/news/article/2026-12-24/gold-and-silver-extend-gains-dollar-eases-us-china-trade-truce-lifts",
+      "yorum": "Zayıf dolar ve risk azalması 24 Aralık'ta altını desteklemişti; bu destek yeni haftada silindi."
     }
   ],
   "trader_gorusleri": [
@@ -111,11 +104,6 @@
   ],
   "takvim": [
     {
-      "zaman": "Pzt 28 Ara",
-      "onem": "orta",
-      "olay": "Piyasalar açılır (yılbaşı haftası, ince likidite); ABD mal ticaret dengesi ve toptan stoklar (öncü), saatleri doğrulanamadı"
-    },
-    {
       "zaman": "Çar 30 Ara 22:00",
       "onem": "yuksek",
       "olay": "Fed 8-9 Aralık toplantı tutanakları"
@@ -137,9 +125,9 @@
     }
   ],
   "riskler": [
-    "Ocak artırım beklentisi veya Fed tutanaklarındaki şahin ton dolar ve tahvil faizini yükseltip altını daha da baskılayabilir.",
-    "Hafta sonu kapanışı ve yılbaşı haftasının düşük likiditesi açılışta ani, yönsüz hareketlere yol açabilir.",
-    "Ons 3.580 dolar civarındaki haftalık dip kırılırsa satış hızlanabilir.",
-    "USD/TRY'deki kontrollü yükseliş ons düşüşünü TL bazında kısmen dengeleyebilir; kurda sürpriz hareket gram altını ons'tan bağımsız oynatır."
+    "Şahin Fed tutanakları dolar ve tahvil faizini yükseltip altını 5.929 TL desteğine doğru itebilir.",
+    "Yılbaşı haftasının düşük likiditesi ani, yönsüz hareketlere yol açabilir.",
+    "Ocak artırım beklentisi çözülürse sert tepki yükselişi gelebilir.",
+    "USD/TRY'deki hareket gram altını ons'tan bağımsız oynatabilir."
   ]
 }
