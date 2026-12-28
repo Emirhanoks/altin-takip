@@ -1,0 +1,74 @@
+{
+  "olusturma": "2026-12-28T15:49:59+00:00",
+  "ozet": "Altın düşüş eğiliminde: ons yaklaşık 3.600 dolar, gram altın yaklaşık 5.984 TL. Piyasa Ocak'ta Fed faiz artırımını yaklaşık %85 ihtimalle fiyatlıyor; güçlü dolar (DXY ~106,4) ve %5 üzeri 10 yıllık tahvil faizi altına baskı yapıyor. Yılbaşı haftasında işlem hacmi düşük; 30 Aralık'taki Fed tutanakları yönü belirleyebilir.",
+  "vadeler": {
+    "kisa": {
+      "yon": "asagi",
+      "guven": 55,
+      "yorum": "1-3 gün: Gram altın EMA20 (yaklaşık 6.008 TL) altında, RSI 43, MACD negatif; şahin Fed beklentisi teknik tabloyla aynı yönde. Kısa vade karnesi iyi (son 20'de 15 doğru) ancak tatil haftasında likidite ince olduğundan güven orta.",
+      "hedef": "5.953-5.973 TL destek bölgesi; direnç 6.004 ve 6.024 TL",
+      "iptal": "6.024 TL üzerinde kalıcı kapanış"
+    },
+    "orta": {
+      "yon": "asagi",
+      "guven": 50,
+      "yorum": "2-6 hafta: Fiyat EMA50 (yaklaşık 6.215) ve EMA200'ün (yaklaşık 6.334 TL) altında. Ocak artırım beklentisi ve güçlü dolar baskıyı sürdürüyor. Orta vade karnesi zayıf (son 20'de 9 doğru) olduğundan güven düşük tutuldu.",
+      "hedef": "5.839 TL desteği; direnç 6.206 TL",
+      "iptal": "6.360 TL üzerinde kalıcı kapanış veya Fed artırım beklentisinin belirgin çözülmesi"
+    },
+    "uzun": {
+      "yon": "yatay",
+      "guven": 40,
+      "yorum": "3-12 ay: Teknik zayıf; büyük bankalar ise 2027 sonu için ons altında 4.500-5.000 dolar aralığı öngörüyor (UBS 5.000, Goldman 4.650). Bu senaryo Fed'in sıkılaşmayı bırakmasına bağlı. Çelişkili tablo nedeniyle geniş bantta yatay.",
+      "hedef": "Geniş bant: yaklaşık 5.580-7.355 TL",
+      "iptal": "5.580 TL altında kalıcı kırılım (aşağı) veya 7.355 TL üzeri (yukarı)"
+    }
+  },
+  "ana_senaryo": "Gram altın 5.950-6.030 TL bandında zayıf seyreder; Fed tutanakları şahin gelirse 5.953-5.973 TL ve ardından 5.839 TL destekleri sınanır. Ons 3.640 dolar üzerine kalıcı çıkış gelmedikçe yükselişler tepki sayılır.",
+  "alternatif_senaryo": "Tutanaklar yumuşak gelir, dolar ve tahvil faizi geriler, Ocak artırım beklentisi azalırsa gram altın 6.050-6.200 TL'ye toparlanabilir.",
+  "haberler": [
+    {
+      "baslik": "Piyasalarda altın fırtınası: 2027'de iki faiz artırımı daha mı geliyor?",
+      "etki": "negatif",
+      "kaynak": "NTV",
+      "url": "https://www.ntv.com.tr/ntvpara/altin/galeri-piyasalarda-altin-firtinasi-2027de-iki-faiz-artirimi-daha-mi-geliyor-1756963",
+      "yorum": "Yatırımcılar Ocak'ta faiz artırımı ihtimalini %85'e çıkardı ve 2027 başına kadar iki artırım daha fiyatlıyor; yüksek faiz altının cazibesini azaltıyor."
+    },
+    {
+      "baslik": "Büyük bankalar 2027 sonu için altında 4.500-5.000 dolar görüyor",
+      "etki": "pozitif",
+      "kaynak": "investingLive",
+      "url": "https://investinglive.com/commodities/gold-price-forecasts-for-2027-big-banks-see-4-500-to-5-000-by-the-end-of-the-year/",
+      "yorum": "Uzun vadeli çerçeve mevcut fiyatın üzerinde, yani destekleyici; ancak Fed'in artırımları bırakmasına bağlı."
+    },
+    {
+      "baslik": "UBS 2027 sonu için 5.000 dolar öngörüyor, Goldman 4.650 dolar",
+      "etki": "pozitif",
+      "kaynak": "investingLive",
+      "url": "https://investinglive.com/commodities/ubs-sees-gold-at-5-000-by-end-2027-well-above-goldman-s-4-650-call/",
+      "yorum": "Kurumsal hedefler uzun vadede toparlanma beklentisini gösteriyor; kısa vadeli fiyat akışını değiştirmiyor."
+    }
+  ],
+  "trader_gorusleri": [
+    {
+      "kim": "UBS",
+      "gorus": "2027 sonu için ons altın hedefi 5.000 dolar.",
+      "kaynak": "https://investinglive.com/commodities/ubs-sees-gold-at-5-000-by-end-2027-well-above-goldman-s-4-650-call/"
+    },
+    {
+      "kim": "Goldman Sachs",
+      "gorus": "2027 sonu için ons altın hedefi 4.650 dolar.",
+      "kaynak": "https://investinglive.com/commodities/ubs-sees-gold-at-5-000-by-end-2027-well-above-goldman-s-4-650-call/"
+    }
+  ],
+  "takvim": [
+    {"zaman": "Çar 30 Ara 22:00", "onem": "yuksek", "olay": "Fed Aralık toplantı tutanakları"},
+    {"zaman": "Per 31 Ara 16:30", "onem": "orta", "olay": "ABD haftalık işsizlik başvuruları"}
+  ],
+  "riskler": [
+    "Şahin Fed tutanakları dolar ve tahvil faizini yükseltip gram altını 5.953-5.973 ve 5.839 TL desteklerine itebilir.",
+    "Yılbaşı haftasının düşük likiditesi ani, yönsüz hareketlere yol açabilir.",
+    "Ocak artırım beklentisi çözülürse sert tepki yükselişi gelebilir.",
+    "VIX'in günlük %16 yükselmesi risk iştahında ani bozulma işareti; güvenli liman talebi kısa süreli destek verebilir."
+  ]
+}
