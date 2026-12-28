@@ -1,6 +1,6 @@
 {
-  "olusturma": "2026-12-28T00:49:33+00:00",
-  "ozet": "Hafta sonu kapanışına göre ons altın yaklaşık 3.645 dolar, gram altın yaklaşık 6.048 TL (USD/TRY 51,61); altın üç haftadır haftalık düşüşte. Piyasa 27 Ocak Fed toplantısında artırımı yaklaşık %85 ihtimalle fiyatlıyor ve son analizden bu yana doğrulanmış yeni gelişme yok. Yön, pazartesi açılışındaki ince likidite ve 30 Aralık Fed tutanaklarıyla netleşir.",
+  "olusturma": "2026-12-28T03:50:19+00:00",
+  "ozet": "Piyasa haftalık açılışta: ons altın yaklaşık 3.632 dolar, gram altın yaklaşık 6.030 TL (USD/TRY 51,65); son kapanışa göre hafif geride. Altın üç haftadır düşüşte ve piyasa Ocak'ta Fed artırımını yaklaşık %85 ihtimalle fiyatlıyor; görüş değişmedi. Yön, ince yılbaşı likiditesi ve 30 Aralık Fed tutanaklarıyla netleşir.",
   "vadeler": {
     "kisa": {
       "yon": "yatay",
@@ -84,11 +84,6 @@
       "kaynak": "https://www.khaleejtimes.com/business/gold-heads-for-third-straight-weekly-loss-on-fed-rate-hike-concerns"
     },
     {
-      "kim": "Julius Baer",
-      "gorus": "Yapıcı görüş: ons altın için 3 ayda 4.300, 12 ayda 4.600 dolar.",
-      "kaynak": "https://www.khaleejtimes.com/business/gold-heads-for-third-straight-weekly-loss-on-fed-rate-hike-concerns"
-    },
-    {
       "kim": "UBS",
       "gorus": "2027 sonu için ons altın 5.000 dolar, 2027 ortalaması 4.600 dolar.",
       "kaynak": "https://investinglive.com/commodities/gold-price-forecasts-for-2027-big-banks-see-4-500-to-5-000-by-the-end-of-the-year/"
@@ -107,6 +102,11 @@
       "kim": "Citi",
       "gorus": "Önümüzdeki üç ay için yaklaşık 3.700 dolar, 2027 ortalaması 4.275 dolar.",
       "kaynak": "https://investinglive.com/commodities/gold-price-forecasts-for-2027-big-banks-see-4-500-to-5-000-by-the-end-of-the-year/"
+    },
+    {
+      "kim": "State Street (Doshi)",
+      "gorus": "Erken 2027'de ons 3.500-4.000 dolar arası dip seviyeler; ikinci yarıda %65 olasılıkla 4.500-5.000 dolar.",
+      "kaynak": "https://www.kitco.com/news/article/2026-12-24/retail-traders-see-gold-top-metal-2027-wall-street-experts-see-potential"
     }
   ],
   "takvim": [
