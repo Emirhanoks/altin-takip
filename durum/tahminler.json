@@ -3377,7 +3377,9 @@
     "yon": "yukari",
     "kaynak": "teknik",
     "fiyat": 6048.31,
-    "sonuc": null
+    "sonuc": "yanlis",
+    "gerceklesen_yuzde": -1.05,
+    "degerlendirme": "2026-12-28T03:50:54+00:00"
   },
   {
     "zaman": "2026-12-27T05:31:35+00:00",
@@ -3449,6 +3451,14 @@
     "yon": "yatay",
     "kaynak": "analiz",
     "fiyat": 6030.04,
+    "sonuc": null
+  },
+  {
+    "zaman": "2026-12-28T03:50:54+00:00",
+    "vade": "kisa",
+    "yon": "yatay",
+    "kaynak": "analiz",
+    "fiyat": 5984.95,
     "sonuc": null
   }
 ]
