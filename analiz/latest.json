@@ -1,55 +1,88 @@
 {
-  "olusturma": "2026-12-28T18:50:07+00:00",
-  "ozet": "Gram altın yaklaşık 5.990 TL, ons yaklaşık 3.608 dolar; son 24 saatte yaklaşık %1 geriledi. Güçlü dolar (DXY ~106,4), %5 üzerindeki 10 yıllık ABD tahvil faizi ve Fed'in faiz artırımı beklentisi altına baskı yapıyor. Yılbaşı haftasında işlem ince; 30 Aralık'taki Fed tutanakları yönü belirleyebilir.",
+  "olusturma": "2026-12-28T21:50:22+00:00",
+  "ozet": "Gram altın yaklaşık 5.976 TL, ons yaklaşık 3.600 dolar; son 24 saatte yaklaşık %1,2 geriledi. Fed'in Ocak'ta faiz artırması ihtimalinin yaklaşık %83-85 fiyatlanması, güçlü dolar (DXY ~106,5) ve %5 üzerindeki 10 yıllık ABD faizi altına baskı yapıyor. Yılbaşı haftasında işlem hacmi düşük; 30 Aralık'taki Fed tutanakları yönü belirleyebilir.",
   "vadeler": {
     "kisa": {
       "yon": "asagi",
       "guven": 55,
-      "yorum": "1-3 gün: Gram altın EMA20 (yaklaşık 6.003 TL) ve EMA50 altında, MACD negatif, RSI 45; teknik tablo ve şahin Fed beklentisi aynı yönde. Kısa vade karnesi iyi (son 20'de 14 doğru) ama tatil haftasında likidite ince olduğundan güven orta.",
-      "hedef": "5.953-5.973 TL destek bölgesi; direnç 6.004 ve 6.024 TL",
-      "iptal": "6.024 TL üzerinde kalıcı kapanış"
+      "yorum": "1-3 gün: Gram altın EMA20 (yaklaşık 5.997 TL) ve EMA50 altında, MACD negatif, RSI 41,5; teknik tablo ve şahin Fed beklentisi aynı yönde. Kısa vade karnesi iyi (son 20'de 14 doğru) ama tatil haftasında hacim ince olduğundan güven orta.",
+      "hedef": "5.929-5.954 TL destek bölgesi; direnç 5.988 ve 6.004 TL",
+      "iptal": "6.004 TL üzerinde kalıcı kapanış"
     },
     "orta": {
       "yon": "asagi",
       "guven": 50,
-      "yorum": "2-6 hafta: Fiyat EMA50 (yaklaşık 6.216) ve EMA200'ün (yaklaşık 6.334 TL) altında; faiz artırımı beklentisi ve güçlü dolar baskıyı sürdürüyor. Orta vade karnesi zayıf (son 20'de 9 doğru) olduğundan güven düşük tutuldu.",
+      "yorum": "2-6 hafta: Fiyat EMA50 (yaklaşık 6.215) ve EMA200'ün (yaklaşık 6.334 TL) altında; Ocak ve Mart'ta faiz artırımı beklentisi dolar ve tahvil faizini yüksek tutuyor. Orta vade karnesi zayıf (son 20'de 9 doğru) olduğundan güven düşük tutuldu.",
       "hedef": "5.839 TL desteği; direnç 6.206 TL",
       "iptal": "6.360 TL üzerinde kalıcı kapanış veya Fed artırım beklentisinin belirgin çözülmesi"
     },
     "uzun": {
       "yon": "yatay",
       "guven": 40,
-      "yorum": "3-12 ay: Teknik zayıf; büyük bankalar ise 2027 sonu için ons altında 4.500-5.000 dolar öngörüyor (UBS 5.000, Goldman 4.650, J.P. Morgan 4.500). Bu, Fed'in sıkılaşmayı bırakmasına bağlı. Çelişkili tablo nedeniyle geniş bantta yatay.",
+      "yorum": "3-12 ay: Teknik tablo zayıf; kurumlar ise 2027 için ons altında daha yüksek seviyeler öngörüyor (ING 2027 ortalaması 4.200 dolar; UBS yıl sonu 5.000, Goldman 4.650, J.P. Morgan 4.500 dolar). Bu görüş Fed'in sıkılaştırmayı bırakmasına bağlı; çelişkili tablo nedeniyle geniş bantta yatay.",
       "hedef": "Geniş bant: yaklaşık 5.580-7.355 TL",
       "iptal": "5.580 TL altında kalıcı kırılım (aşağı) veya 7.355 TL üzeri (yukarı)"
     }
   },
-  "ana_senaryo": "Gram altın 5.950-6.030 TL bandında zayıf seyreder; Fed tutanakları şahin gelirse 5.953-5.973 TL ve ardından 5.839 TL destekleri sınanır. Yükselişler, dolar ve tahvil faizi gerilemedikçe tepki sayılır.",
-  "alternatif_senaryo": "Tutanaklar yumuşak gelir, dolar ve tahvil faizi geriler, artırım beklentisi azalırsa gram altın 6.050-6.200 TL'ye toparlanabilir.",
+  "ana_senaryo": "Gram altın 5.930-6.030 TL bandında zayıf seyreder; Fed tutanakları şahin gelirse 5.929-5.954 TL ve ardından 5.839 TL destekleri sınanır. Ons tarafında 3.600 dolar kritik eşik; altında 3.570-3.580 dolar gündeme gelebilir. Yükselişler dolar ve tahvil faizi gerilemedikçe tepki sayılır.",
+  "alternatif_senaryo": "Tutanaklar beklenenden yumuşak gelir, dolar ve tahvil faizi geriler, artırım beklentisi azalırsa gram altın 6.050-6.200 TL'ye toparlanabilir.",
   "haberler": [
     {
       "baslik": "Piyasalarda altın fırtınası: 2027'de iki faiz artırımı daha mı geliyor?",
       "etki": "negatif",
       "kaynak": "NTV",
       "url": "https://www.ntv.com.tr/ntvpara/altin/galeri-piyasalarda-altin-firtinasi-2027de-iki-faiz-artirimi-daha-mi-geliyor-1756963",
-      "yorum": "Yatırımcılar Ocak'ta faiz artırımı ihtimalini yüksek fiyatlıyor ve 2027 başına kadar iki artırım daha bekliyor; yüksek faiz altının cazibesini azaltıyor."
+      "yorum": "Ocak'ta faiz artırımı ihtimali yüksek fiyatlanıyor ve 2027 için iki artırım bekleniyor; yüksek faiz getirisiz altının cazibesini azaltıyor."
+    },
+    {
+      "baslik": "Altında yıl sonu hareketliliği: Fed tutanakları piyasaların yönünü belirleyecek",
+      "etki": "negatif",
+      "kaynak": "Sabah",
+      "url": "https://www.sabah.com.tr/trend/galeri/ekonomi/son-dakika-altinda-yil-sonu-hareketliligi-fed-tutanaklari-piyasalarin-yonunu-belirleyecek-iste-guncel-rakamlar",
+      "yorum": "Kasım çekirdek PCE'nin yıllık %3,4 ile üç yılın zirvesine çıkması değerli metallere baskı yaptı; altının dolar bazında yıllık performansının 2013'ten beri en kötüsü olması bekleniyor."
+    },
+    {
+      "baslik": "Altın ve gümüşte 30 Aralık'a dikkat",
+      "etki": "notr",
+      "kaynak": "Sözcü",
+      "url": "https://www.sozcu.com.tr/altin-ve-gumuste-30-aralik-a-dikkat-p393490",
+      "yorum": "Fed tutanakları 30 Aralık'ta 22.00'de (TSİ) açıklanacak; şahin içerik dolar ve faizi yükseltip satış baskısı yaratabilir, ons için 3.600 dolar eşik."
+    },
+    {
+      "baslik": "Gold starts Christmas week on the back foot amid hawkish Fed outlook",
+      "etki": "negatif",
+      "kaynak": "FXStreet",
+      "url": "https://fxstreet.com/news/gold-starts-christmas-week-on-the-back-foot-amid-hawkish-fed-outlook-202612211103",
+      "yorum": "Fed faizi %4,00-4,25'e çıkarıp 2027'de iki artırım daha sinyali verdi; DXY 21 aylık zirve olan 106,65'e yaklaştı."
+    },
+    {
+      "baslik": "Fed Rate Outlook for 2027: Brokerages See Two Hikes as Traders Price an 83% January Chance",
+      "etki": "negatif",
+      "kaynak": "WikiFX",
+      "url": "https://www.wikifx.com/en/news/details/202612235344631183.html",
+      "yorum": "Ocak toplantısında artırım ihtimali yaklaşık %83, Mart için yaklaşık %60; dolar destekli, altın aleyhine."
+    },
+    {
+      "baslik": "TCMB faizi %36'da sabit tuttu; brüt rezervler 140,2 milyar dolara geriledi",
+      "etki": "notr",
+      "kaynak": "Foreks",
+      "url": "https://www.foreks.com/haber/detay/6b23c1a45623134edb2ddf69/PICNEWS/tr/tcmb-den-enflasyon-ve-faiz-mesaji-gerekirse-para-politikasi-sikilastirilacak-17-12-26/",
+      "yorum": "Rezerv kaybı ve yükselen CDS kur bacağında risk yaratıyor, ancak kur şimdilik 51,6 TL civarında sakin; gram altına net etkisi sınırlı."
     },
     {
       "baslik": "Büyük bankalar 2027 sonu için altında 4.500-5.000 dolar görüyor",
       "etki": "pozitif",
       "kaynak": "investingLive",
       "url": "https://investinglive.com/commodities/gold-price-forecasts-for-2027-big-banks-see-4-500-to-5-000-by-the-end-of-the-year/",
-      "yorum": "Uzun vadeli çerçeve mevcut fiyatın üzerinde, yani destekleyici; ancak Fed'in artırımları bırakmasına bağlı."
-    },
-    {
-      "baslik": "TCMB toplam rezervleri 143,26 milyar dolara geriledi",
-      "etki": "notr",
-      "kaynak": "Ekonomist",
-      "url": "https://www.ekonomist.com.tr/ekonomi-haberleri/tcmb-rezervlerinde-iki-hafta-sonra-dusus-toplam-rezervler-ne-kadar-oldu--82296",
-      "yorum": "18 Aralık haftasında rezervler yaklaşık 1 milyar dolar düştü, altın rezervi 86,2 milyar dolara indi; kur bacağı için sınırlı sinyal."
+      "yorum": "Uzun vadeli çerçeve mevcut fiyatın üzerinde ve destekleyici; ancak Fed'in artırımları bırakmasına bağlı."
     }
   ],
   "trader_gorusleri": [
+    {
+      "kim": "ING",
+      "gorus": "Ons altın için 2027 ortalaması 4.200 dolar (ilk yarı 4.000, son çeyrek 4.500).",
+      "kaynak": "https://www.sabah.com.tr/trend/galeri/ekonomi/son-dakika-altinda-yil-sonu-hareketliligi-fed-tutanaklari-piyasalarin-yonunu-belirleyecek-iste-guncel-rakamlar"
+    },
     {
       "kim": "UBS",
       "gorus": "2027 sonu için ons altın hedefi 5.000 dolar.",
@@ -66,19 +99,32 @@
       "kaynak": "https://investinglive.com/commodities/gold-price-forecasts-for-2027-big-banks-see-4-500-to-5-000-by-the-end-of-the-year/"
     },
     {
-      "kim": "Citi",
-      "gorus": "Önümüzdeki üç ayda yaklaşık 3.700 dolar, ikinci yarıda daha güçlü seyir bekliyor.",
-      "kaynak": "https://investinglive.com/commodities/gold-price-forecasts-for-2027-big-banks-see-4-500-to-5-000-by-the-end-of-the-year/"
+      "kim": "FXStreet (Vishal Chaturvedi)",
+      "gorus": "Kısa vadeli görünüm ayı yönlü; ons için 3.679 dolar (20 günlük ortalama) direnç, 3.526 dolar alt Bollinger bandı destek.",
+      "kaynak": "https://fxstreet.com/news/gold-starts-christmas-week-on-the-back-foot-amid-hawkish-fed-outlook-202612211103"
+    },
+    {
+      "kim": "BNY (John Velis)",
+      "gorus": "Dolar görünümünü Fed yolu belirleyecek; Ocak artırımı yaklaşık %83 fiyatlanıyor, indirimlerin 2027 sonunda düşük fiyatlandığını düşünüyor.",
+      "kaynak": "https://fxstreet.com/news/us-dollar-fed-rate-hikes-and-debt-ceiling-shape-2027-outlook-bny-202612220758"
     }
   ],
   "takvim": [
-    {"zaman": "Çar 30 Ara 22:00", "onem": "yuksek", "olay": "Fed Aralık toplantı tutanakları"},
-    {"zaman": "Per 31 Ara 16:30", "onem": "orta", "olay": "ABD haftalık işsizlik başvuruları"}
+    {
+      "zaman": "Çar 30 Ara 22:00",
+      "onem": "yuksek",
+      "olay": "Fed Aralık toplantı tutanakları"
+    },
+    {
+      "zaman": "Pzt 28 Ara - Cum 1 Oca",
+      "onem": "orta",
+      "olay": "Yılbaşı haftası: düşük likidite, ani fiyat hareketi riski"
+    }
   ],
   "riskler": [
-    "Şahin Fed tutanakları dolar ve tahvil faizini yükseltip gram altını 5.953-5.973 ve 5.839 TL desteklerine itebilir.",
+    "Şahin Fed tutanakları dolar ve tahvil faizini yükseltip gram altını 5.929-5.954 ve 5.839 TL desteklerine itebilir.",
     "Yılbaşı haftasının düşük likiditesi ani, yönsüz hareketlere yol açabilir.",
     "Artırım beklentisi çözülürse sert tepki yükselişi gelebilir.",
-    "VIX'in günlük yaklaşık %9 yükselmesi risk iştahında bozulma işareti; güvenli liman talebi kısa süreli destek verebilir."
+    "Türkiye'de rezerv kaybı ve yüksek risk primi kur bacağında sürpriz yaratabilir."
   ]
 }
