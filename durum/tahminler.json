@@ -3552,5 +3552,21 @@
     "kaynak": "analiz",
     "fiyat": 6019.53,
     "sonuc": null
+  },
+  {
+    "zaman": "2026-12-29T06:51:04+00:00",
+    "vade": "kisa",
+    "yon": "yatay",
+    "kaynak": "analiz",
+    "fiyat": 6031.05,
+    "sonuc": null
+  },
+  {
+    "zaman": "2026-12-29T06:51:04+00:00",
+    "vade": "orta",
+    "yon": "asagi",
+    "kaynak": "analiz",
+    "fiyat": 6031.05,
+    "sonuc": null
   }
 ]
