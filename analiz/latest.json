@@ -1,11 +1,11 @@
 {
-  "olusturma": "2026-12-29T03:55:08+00:00",
-  "ozet": "Gram altın yaklaşık 6.000 TL, ons yaklaşık 3.600-3.615 dolar, USD/TRY 51,65; dün ons %1'den fazla düştükten sonra bugün hafif toparlandı. Çekirdek PCE'nin %3,4 olması nedeniyle Ocak'ta Fed faiz artırımı ihtimali yaklaşık %85 fiyatlanıyor, dolar endeksi 106,4 ve ABD 10 yıllık faizi %5 üzerinde, bu da altına baskı yapıyor. Yılbaşı haftasında hacim ince; 30 Aralık 22:00'deki (İstanbul) Fed tutanakları ana tetikleyici.",
+  "olusturma": "2026-12-29T06:50:07+00:00",
+  "ozet": "Ons altın 29 Aralık sabahı yaklaşık 3.602-3.605 dolar; dün %1'den fazla düştükten sonra dolar ralisinin durmasıyla hafif toparlandı. Ocak'ta Fed faiz artırımı ihtimali CME FedWatch'a göre %83 ve dolar endeksi 21 ayın zirvesine yakın; bu altını sınırlıyor. 30 Aralık 22:00'deki (İstanbul) Fed tutanakları ana tetikleyici; yükselişler şimdilik tepki sayılıyor.",
   "vadeler": {
     "kisa": {
       "yon": "yatay",
       "guven": 45,
-      "yorum": "1-3 gün: Gram altın EMA20 (5.997) ve EMA50 (6.002 TL) çevresinde, RSI 53; teknik tablo hafif yukarı, temel görünüm (şahin Fed, güçlü dolar) aşağı yönlü. Bu çelişki ve tutanak öncesi bekleyiş nedeniyle önceki aşağı görüşü yataya çekiyorum; kısa vade karnesi son 20'de 12 doğru.",
+      "yorum": "1-3 gün: Piyasa verisine göre gram altın yaklaşık 6.019 TL, EMA20/EMA50 (yaklaşık 6.002-6.004) çevresinde; teknik hafif yukarı, temel görünüm (şahin Fed, güçlü dolar) aşağı yönlü. KCM Trade'den Tim Waterer 'yukarı yönün sınırlı göründüğünü' söylüyor. Çelişki ve tutanak öncesi bekleyiş nedeniyle yatay, düşük güven.",
       "hedef": "5.970-6.050 TL bandı; destek 5.988 ve 5.971, direnç 6.025 ve 6.048 TL",
       "iptal": "5.970 TL altında kapanış (aşağı) veya 6.050 TL üzerinde kalıcılık (yukarı)"
     },
@@ -27,6 +27,13 @@
   "ana_senaryo": "Gram altın 5.970-6.050 TL bandında dalgalanır; şahin Fed tutanakları gelirse 5.971 ve ardından 5.839 TL destekleri sınanır. Ons tarafında 3.568-3.550 dolar destek, 3.650-3.700 dolar direnç. Yükselişler dolar ve tahvil faizi gerilemedikçe tepki sayılır.",
   "alternatif_senaryo": "Tutanaklar beklenenden yumuşak gelir, dolar ve tahvil faizi geriler, artırım beklentisi azalırsa gram altın 6.050-6.200 TL'ye toparlanabilir.",
   "haberler": [
+    {
+      "baslik": "Gold ticks up as dollar rally pauses",
+      "etki": "notr",
+      "kaynak": "Business Recorder (Reuters)",
+      "url": "https://www.brecorder.com/news/40455784/gold-ticks-up-as-dollar-rally-pauses",
+      "yorum": "Ons 3.602 dolara hafif yükseldi; Ocak artırımı ihtimali %83, altın bu yıl %16'dan fazla kayıpta. Yukarı hareket dolar ve petrol gerilemeden sınırlı görülüyor."
+    },
     {
       "baslik": "Gold tumbles below $3,600 as Fed bets point to more hikes",
       "etki": "negatif",
@@ -72,6 +79,16 @@
   ],
   "trader_gorusleri": [
     {
+      "kim": "Tim Waterer (KCM Trade)",
+      "gorus": "Daha büyük bir dolar veya petrol geri çekilmesi olmadan altının yukarı hareketi sınırlı görünüyor.",
+      "kaynak": "https://www.brecorder.com/news/40455784/gold-ticks-up-as-dollar-rally-pauses"
+    },
+    {
+      "kim": "FX Leaders",
+      "gorus": "Ons için pivot 3.597; günlük kapanış altında hedef 3.505 ve 3.425, 3.702 üstünde 3.788. RSI 41.",
+      "kaynak": "https://www.fxleaders.com/news/2026/12/29/gold-price-forecast-xau-usd-holds-3597-as-dollar-wins-the-cuba-haven-trade/"
+    },
+    {
       "kim": "Standard Chartered",
       "gorus": "Ons altın 2027 ilk çeyrek ortalaması 4.500, dördüncü çeyrek ortalaması 5.100 dolar; 2026'da merkez bankası net alımının 700 tonu aşmasını bekliyor.",
       "kaynak": "https://www.mitrade.com/insights/commodity-analysis/gold/gold-rebounds-3600-cuba-strikes-fomc"
@@ -89,16 +106,6 @@
     {
       "kim": "UBS",
       "gorus": "2027 sonu için ons altın hedefi 5.000 dolar.",
-      "kaynak": "https://investinglive.com/commodities/gold-price-forecasts-for-2027-big-banks-see-4-500-to-5-000-by-the-end-of-the-year/"
-    },
-    {
-      "kim": "Goldman Sachs",
-      "gorus": "2027 sonu için 4.650 dolar.",
-      "kaynak": "https://investinglive.com/commodities/gold-price-forecasts-for-2027-big-banks-see-4-500-to-5-000-by-the-end-of-the-year/"
-    },
-    {
-      "kim": "J.P. Morgan",
-      "gorus": "2027 son çeyrek ortalaması 4.500 dolar.",
       "kaynak": "https://investinglive.com/commodities/gold-price-forecasts-for-2027-big-banks-see-4-500-to-5-000-by-the-end-of-the-year/"
     }
   ],
