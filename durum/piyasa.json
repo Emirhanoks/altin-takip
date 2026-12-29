@@ -1,54 +1,54 @@
 {
-  "zaman": "2026-12-29T18:50:47+00:00",
-  "gram": 5915.64,
-  "ons": 3561.0,
-  "kur": 51.67,
-  "son_veri_zamani": "2026-12-29T18:00:00+00:00",
+  "zaman": "2026-12-29T21:55:49+00:00",
+  "gram": 5909.47,
+  "ons": 3557.1,
+  "kur": 51.6727,
+  "son_veri_zamani": "2026-12-29T21:00:00+00:00",
   "piyasa_kapali": false,
   "degisim": {
-    "3s": -0.43,
-    "24s": -1.05,
-    "7g": -0.87,
-    "30g": -0.43,
-    "1y": -1.27
+    "3s": -0.05,
+    "24s": -1.33,
+    "7g": -1.21,
+    "30g": -0.54,
+    "1y": -1.37
   },
   "yil_ici_zirve": 7795.97,
   "yil_ici_dip": 5579.58,
   "baglam": {
     "dolar_endeksi": {
-      "son": 106.781,
-      "gunluk_degisim_yuzde": 0.36,
-      "aylik_degisim_yuzde": 2.66
+      "son": 106.798,
+      "gunluk_degisim_yuzde": 0.37,
+      "aylik_degisim_yuzde": 2.68
     },
     "abd_10y_faiz": {
-      "son": 5.062,
-      "gunluk_degisim_yuzde": 0.52,
-      "aylik_degisim_yuzde": 2.55
+      "son": 5.064,
+      "gunluk_degisim_yuzde": 0.56,
+      "aylik_degisim_yuzde": 2.59
     },
     "gumus_ons": {
-      "son": 41.415,
-      "gunluk_degisim_yuzde": -0.33,
-      "aylik_degisim_yuzde": -4.06
+      "son": 41.385,
+      "gunluk_degisim_yuzde": -0.4,
+      "aylik_degisim_yuzde": -4.13
     },
     "brent": {
-      "son": 87.12,
-      "gunluk_degisim_yuzde": -3.36,
-      "aylik_degisim_yuzde": -8.72
+      "son": 86.89,
+      "gunluk_degisim_yuzde": -3.62,
+      "aylik_degisim_yuzde": -8.96
     },
     "sp500": {
-      "son": 7380.3999,
-      "gunluk_degisim_yuzde": -0.52,
-      "aylik_degisim_yuzde": 1.14
+      "son": 7393.3999,
+      "gunluk_degisim_yuzde": -0.34,
+      "aylik_degisim_yuzde": 1.31
     },
     "vix": {
-      "son": 15.99,
-      "gunluk_degisim_yuzde": 3.63,
-      "aylik_degisim_yuzde": -32.84
+      "son": 15.55,
+      "gunluk_degisim_yuzde": 0.78,
+      "aylik_degisim_yuzde": -34.69
     }
   },
   "kapalicarsi": {
-    "alis": 5892.99,
-    "satis": 5893.87,
+    "alis": 5884.44,
+    "satis": 5885.34,
     "kaynak": "finans.truncgil.com"
   },
   "teknik": {
@@ -62,23 +62,23 @@
         "EMA20 < EMA50",
         "kısa ortalama düşüyor",
         "MACD negatif",
-        "RSI 24: aşırı satım, tepki ihtimali"
+        "RSI 25: aşırı satım, tepki ihtimali"
       ],
-      "rsi": 23.8,
-      "macd_hist": -10.595,
-      "ema20": 5973.96,
-      "ema50": 5991.36,
+      "rsi": 24.9,
+      "macd_hist": -8.872,
+      "ema20": 5956.34,
+      "ema50": 5981.7,
       "seviyeler": {
         "destek": [
-          5882.4,
-          5849.16
+          5879.01,
+          5848.55
         ],
         "direnc": [
           5928.87,
           5953.78
         ],
         "direnc_projeksiyon": false,
-        "atr": 22.16
+        "atr": 20.3
       }
     },
     "orta": {
@@ -92,10 +92,10 @@
         "kısa ortalama düşüyor",
         "MACD negatif"
       ],
-      "rsi": 41.0,
-      "macd_hist": -4.846,
-      "ema50": 6203.56,
-      "ema200": 6329.56,
+      "rsi": 40.8,
+      "macd_hist": -5.24,
+      "ema50": 6203.32,
+      "ema200": 6329.5,
       "seviyeler": {
         "destek": [
           5838.59,
@@ -106,7 +106,7 @@
           6206.26
         ],
         "direnc_projeksiyon": false,
-        "atr": 153.96
+        "atr": 155.16
       }
     },
     "uzun": {
@@ -120,28 +120,28 @@
         "kısa ortalama düşüyor",
         "MACD negatif"
       ],
-      "rsi": 40.7,
-      "macd_hist": -60.713,
-      "ema20": 6295.22,
-      "ema50": 6238.95,
+      "rsi": 40.6,
+      "macd_hist": -61.106,
+      "ema20": 6294.63,
+      "ema50": 6238.71,
       "seviyeler": {
         "destek": [
-          5414.71,
-          4913.77
+          5406.76,
+          4904.06
         ],
         "direnc": [
           7355.01,
           7795.97
         ],
         "direnc_projeksiyon": false,
-        "atr": 333.95
+        "atr": 335.14
       }
     }
   },
   "karne": {
     "kisa": {
-      "toplam": 309,
-      "dogru": 158,
+      "toplam": 310,
+      "dogru": 159,
       "son_20_dogru": 10,
       "son_20_toplam": 20
     },
