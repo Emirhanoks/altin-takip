@@ -3605,7 +3605,9 @@
     "yon": "yatay",
     "kaynak": "analiz",
     "fiyat": 5984.84,
-    "sonuc": null
+    "sonuc": "yanlis",
+    "gerceklesen_yuzde": -1.36,
+    "degerlendirme": "2026-12-30T15:55:46+00:00"
   },
   {
     "zaman": "2026-12-29T15:51:07+00:00",
@@ -3613,7 +3615,9 @@
     "yon": "asagi",
     "kaynak": "analiz",
     "fiyat": 5938.65,
-    "sonuc": null
+    "sonuc": "dogru",
+    "gerceklesen_yuzde": -0.59,
+    "degerlendirme": "2026-12-30T15:55:46+00:00"
   },
   {
     "zaman": "2026-12-29T18:50:47+00:00",
@@ -3677,6 +3681,14 @@
     "yon": "yatay",
     "kaynak": "analiz",
     "fiyat": 5885.64,
+    "sonuc": null
+  },
+  {
+    "zaman": "2026-12-30T15:55:46+00:00",
+    "vade": "kisa",
+    "yon": "asagi",
+    "kaynak": "analiz",
+    "fiyat": 5903.74,
     "sonuc": null
   }
 ]
