@@ -1,0 +1,104 @@
+{
+  "olusturma": "2026-12-30T03:50:17+00:00",
+  "ozet": "Gram altın yaklaşık 5.908 TL (ons yaklaşık 3.555 dolar, USD/TRY 51,70); son 24 saatte %1,7 geriledi ve fiyat tüm vadelerde ortalamaların altında. Dolar endeksi 21 ayın zirvesine yakın, 10 yıllık ABD faizi %5 üzerinde ve piyasa Ocak'ta bir Fed artırımını yaklaşık %85 ihtimalle fiyatlıyor. Bugün 22:00'de (İstanbul) açıklanacak Fed tutanakları yönü belirleyebilir; RSI 27 ile aşırı satım bölgesinde tepki ihtimali de var.",
+  "vadeler": {
+    "kisa": {
+      "yon": "asagi",
+      "guven": 50,
+      "yorum": "1-3 gün: Fiyat EMA20 (5.947) ve EMA50 (5.976 TL) altında, MACD negatif; teknik tablo aşağı. RSI 27 aşırı satım ve yılsonu ince likidite tepki hareketi yaratabilir. Kısa vade karnesi son 20 tahminde 10 doğru olduğundan güven düşük tutuldu.",
+      "hedef": "5.879 TL desteği; kırılırsa 5.850 TL. Dirençler 5.929 ve 5.954 TL",
+      "iptal": "5.954 TL üzerinde kalıcı kapanış"
+    },
+    "orta": {
+      "yon": "asagi",
+      "guven": 55,
+      "yorum": "2-6 hafta: Fiyat EMA50 (6.203) ve EMA200'ün (6.329 TL) altında; Ocak artırım beklentisi, güçlü dolar ve %5 üzeri tahvil faizi baskı yaratıyor. Orta vade karnesi sınırlı olduğu için güven yüksek tutulmadı.",
+      "hedef": "5.839 TL desteği, kırılırsa 5.580 TL (yıl içi dip)",
+      "iptal": "6.206 TL üzerinde kalıcı kapanış veya Fed artırım beklentisinin belirgin çözülmesi"
+    },
+    "uzun": {
+      "yon": "yatay",
+      "guven": 40,
+      "yorum": "3-12 ay: Teknik tablo zayıf ve fiyat yıl içi dibe yakın. Büyük bankalar 2027 sonu için ons altına 4.500-5.000 dolar veriyor (bugünün üstü), ancak bu tahminler birkaç kez aşağı çekildi ve Fed'in faiz yolu belirsiz. Çelişkili tablo nedeniyle geniş bantta yatay.",
+      "hedef": "Geniş bant: yaklaşık 5.580-7.355 TL",
+      "iptal": "5.405 TL altında kalıcı kırılım (aşağı) veya 7.355 TL üzeri (yukarı)"
+    }
+  },
+  "ana_senaryo": "Fed tutanakları şahin çıkarsa dolar ve faiz yüksek kalır; gram altın 5.879 TL desteğini sınar, kırılırsa 5.850 ve 5.839 TL'ye uzanır.",
+  "alternatif_senaryo": "Tutanaklar beklenenden yumuşak çıkar veya yılsonu pozisyon kapatmaları tepki alımı getirir; gram altın 5.929-5.954 TL dirençlerine toparlanır.",
+  "haberler": [
+    {
+      "baslik": "Altın, dolar ve faiz baskısıyla düştü; Küba yakınındaki ABD operasyonu güvenli liman talebi yaratmadı",
+      "etki": "negatif",
+      "kaynak": "Latin Times",
+      "url": "https://www.latintimes.com/gold-falls-dollar-rate-hike-bets-rise-603595",
+      "yorum": "Dolar endeksi 21 ayın zirvesine yakın, 10 yıllık faiz %5,04; para politikası jeopolitiğin önüne geçti, gram altına baskı sürüyor."
+    },
+    {
+      "baslik": "Gümüş %1,3 yükseldi, altın 3.600 dolarda tutundu; güçlü dolar ve %5 faiz yılsonu toparlanmasını sınırlıyor",
+      "etki": "negatif",
+      "kaynak": "USAGOLD (fiziki altın satıcısı, yorumu taraflı olabilir)",
+      "url": "https://www.usagold.com/daily-precious-metals-market-report-december-29-2026/",
+      "yorum": "Yılsonu toparlanma çabası güçlü dolar ve yüksek tahvil faizine takılıyor."
+    },
+    {
+      "baslik": "Altın, Fed tutanakları ve işsizlik başvurularını bekliyor; Fed faizi %4,00-4,25'e çıkardı",
+      "etki": "negatif",
+      "kaynak": "Kitco",
+      "url": "https://www.kitco.com/news/article/2026-12-24/gold-looks-fed-minutes-jobless-claims-direction-holiday-shortened-week",
+      "yorum": "Nokta grafiği 2027'de iki artırım daha gösteriyor, Ocak artırım ihtimali yaklaşık %85, Kasım çekirdek PCE %3,4; faizsiz altın için fırsat maliyeti yüksek."
+    },
+    {
+      "baslik": "2027 altın tahminleri: büyük bankalar yıl sonu için 4.500-5.000 dolar görüyor",
+      "etki": "pozitif",
+      "kaynak": "investingLive",
+      "url": "https://investinglive.com/commodities/gold-price-forecasts-for-2027-big-banks-see-4-500-to-5-000-by-the-end-of-the-year/",
+      "yorum": "Bankalar bugünkü ons seviyesinin üstünde bir 2027 sonu görüyor; ancak hepsi tahminlerini yakın zamanda düşürdü ve faizlerin 2027 başına kadar yükseleceğini varsayıyor."
+    }
+  ],
+  "trader_gorusleri": [
+    {
+      "kim": "UBS",
+      "gorus": "2027 sonu için ons altın 5.000 dolar (bankalar arasında en yüksek tahmin); 2027 ortalaması 4.600 dolar.",
+      "kaynak": "https://investinglive.com/commodities/gold-price-forecasts-for-2027-big-banks-see-4-500-to-5-000-by-the-end-of-the-year/"
+    },
+    {
+      "kim": "Goldman Sachs",
+      "gorus": "2027 sonu için ons altın 4.650 dolar; yıl sonu tahmini Kasım'da iki kez düşürülmeden önce 5.400 dolardı.",
+      "kaynak": "https://investinglive.com/commodities/gold-price-forecasts-for-2027-big-banks-see-4-500-to-5-000-by-the-end-of-the-year/"
+    },
+    {
+      "kim": "J.P. Morgan",
+      "gorus": "2027 son çeyrek ortalaması 4.500 dolar; 2027 ortalaması 4.100 dolarla bankalar arasında en düşük.",
+      "kaynak": "https://investinglive.com/commodities/gold-price-forecasts-for-2027-big-banks-see-4-500-to-5-000-by-the-end-of-the-year/"
+    },
+    {
+      "kim": "Vijay Valecha (Century Financial)",
+      "gorus": "Düşüşün 'para politikasının güvenli liman talebine baskın gelmesi' olduğunu söylüyor.",
+      "kaynak": "https://www.latintimes.com/gold-falls-dollar-rate-hike-bets-rise-603595"
+    }
+  ],
+  "takvim": [
+    {
+      "zaman": "Çar 30 Ara 22:00",
+      "olay": "Fed Aralık toplantısı tutanakları (FOMC minutes)",
+      "onem": "yuksek"
+    },
+    {
+      "zaman": "Per 31 Ara",
+      "olay": "Yılın son işlem günü; pozisyon kapatmaları oynaklık yaratabilir",
+      "onem": "orta"
+    },
+    {
+      "zaman": "Cum 1 Oca",
+      "olay": "Yılbaşı; piyasaların çoğu kapalı, ince işlem",
+      "onem": "orta"
+    }
+  ],
+  "riskler": [
+    "Şahin Fed tutanakları dolar ve faizi yükseltip gram altını 5.879 ve 5.839 TL desteklerine itebilir.",
+    "RSI 27 aşırı satım; yılsonu ince likiditesinde ani tepki yükselişi görüşü bozabilir.",
+    "Ocak artırım beklentisi çözülürse dolar ve faiz sert geri çekilebilir.",
+    "USD/TRY'de beklenmedik hareket gram altını ons'tan bağımsız etkileyebilir."
+  ]
+}
