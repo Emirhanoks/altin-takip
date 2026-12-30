@@ -1,18 +1,18 @@
 {
-  "olusturma": "2026-12-29T21:55:19+00:00",
-  "ozet": "Gram altın yaklaşık 5.916 TL (ons yaklaşık 3.561 dolar, USD/TRY 51,67); son 24 saatte %1,05 geriledi ve fiyat tüm vadelerde ortalamaların altında. Fed'in Ocak'ta yeni bir 25 baz puan artırım yapma ihtimali yaklaşık %85 fiyatlanıyor, 10 yıllık ABD faizi %5 üzerinde ve dolar endeksi 106,8; bu da altını baskılıyor. Kısa vadede RSI 24 ile aşırı satımda olduğundan yılsonu ince likiditesinde tepki yükselişi riski var.",
+  "olusturma": "2026-12-30T00:50:04+00:00",
+  "ozet": "Gram altın yaklaşık 5.909 TL (ons yaklaşık 3.555 dolar, USD/TRY 51,67); son 24 saatte %1,3 geriledi ve fiyat tüm vadelerde ortalamaların altında. Dolar endeksi 106,8 ve 10 yıllık ABD faizi %5,06 ile altını baskılıyor; piyasa Ocak'ta Fed artırımı fiyatlıyor. Bugün 22:00'de (İstanbul) açıklanacak Fed tutanakları kısa vadede yönü belirleyebilir; RSI 25 ile aşırı satımda tepki ihtimali de var.",
   "vadeler": {
     "kisa": {
       "yon": "asagi",
       "guven": 50,
-      "yorum": "1-3 gün: Fiyat EMA20 (5.974) ve EMA50 (5.991 TL) altında, MACD negatif; teknik tablo aşağı. Ancak RSI 24 aşırı satım ve yılsonu ince işlem var, tepki hareketi çıkabilir. Kısa vade karnesi 309 tahminde %51 (son 20'de 10/20) olduğundan güven düşük tutuldu.",
-      "hedef": "5.882 TL desteği; kırılırsa 5.849 TL. Dirençler 5.929 ve 5.954 TL",
+      "yorum": "1-3 gün: Fiyat EMA20 (5.956) ve EMA50 (5.982 TL) altında, MACD negatif; teknik tablo aşağı. RSI 25 aşırı satım ve yılsonu ince likidite tepki hareketi yaratabilir. Kısa vade karnesi 310 tahminde %51 olduğundan güven düşük tutuldu.",
+      "hedef": "5.879 TL desteği; kırılırsa 5.849 TL. Dirençler 5.929 ve 5.954 TL",
       "iptal": "5.954 TL üzerinde kalıcı kapanış"
     },
     "orta": {
       "yon": "asagi",
       "guven": 55,
-      "yorum": "2-6 hafta: Fiyat EMA50 (6.204) ve EMA200'ün (6.330 TL) altında; Ocak artırım beklentisi, güçlü dolar ve %5 üzeri tahvil faizi baskı yaratıyor. Orta vade karnesi 29 tahminde 12 doğru, bu yüzden güven sınırlı.",
+      "yorum": "2-6 hafta: Fiyat EMA50 (6.203) ve EMA200'ün (6.330 TL) altında; Ocak artırım beklentisi, güçlü dolar ve %5 üzeri tahvil faizi baskı yaratıyor. Orta vade karnesi 29 tahminde 12 doğru, bu yüzden güven sınırlı.",
       "hedef": "5.839 TL desteği, kırılırsa 5.580 TL (yıl içi dip)",
       "iptal": "6.206 TL üzerinde kalıcı kapanış veya Fed artırım beklentisinin belirgin çözülmesi"
     },
@@ -24,9 +24,23 @@
       "iptal": "5.415 TL altında kalıcı kırılım (aşağı) veya 7.355 TL üzeri (yukarı)"
     }
   },
-  "ana_senaryo": "Gram altın 5.880-5.955 TL bandında zayıf seyreder; dolar ve faiz yüksek kaldıkça 5.882 TL desteği sınanır, kırılırsa 5.849 ve 5.839 TL'ye doğru uzanır.",
-  "alternatif_senaryo": "Aşırı satım ve yılsonu pozisyon kapatmaları tepki alımı getirir, petrol ve dolar gevşer; gram altın 5.929-5.954 TL dirençlerine toparlanır.",
+  "ana_senaryo": "Fed tutanakları şahin çıkarsa dolar ve faiz yüksek kalır; gram altın 5.879 TL desteğini sınar, kırılırsa 5.849 ve 5.839 TL'ye uzanır.",
+  "alternatif_senaryo": "Tutanaklar beklenenden yumuşak çıkar veya yılsonu pozisyon kapatmaları tepki alımı getirir; gram altın 5.929-5.954 TL dirençlerine toparlanır.",
   "haberler": [
+    {
+      "baslik": "Altın %1,33 düşüp 3.555 dolara indi; 10 yıllık faiz %5,06",
+      "etki": "negatif",
+      "kaynak": "FinScans",
+      "url": "https://finscans.com/news/2026/12/29/gold-sinks-133-to-3555-as-precious-metals-face-sharp-2026",
+      "yorum": "Güçlenen dolar ve yükselen tahvil faizi getirisiz altının fırsat maliyetini artırıyor; gram altına baskı."
+    },
+    {
+      "baslik": "Altın 3.600 dolar çevresinde tutundu; güçlü dolar ve %5 faiz yılsonu toparlanmasını sınırlıyor",
+      "etki": "negatif",
+      "kaynak": "USAGOLD (fiziki altın satıcısı, yorumu taraflı olabilir)",
+      "url": "https://www.usagold.com/daily-precious-metals-market-report-december-29-2026/",
+      "yorum": "2026 altın için 2013'ten bu yana en zayıf yıl olmaya gidiyor; Ocak artırımı fiyatlanıyor."
+    },
     {
       "baslik": "Altın üç haftanın dibine yakın; faiz artırım beklentisi tahvil faizini yukarı itti",
       "etki": "negatif",
@@ -42,32 +56,11 @@
       "yorum": "Şahin Fed beklentisini destekliyor; 10 yıllık faiz %5,04 ile 3 Aralık'tan bu yana en yüksekte, bu gram altına baskı demek."
     },
     {
-      "baslik": "ABD-Çin ticaret ateşkesi 10 Temmuz 2027'ye kadar uzatıldı",
-      "etki": "notr",
-      "kaynak": "Kitco",
-      "url": "https://www.kitco.com/news/article/2026-12-24/gold-and-silver-extend-gains-dollar-eases-us-china-trade-truce-lifts",
-      "yorum": "Ticaret gerilimini azaltıyor; güvenli liman talebini sınırlayabilir ama dolarda da hafif gevşeme getirdi, net etki sınırlı."
-    },
-    {
       "baslik": "NY Fed Başkanı Williams: enflasyon baskısı daha sıkı para politikası gerektiriyor",
       "etki": "negatif",
       "kaynak": "Kitco",
       "url": "https://kitco.com/news/article/2026-12-21/gold-and-silver-prices-ease-treasury-yields-breach-5-investors-await-pce",
       "yorum": "Fed yetkilisinden artırım yönünde açık sinyal; dolar ve faiz desteği altını baskılıyor."
-    },
-    {
-      "baslik": "Altın ETF'leri ilk 11 ayda yaklaşık 40 milyar dolar giriş aldı, Kasım'da 1,6 milyar dolar çıkış oldu",
-      "etki": "notr",
-      "kaynak": "Miningmx (WGC verisi)",
-      "url": "https://miningmx.com/2026-12-10-gold-etf-demand-holds-up-despite-price-slump/",
-      "yorum": "Girişler 2025 rekorunun çok altında; Kasım sonu ve Aralık başında alım toparlanmış, yani yatırımcı ilgisi tamamen kaybolmadı."
-    },
-    {
-      "baslik": "Hindistan'ın Kasım altın ithalatı aylık %76 artışla 9,68 milyar dolar",
-      "etki": "pozitif",
-      "kaynak": "Kitco",
-      "url": "https://kitco.com/news/article/2026-12-21/gold-and-silver-prices-ease-treasury-yields-breach-5-investors-await-pce",
-      "yorum": "Fiyat düşüşünde fiziki talep güçlü; ons için taban oluşturabilecek bir destek."
     }
   ],
   "trader_gorusleri": [
@@ -89,9 +82,9 @@
   ],
   "takvim": [
     {
-      "zaman": "Sal 29 Ara (ABD seansı)",
-      "olay": "Yılsonu düşük likidite; dolar endeksi ve 10 yıllık faiz takibi",
-      "onem": "orta"
+      "zaman": "Çar 30 Ara 22:00",
+      "olay": "Fed Aralık toplantısı tutanakları (FOMC minutes)",
+      "onem": "yuksek"
     },
     {
       "zaman": "Per 31 Ara",
@@ -105,8 +98,8 @@
     }
   ],
   "riskler": [
-    "Şahin Fed mesajları dolar ve faizi yükseltip gram altını 5.882 ve 5.839 TL desteklerine itebilir.",
-    "RSI 24 aşırı satım; yılsonu ince likiditesinde ani tepki yükselişi görüşü bozabilir.",
+    "Şahin Fed tutanakları dolar ve faizi yükseltip gram altını 5.879 ve 5.839 TL desteklerine itebilir.",
+    "RSI 25 aşırı satım; yılsonu ince likiditesinde ani tepki yükselişi görüşü bozabilir.",
     "Ocak artırım beklentisi çözülürse dolar ve faiz sert geri çekilebilir.",
     "USD/TRY'de beklenmedik hareket gram altını ons'tan bağımsız etkileyebilir."
   ]
